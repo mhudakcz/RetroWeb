@@ -15,6 +15,7 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
 
 <section class="hero scanlines hero-wide">
   <div class="container hero-inner">
+    <span class="hero-zavoj" aria-hidden="true"></span>
     <p class="eyebrow">{t(locale, 'home.eyebrow')}</p>
     <h1>
       {t(locale, 'home.h1a')} <span class="grad">{t(locale, 'home.h1b')}</span><br />
@@ -551,7 +552,7 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
     /* Vsechny tri v JEDNE deklaraci — kdyby byly ve dvou pravidlech,
        pozdejsi by drivejsi prepsalo a jedna z nich by se ztratila. */
     animation:
-      hero-put 40s ease-in-out infinite alternate,
+      hero-put 27s ease-in-out infinite alternate,
       crt-mihotani 5.5s ease-in-out infinite,
       crt-zapnuti 0.9s cubic-bezier(0.2, 0.9, 0.2, 1) 1;
   }
@@ -732,13 +733,33 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
       var(--bg);
   }
   .hero-wide .hero-inner { position: relative; z-index: 2; }
-  /* Lead je mensi a lehci nez nadpis, takze mu prekryv pozadi nestaci —
-     dostava vlastni podklad, aby se nemusel cist pres obaly. */
+  /* Lead uz nema vlastni podklad — mel tvrdou horni i dolni hranu a pusobil
+     jako obdelnik nalepeny na fotku. Citelnost resi zavoj za celym textovym
+     sloupcem (.hero-zavoj nize), ktery se do vsech stran plynule vytraci. */
   .hero-wide .lead {
     max-width: 34em;
-    padding: 2px 14px 2px 0;
-    background: linear-gradient(90deg,
-      var(--bg) 0%, var(--bg) 78%, transparent 100%);
+  }
+
+  /* Mekky zavoj za textem. Je to samostatna vrstva pod obsahem hero-inner:
+     vodorovne kryje levou polovinu a doprava se ztraci, svisle se vytraci
+     nad i pod textem, takze nikde nevznika viditelna hrana. */
+  .hero-wide .hero-inner > * { position: relative; z-index: 2; }
+  .hero-zavoj {
+    position: absolute;
+    inset: -30px -10% -30px -50vw;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg,
+        var(--bg) 0%,
+        var(--bg) 62%,
+        color-mix(in srgb, var(--bg) 88%, transparent) 76%,
+        color-mix(in srgb, var(--bg) 55%, transparent) 88%,
+        transparent 100%);
+    -webkit-mask-image: linear-gradient(180deg,
+      transparent 0%, #000 12%, #000 86%, transparent 100%);
+    mask-image: linear-gradient(180deg,
+      transparent 0%, #000 12%, #000 86%, transparent 100%);
   }
   /* --- konec hero varianty --- */
 
