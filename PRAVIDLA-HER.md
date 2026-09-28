@@ -25,7 +25,15 @@ Zdroje se doplňují, každý pokrývá jinou část katalogu:
 | GOG | **jen PC linie** (pc-dos, pc-9x, pc-modern, web, mobil) |
 | ZXDB | ZX Spectrum |
 | itch.io | prohlížečovky a homebrew |
+| LaunchBox | disková éra, kde libretro nemá záznam (PS2/PS3/PSP/Wii/DS/Xbox 360) |
 | Wikipedia infobox | co nemá nikdo jiný |
+
+**LaunchBox se nedotazuje po jedné hře.** Celá databáze je jeden ZIP na
+`gamesdb.launchbox-app.com/Metadata.zip` (~100 MB). `tools/launchbox_index.py`
+z něj postaví rejstrik `.i18n-work/launchbox/index.json` a teprve ten čte
+`fetch_images.py`. Rejstřík je mimo git; když chybí, zdroj to řekne a nic
+nestáhne. Párování je přesná shoda normalizovaného názvu **na téže platformě**,
+takže nehrozí, že by přišel obal jiné verze.
 
 **Zdroj pouštět na všechny platformy, kde chybí obrázky, ne na ručně vybraný
 seznam.** Jednou takhle zůstal Minecraft na Xbox 360 úplně bez obrázku jen

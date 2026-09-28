@@ -2580,6 +2580,96 @@ def fetch_games_appstore(only=None):
     print("\nApp Store: obalu " + str(ok_cover) + ", snimku u " + str(ok_shots) +
           " her (z " + str(total) + ")")
 
+# --- LaunchBox Games Database -------------------------------------------
+# Komunitni databaze s obaly pro platformy, kde libretro-thumbnails nema
+# zaznam: PS2, PS3, PSP, Wii, DS, Xbox 360. Neptame se pri kazde hre serveru,
+# ale ctem predem postaveny rejstrik (tools/launchbox_index.py).
+LAUNCHBOX_INDEX = ROOT / ".i18n-work" / "launchbox" / "index.json"
+LAUNCHBOX_IMG = "https://images.launchbox-app.com/"
+_lb_rejstrik = None
+
+
+def _launchbox_rejstrik():
+    global _lb_rejstrik
+    if _lb_rejstrik is None:
+        if not LAUNCHBOX_INDEX.exists():
+            print("  rejstrik chybi — spust nejdriv: python tools/launchbox_index.py")
+            _lb_rejstrik = {}
+        else:
+            _lb_rejstrik = json.loads(LAUNCHBOX_INDEX.read_text("utf-8"))
+    return _lb_rejstrik
+
+
+def fetch_games_launchbox(only=None, shots_only=False):
+    """Obaly a snimky ze hry z rejstriku LaunchBoxu."""
+    rejstrik = _launchbox_rejstrik()
+    if not rejstrik:
+        return
+    dataset = json.loads((ROOT / "src" / "data" / "dataset.json").read_text("utf-8"))
+    wanted = set(only.split(",")) if only else set(rejstrik)
+    ok_obal = ok_snimky = total = 0
+
+    for plat in dataset["platforms"]:
+        slug = plat["slug"]
+        if slug not in wanted:
+            continue
+        idx = rejstrik.get(slug)
+        if not idx:
+            print("  [preskoceno] " + slug + ": LaunchBox tuhle platformu nevede")
+            continue
+        out = IMG / "games" / slug
+        out.mkdir(parents=True, exist_ok=True)
+        if shots_only:
+            targets = [g for g in plat["games"]
+                       if g.get("image") and len(g.get("gallery") or []) < CIL_GALERIE]
+        else:
+            targets = [g for g in plat["games"] if not g.get("image")]
+        if not targets:
+            continue
+        print("\n== " + slug + ": " + str(len(targets)) + " her ==")
+
+        for g in targets:
+            zaznam = idx.get(P.norm_name(g["name"]))
+            if not zaznam:
+                continue
+            total += 1
+            gslug = g["slug"]
+            ma_obal = bool(g.get("image")) or (out / (gslug + ".webp")).exists()
+            volne = volne_snimky(out, gslug)
+            if ma_obal and not volne:
+                continue
+
+            if not ma_obal and zaznam.get("obal"):
+                try:
+                    img = http_get(LAUNCHBOX_IMG + zaznam["obal"])
+                    if len(img) > 3000:
+                        (out / (gslug + ".jpg")).write_bytes(img)
+                        ok_obal += 1
+                        ma_obal = True
+                except Exception:  # noqa
+                    pass
+
+            # Stejne jako u Steamu: preskocit tolik snimku, kolik jich uz mame,
+            # jinak by se do volnych pozic ulozily tytez obrazky znovu.
+            obsazeno = 9 - len(volne)
+            saved = 0
+            for src, jmeno in zip((zaznam.get("snimky") or [])[obsazeno:], volne):
+                try:
+                    img = http_get(LAUNCHBOX_IMG + src)
+                    if len(img) < 3000:
+                        continue
+                    (out / (jmeno + ".jpg")).write_bytes(img)
+                    saved += 1
+                except Exception:  # noqa
+                    pass
+            if saved:
+                ok_snimky += 1
+            print("  [OK] " + g["name"] + " (" + str(saved) + " snimku)")
+
+    print("\nLaunchBox: obalu " + str(ok_obal) + ", snimku u " + str(ok_snimky) +
+          " her (z " + str(total) + " nalezenych)")
+
+
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
     if what in ("all", "platforms"):
@@ -2648,6 +2738,12 @@ if __name__ == "__main__":
     if what == "games-msstore-shots":
         print("=== SNIMKY Z MICROSOFT STORE (hry s obalem, ale chudou galerii) ===")
         fetch_games_msstore(sys.argv[2] if len(sys.argv) > 2 else None, shots_only=True)
+    if what == "games-launchbox":
+        print("=== OBALY Z LAUNCHBOX GAMES DB (hry bez obalu) ===")
+        fetch_games_launchbox(sys.argv[2] if len(sys.argv) > 2 else None)
+    if what == "games-launchbox-shots":
+        print("=== SNIMKY Z LAUNCHBOX GAMES DB (hry s obalem, ale chudou galerii) ===")
+        fetch_games_launchbox(sys.argv[2] if len(sys.argv) > 2 else None, shots_only=True)
     if what == "games-steam-shots":
         print("=== SNÍMKY ZE HRY ZE STEAMU (hry s obalem, ale bez galerie) ===")
         fetch_games_steam_shots(sys.argv[2] if len(sys.argv) > 2 else None)

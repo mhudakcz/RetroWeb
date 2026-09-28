@@ -159,6 +159,9 @@
   "studio": "Taito",
   "year": "2011"
  },
+ "3ds__bust-move-universe": {
+  "year": "2011"
+ },
  "3ds__castlevania-lords-of-shadow-mirror-of-fate": {
   "studio": "MercurySteam",
   "year": "2013"
@@ -277,6 +280,10 @@
  "3ds__legend-of-zelda-ocarina-of-time-3d": {
   "studio": "Grezzo",
   "year": "2011"
+ },
+ "3ds__legend-of-zelda-tri-force-heroes": {
+  "studio": "Grezzo",
+  "year": "2015"
  },
  "3ds__luigi-s-mansion-dark-moon": {
   "studio": "Next Level Games",
@@ -398,6 +405,14 @@
   "studio": "Spike Chunsoft",
   "year": "2015"
  },
+ "3ds__pokemon-mystery-dungeon-gates-to-infinity": {
+  "studio": "Spike Chunsoft",
+  "year": "2012"
+ },
+ "3ds__pokemon-mystery-dungeon-super-mystery-dungeon": {
+  "studio": "Spike Chunsoft",
+  "year": "2015"
+ },
  "3ds__pokemon-omega-ruby-alpha-sapphire": {
   "studio": "Game Freak",
   "year": "2014"
@@ -448,6 +463,10 @@
  },
  "3ds__rayman-3d": {
   "studio": "Ubisoft",
+  "year": "2011"
+ },
+ "3ds__resident-evil-mercenaries-3d": {
+  "studio": "Capcom",
   "year": "2011"
  },
  "3ds__resident-evil-revelations": {
@@ -551,6 +570,7 @@
   "year": "2014"
  },
  "3ds__super-street-fighter-iv-3d-edition": {
+  "studio": "Capcom",
   "year": "2011"
  },
  "3ds__tank-troopers": {
@@ -608,6 +628,9 @@
  "amiga-cd32__gloom": {
   "studio": "Black Magic Software",
   "year": "1995"
+ },
+ "amiga-cd32__james-pond-3-operation-starfish": {
+  "studio": "Millennium Interactive"
  },
  "amiga-cd32__microcosm": {
   "year": "1993"
@@ -667,6 +690,7 @@
   "year": "1989"
  },
  "amiga__bubble-bobble": {
+  "studio": "Software Creations",
   "year": "1987"
  },
  "amiga__cannon-fodder": {
@@ -733,9 +757,11 @@
   "year": "1993"
  },
  "amiga__ghouls-n-ghosts": {
+  "studio": "Software Creations",
   "year": "1989"
  },
  "amiga__golden-axe": {
+  "studio": "Probe Software",
   "year": "1990"
  },
  "amiga__guild-of-thieves": {
@@ -831,6 +857,7 @@
   "year": "1992"
  },
  "amiga__out-run": {
+  "studio": "Probe Software",
   "year": "1987"
  },
  "amiga__pawn": {
@@ -857,6 +884,7 @@
   "year": "1992"
  },
  "amiga__r-type": {
+  "studio": "Factor 5",
   "year": "1988"
  },
  "amiga__railroad-tycoon": {
@@ -992,6 +1020,7 @@
   "year": "1987"
  },
  "amstrad-cpc__bomb-jack": {
+  "studio": "Elite Systems",
   "year": "1986"
  },
  "amstrad-cpc__boulder-dash": {
@@ -1013,10 +1042,12 @@
   "year": "1990"
  },
  "amstrad-cpc__out-run": {
+  "studio": "Probe Software",
   "year": "1987"
  },
  "amstrad-cpc__pinball-dreams": {
-  "studio": "Bit Managers"
+  "studio": "Bit Managers",
+  "year": "2016"
  },
  "amstrad-cpc__r-type": {
   "year": "1988"
@@ -1272,6 +1303,10 @@
   "studio": "Sega",
   "year": "1989"
  },
+ "arcade__golden-axe-duel": {
+  "studio": "Sega",
+  "year": "1995"
+ },
  "arcade__golden-axe-the-duel": {
   "studio": "Sega",
   "year": "1994"
@@ -1279,6 +1314,9 @@
  "arcade__gradius": {
   "studio": "Konami",
   "year": "1985"
+ },
+ "arcade__gradius-salamander": {
+  "studio": "Konami"
  },
  "arcade__guitarfreaks-3rdmix": {
   "studio": "Konami",
@@ -1293,6 +1331,7 @@
   "year": "1985"
  },
  "arcade__hat-trick": {
+  "studio": "Taito",
   "year": "1984"
  },
  "arcade__hit-ice": {
@@ -1310,6 +1349,13 @@
  "arcade__house-of-dead-2": {
   "studio": "Sega",
   "year": "1998"
+ },
+ "arcade__house-of-dead-4": {
+  "studio": "Wow Entertainment",
+  "year": "2005"
+ },
+ "arcade__house-of-dead-scarlet-dawn": {
+  "year": "2018"
  },
  "arcade__hyper-sports": {
   "studio": "Konami",
@@ -1476,6 +1522,10 @@
  },
  "arcade__pokk-n-tournament": {
   "studio": "Bandai Namco Studios / Game Freak",
+  "year": "2015"
+ },
+ "arcade__pokken-tournament": {
+  "studio": "Bandai Namco Studios",
   "year": "2015"
  },
  "arcade__pole-position": {
@@ -2109,9 +2159,11 @@
   "year": "1984"
  },
  "atari-5200__defender": {
+  "studio": "Atari",
   "year": "1982"
  },
  "atari-5200__dig-dug": {
+  "studio": "Atari",
   "year": "1983"
  },
  "atari-5200__donkey-kong": {
@@ -2123,6 +2175,7 @@
   "year": "1983"
  },
  "atari-5200__galaxian": {
+  "studio": "Atari",
   "year": "1982"
  },
  "atari-5200__gremlins": {
@@ -2138,6 +2191,7 @@
   "year": "1983"
  },
  "atari-5200__joust": {
+  "studio": "Atari",
   "year": "1984"
  },
  "atari-5200__jungle-hunt": {
@@ -2161,9 +2215,11 @@
   "year": "1983"
  },
  "atari-5200__ms-pac-man": {
+  "studio": "Atari",
   "year": "1983"
  },
  "atari-5200__pac-man": {
+  "studio": "Atari",
   "year": "1982"
  },
  "atari-5200__pitfall": {
@@ -2175,6 +2231,7 @@
   "year": "1984"
  },
  "atari-5200__pole-position": {
+  "studio": "Atari",
   "year": "1983"
  },
  "atari-5200__popeye": {
@@ -2242,6 +2299,7 @@
   "year": "1988"
  },
  "atari-7800__asteroids": {
+  "studio": "General Computer Corporation",
   "year": "1986"
  },
  "atari-7800__ballblazer": {
@@ -2280,6 +2338,7 @@
   "year": "1986"
  },
  "atari-7800__donkey-kong": {
+  "studio": "General Computer Corporation",
   "year": "1986"
  },
  "atari-7800__double-dragon": {
@@ -2289,6 +2348,10 @@
  "atari-7800__fatal-run": {
   "studio": "Atari Corporation",
   "year": "1990"
+ },
+ "atari-7800__food-fight": {
+  "studio": "General Computer Corporation",
+  "year": "1987"
  },
  "atari-7800__galaga": {
   "studio": "General Computer Corporation",
@@ -2793,6 +2856,7 @@
   "year": "1989"
  },
  "atari-lynx__hydra": {
+  "studio": "Epyx",
   "year": "1991"
  },
  "atari-lynx__ninja-gaiden": {
@@ -2863,6 +2927,7 @@
   "year": "1987"
  },
  "atari-st__double-dragon": {
+  "studio": "Binary Design",
   "year": "1988"
  },
  "atari-st__dungeon-master": {
@@ -2897,6 +2962,7 @@
   "year": "1991"
  },
  "atari-st__golden-axe": {
+  "studio": "Probe Software",
   "year": "1990"
  },
  "atari-st__great-giana-sisters": {
@@ -2972,6 +3038,7 @@
   "year": "1988"
  },
  "atari-st__out-run": {
+  "studio": "Probe Software",
   "year": "1988"
  },
  "atari-st__populous": {
@@ -3161,6 +3228,7 @@
   "year": "1988"
  },
  "c64__green-beret": {
+  "studio": "Imagine Software",
   "year": "1986"
  },
  "c64__guild-of-thieves": {
@@ -3172,6 +3240,7 @@
   "year": "1986"
  },
  "c64__hawkeye": {
+  "studio": "Linel",
   "year": "1988"
  },
  "c64__head-over-heels": {
@@ -3190,9 +3259,11 @@
   "year": "1985"
  },
  "c64__karateka": {
+  "studio": "Broderbund",
   "year": "1985"
  },
  "c64__katakis": {
+  "studio": "Factor 5",
   "year": "1988"
  },
  "c64__kick-off-2": {
@@ -3236,6 +3307,7 @@
   "year": "1986"
  },
  "c64__out-run": {
+  "studio": "Probe Software",
   "year": "1987"
  },
  "c64__pac-man": {
@@ -3270,6 +3342,7 @@
   "year": "1990"
  },
  "c64__project-firestart": {
+  "studio": "Dynamix",
   "year": "1989"
  },
  "c64__project-stealth-fighter": {
@@ -3521,7 +3594,8 @@
   "year": "1982"
  },
  "colecovision__frenzy": {
-  "studio": "Coleco"
+  "studio": "Coleco",
+  "year": "1983"
  },
  "colecovision__mr-do": {
   "studio": "Coleco",
@@ -3544,7 +3618,8 @@
   "year": "1990"
  },
  "cps__1943-battle-of-midway": {
-  "studio": "Capcom"
+  "studio": "Capcom",
+  "year": "1987"
  },
  "cps__alien-vs-predator": {
   "studio": "Capcom",
@@ -3706,6 +3781,7 @@
   "year": "2000"
  },
  "dreamcast__quake-iii-arena": {
+  "studio": "Raster Productions",
   "year": "2000"
  },
  "dreamcast__resident-evil-code-veronica": {
@@ -3774,6 +3850,7 @@
   "year": "2007"
  },
  "game-boy-advance__anguna": {
+  "studio": "Bite the Chili Productions",
   "year": "2009"
  },
  "game-boy-advance__asteroids": {
@@ -3790,6 +3867,7 @@
   "year": "2003"
  },
  "game-boy-advance__bionicle-game": {
+  "studio": "Möbius Entertainment",
   "year": "2003"
  },
  "game-boy-advance__boktai-2-solar-boy-django": {
@@ -3813,7 +3891,9 @@
   "studio": "Capcom",
   "year": "2002"
  },
- "game-boy-advance__broken-circle": {},
+ "game-boy-advance__broken-circle": {
+  "studio": "7 Raven Studios"
+ },
  "game-boy-advance__bust-move-millennium": {
   "studio": "Taito",
   "year": "2001"
@@ -3880,6 +3960,7 @@
  },
  "game-boy-advance__drill-dozer": {},
  "game-boy-advance__drome-racers": {
+  "studio": "Möbius Entertainment",
   "year": "2002"
  },
  "game-boy-advance__duke-nukem-advance": {
@@ -3973,6 +4054,7 @@
  "game-boy-advance__legend-of-zelda-link-to-past-four-swords": {},
  "game-boy-advance__legend-of-zelda-minish-cap": {},
  "game-boy-advance__lego-racers-2": {
+  "studio": "Pocket Studios",
   "year": "2001"
  },
  "game-boy-advance__lego-star-wars-ii-original-trilogy": {
@@ -4093,6 +4175,7 @@
   "year": "2005"
  },
  "game-boy-advance__rhythm-tengoku": {
+  "studio": "Nintendo",
   "year": "2006"
  },
  "game-boy-advance__riviera-promised-land": {
@@ -4161,6 +4244,7 @@
   "year": "2001"
  },
  "game-boy-advance__star-wars-episode-iii-revenge-of-sith": {
+  "studio": "Ubisoft Montreal",
   "year": "2005"
  },
  "game-boy-advance__star-wars-new-droid-army": {
@@ -4237,6 +4321,7 @@
   "year": "2002"
  },
  "game-boy-advance__veggietales-larryboy-and-bad-apple": {
+  "studio": "DC Studios",
   "year": "2006"
  },
  "game-boy-advance__wario-land-4": {},
@@ -4417,6 +4502,7 @@
   "year": "2000"
  },
  "game-boy-color__hamtaro-ham-hams-unite": {
+  "studio": "Now Production",
   "year": "2000"
  },
  "game-boy-color__harvest-moon-2-gbc": {},
@@ -4828,7 +4914,9 @@
   "studio": "Konami",
   "year": "1991"
  },
- "game-boy__dragon-slayer-faria": {},
+ "game-boy__dragon-slayer-faria": {
+  "studio": "Game Freak"
+ },
  "game-boy__ducktales": {
   "studio": "Capcom",
   "year": "1990"
@@ -5108,9 +5196,15 @@
   "studio": "Capcom",
   "year": "1989"
  },
+ "game-boy__wizardry-gaiden-i-suffering-of-queen": {
+  "year": "1991"
+ },
  "game-boy__wizardry-gaiden-i-suffering-of-the-queen": {
   "studio": "ASCII",
   "year": "1991"
+ },
+ "game-boy__wizardry-gaiden-ii-curse-of-ancient-emperor": {
+  "year": "1992"
  },
  "game-boy__wizardry-gaiden-ii-curse-of-the-ancient-emperor": {
   "studio": "ASCII",
@@ -5143,7 +5237,9 @@
   "studio": "Sega",
   "year": "1995"
  },
- "game-gear__castle-of-illusion": {},
+ "game-gear__castle-of-illusion": {
+  "year": "1993"
+ },
  "game-gear__defenders-of-oasis": {},
  "game-gear__dragon-crystal": {
   "studio": "Sega",
@@ -5282,6 +5378,9 @@
  "gamecube__bust-a-move-3000": {
   "studio": "Taito",
   "year": "2003"
+ },
+ "gamecube__bust-move-3000": {
+  "year": "2002"
  },
  "gamecube__call-of-duty-2-big-red-one": {
   "studio": "Treyarch",
@@ -5676,6 +5775,7 @@
   "year": "1980"
  },
  "intellivision__shark-shark": {
+  "studio": "Mattel Electronics",
   "year": "1982"
  },
  "intellivision__snafu": {
@@ -6219,7 +6319,10 @@
   "year": "1987"
  },
  "master-system__ys": {},
- "master-system__ys-vanished-omens": {},
+ "master-system__ys-vanished-omens": {
+  "studio": "Tec Toy",
+  "year": "1990"
+ },
  "master-system__zillion": {
   "studio": "Sega",
   "year": "1987"
@@ -6419,6 +6522,7 @@
   "year": "1991"
  },
  "mega-drive__demons-of-asteborg": {
+  "studio": "Neofid Studios",
   "year": "2020"
  },
  "mega-drive__devilish": {
@@ -6570,7 +6674,8 @@
   "year": "1991"
  },
  "mega-drive__paprium": {
-  "studio": "WaterMelon"
+  "studio": "WaterMelon",
+  "year": "2020"
  },
  "mega-drive__pga-lemmings": {},
  "mega-drive__phantasy-star-ii": {
@@ -6621,6 +6726,10 @@
   "studio": "Eden Entertainment Software",
   "year": "1993"
  },
+ "mega-drive__robocop-versus-terminator": {
+  "studio": "Bitmasters",
+  "year": "1993"
+ },
  "mega-drive__robocop-versus-the-terminator": {
   "studio": "Virgin Games",
   "year": "1993"
@@ -6666,6 +6775,7 @@
   "year": "1994"
  },
  "mega-drive__star-trek-deep-space-nine-crossroads-of-time": {
+  "studio": "Bitmasters",
   "year": "1995"
  },
  "mega-drive__star-trek-next-generation-echoes-from-past": {
@@ -6964,6 +7074,10 @@
   "studio": "Supercell",
   "year": "2018"
  },
+ "mobil__broken-sword-5-serpent-s-curse": {
+  "studio": "Revolution Software",
+  "year": "2014"
+ },
  "mobil__broken-sword-5-the-serpent-s-curse": {
   "studio": "Revolution Software",
   "year": "2014"
@@ -6971,6 +7085,10 @@
  "mobil__broken-sword-shadow-of-templars": {
   "studio": "Revolution Software",
   "year": "2010"
+ },
+ "mobil__broken-sword-shadow-of-templars-reforged": {
+  "studio": "Revolution Software",
+  "year": "2023"
  },
  "mobil__broken-sword-shadow-of-the-templars-reforged": {
   "studio": "Revolution Software",
@@ -7488,6 +7606,9 @@
   "studio": "Raw Fury",
   "year": "2020"
  },
+ "mobil__lara-croft-and-guardian-of-light": {
+  "studio": "Crystal Dynamics"
+ },
  "mobil__lara-croft-and-the-guardian-of-light": {
   "studio": "Crystal Dynamics",
   "year": "2011"
@@ -7956,6 +8077,9 @@
   "studio": "Habby",
   "year": "2022"
  },
+ "mobil__tales-from-borderlands": {
+  "studio": "Telltale Games"
+ },
  "mobil__tales-from-the-borderlands": {
   "studio": "Telltale Games",
   "year": "2014"
@@ -8148,7 +8272,8 @@
   "year": "1989"
  },
  "msx__usas": {
-  "studio": "Konami"
+  "studio": "Konami",
+  "year": "1987"
  },
  "msx__xak": {
   "studio": "Micro Cabin",
@@ -8263,6 +8388,10 @@
   "studio": "Sculptured Software",
   "year": "1997"
  },
+ "n64__new-tetris": {
+  "studio": "Nintendo Software Technology",
+  "year": "1999"
+ },
  "n64__ogre-battle-64": {
   "studio": "Quest Corporation",
   "year": "2000"
@@ -8342,6 +8471,7 @@
   "year": "1996"
  },
  "n64__wetrix": {
+  "studio": "Zed Two",
   "year": "1998"
  },
  "n64__yoshi-s-story": {
@@ -8377,6 +8507,10 @@
   "year": "2004"
  },
  "nds__assassin-s-creed-alta-r-s-chronicles": {
+  "studio": "Gameloft",
+  "year": "2008"
+ },
+ "nds__assassin-s-creed-altair-s-chronicles": {
   "studio": "Gameloft",
   "year": "2008"
  },
@@ -8429,6 +8563,7 @@
   "year": "2006"
  },
  "nds__chrono-trigger": {
+  "studio": "Tose",
   "year": "2008"
  },
  "nds__contra-4": {
@@ -8654,6 +8789,10 @@
   "studio": "Nintendo EAD",
   "year": "2006"
  },
+ "nds__ni-no-kuni-dominion-of-dark-djinn": {
+  "studio": "Level-5",
+  "year": "2010"
+ },
  "nds__ni-no-kuni-dominion-of-the-dark-djinn": {
   "studio": "Level-5",
   "year": "2010"
@@ -8710,9 +8849,20 @@
   "studio": "Game Freak",
   "year": "2009"
  },
+ "nds__pokemon-mystery-dungeon-explorers-of-time-darkness-sky": {
+  "studio": "Chunsoft"
+ },
  "nds__pokemon-platinum": {
   "studio": "Game Freak",
   "year": "2008"
+ },
+ "nds__pokemon-white-version": {
+  "studio": "Game Freak",
+  "year": "2010"
+ },
+ "nds__pokemon-white-version-2": {
+  "studio": "Game Freak",
+  "year": "2012"
  },
  "nds__pro-evolution-soccer-2008": {
   "studio": "Konami",
@@ -8923,6 +9073,7 @@
   "year": "1998"
  },
  "neogeo__king-of-fighters-98-2002": {
+  "studio": "SNK",
   "year": "1998"
  },
  "neogeo__king-of-monsters": {
@@ -9998,6 +10149,10 @@
   "studio": "New World Computing",
   "year": "1999"
  },
+ "pc-9x__might-and-magic-viii-day-of-destroyer": {
+  "studio": "New World Computing",
+  "year": "2000"
+ },
  "pc-9x__might-and-magic-viii-day-of-the-destroyer": {
   "studio": "New World Computing",
   "year": "2000"
@@ -10129,6 +10284,15 @@
  "pc-9x__romance-of-the-three-kingdoms-vii": {
   "studio": "Koei",
   "year": "2000"
+ },
+ "pc-9x__romance-of-three-kingdoms-v": {
+  "studio": "Koei"
+ },
+ "pc-9x__romance-of-three-kingdoms-vi-awakening-of-dragon": {
+  "studio": "Koei"
+ },
+ "pc-9x__romance-of-three-kingdoms-vii": {
+  "studio": "Koei"
  },
  "pc-9x__sacrifice": {
   "studio": "Shiny Entertainment",
@@ -10422,6 +10586,10 @@
   "studio": "Dynamix",
   "year": "1993"
  },
+ "pc-dos__beyond-zork-coconut-of-quendor": {
+  "studio": "Infocom",
+  "year": "1987"
+ },
  "pc-dos__beyond-zork-the-coconut-of-quendor": {
   "studio": "Infocom",
   "year": "1987"
@@ -10518,6 +10686,10 @@
   "studio": "Westwood Studios",
   "year": "1992"
  },
+ "pc-dos__elder-scrolls-adventures-redguard": {
+  "studio": "Bethesda Softworks",
+  "year": "1998"
+ },
  "pc-dos__elder-scrolls-arena": {
   "studio": "Bethesda Softworks",
   "year": "1994"
@@ -10525,6 +10697,10 @@
  "pc-dos__elder-scrolls-ii-daggerfall": {
   "studio": "Bethesda Softworks",
   "year": "1996"
+ },
+ "pc-dos__elder-scrolls-legend-battlespire": {
+  "studio": "Bethesda Softworks",
+  "year": "1997"
  },
  "pc-dos__eye-of-beholder": {
   "studio": "Westwood Associates",
@@ -10658,6 +10834,10 @@
   "studio": "Sierra On-Line",
   "year": "1992"
  },
+ "pc-dos__king-s-quest-vii-princeless-bride": {
+  "studio": "Sierra",
+  "year": "1994"
+ },
  "pc-dos__king-s-quest-vii-the-princeless-bride": {
   "studio": "Sierra On-Line",
   "year": "1994"
@@ -10734,6 +10914,10 @@
   "studio": "New World Computing",
   "year": "1992"
  },
+ "pc-dos__might-and-magic-secret-of-inner-sanctum": {
+  "studio": "New World Computing",
+  "year": "1987"
+ },
  "pc-dos__might-and-magic-secret-of-the-inner-sanctum": {
   "studio": "New World Computing",
   "year": "1987"
@@ -10794,6 +10978,10 @@
   "studio": "Titus",
   "year": "1993"
  },
+ "pc-dos__prince-of-persia-2-shadow-and-flame": {
+  "studio": "Brøderbund",
+  "year": "1993"
+ },
  "pc-dos__prince-of-persia-2-the-shadow-and-the-flame": {
   "studio": "Brøderbund",
   "year": "1993"
@@ -10849,6 +11037,10 @@
  "pc-dos__romance-of-the-three-kingdoms-ii": {
   "studio": "Koei",
   "year": "1989"
+ },
+ "pc-dos__romance-of-three-kingdoms-ii": {
+  "studio": "Koei",
+  "year": "1990"
  },
  "pc-dos__sam-and-max-hit-road": {
   "studio": "LucasArts",
@@ -11042,6 +11234,9 @@
   "studio": "Blizzard Entertainment",
   "year": "1994"
  },
+ "pc-dos__warhammer-shadow-of-horned-rat": {
+  "year": "1995"
+ },
  "pc-dos__warhammer-shadow-of-the-horned-rat": {
   "studio": "Mindscape",
   "year": "1995"
@@ -11086,6 +11281,14 @@
   "studio": "Origin Systems",
   "year": "1993"
  },
+ "pc-dos__wing-commander-secret-missions": {
+  "studio": "Origin Systems",
+  "year": "1991"
+ },
+ "pc-dos__wing-commander-secret-missions-2-crusade": {
+  "studio": "Origin Systems",
+  "year": "1992"
+ },
  "pc-dos__wing-commander-the-secret-missions": {
   "studio": "Origin Systems",
   "year": "1990"
@@ -11126,6 +11329,10 @@
   "studio": "Origin Systems",
   "year": "1991"
  },
+ "pc-dos__worlds-of-ultima-savage-empire": {
+  "studio": "Origin Systems",
+  "year": "1990"
+ },
  "pc-dos__worlds-of-ultima-the-savage-empire": {
   "studio": "Origin Systems",
   "year": "1990"
@@ -11140,6 +11347,10 @@
  },
  "pc-dos__zak-mckracken-and-alien-mindbenders": {
   "studio": "Lucasfilm Games",
+  "year": "1988"
+ },
+ "pc-dos__zork-zero-revenge-of-megaboz": {
+  "studio": "Infocom",
   "year": "1988"
  },
  "pc-dos__zork-zero-the-revenge-of-megaboz": {
@@ -11179,6 +11390,7 @@
   "year": "1993"
  },
  "pc-engine__chew-man-fu": {
+  "studio": "Hudson Soft",
   "year": "1990"
  },
  "pc-engine__dragon-spirit": {
@@ -11194,6 +11406,7 @@
   "year": "1991"
  },
  "pc-engine__legendary-axe": {
+  "studio": "Hudson Soft",
   "year": "1989"
  },
  "pc-engine__military-madness": {
@@ -11444,6 +11657,10 @@
   "studio": "Gearbox Software",
   "year": "2025"
  },
+ "pc-modern__borderlands-pre-sequel": {
+  "studio": "2K Australia",
+  "year": "2014"
+ },
  "pc-modern__borderlands-the-pre-sequel": {
   "studio": "2K Australia",
   "year": "2014"
@@ -11451,6 +11668,10 @@
  "pc-modern__botanicula": {
   "studio": "Amanita Design",
   "year": "2012"
+ },
+ "pc-modern__bureau-xcom-declassified": {
+  "studio": "2K Marin",
+  "year": "2013"
  },
  "pc-modern__call-of-duty": {
   "studio": "Infinity Ward",
@@ -11807,6 +12028,10 @@
  "pc-modern__elden-ring": {
   "studio": "FromSoftware",
   "year": "2022"
+ },
+ "pc-modern__elden-ring-shadow-of-erdtree": {
+  "studio": "FromSoftware",
+  "year": "2024"
  },
  "pc-modern__elden-ring-shadow-of-the-erdtree": {
   "studio": "FromSoftware",
@@ -12208,6 +12433,18 @@
   "studio": "Eagle Dynamics",
   "year": "2003"
  },
+ "pc-modern__lord-of-rings-battle-for-middle-earth": {
+  "studio": "EA Los Angeles",
+  "year": "2004"
+ },
+ "pc-modern__lord-of-rings-battle-for-middle-earth-ii": {
+  "studio": "EA Los Angeles",
+  "year": "2006"
+ },
+ "pc-modern__lord-of-rings-online": {
+  "studio": "Turbine",
+  "year": "2007"
+ },
  "pc-modern__lost-ark": {
   "studio": "Smilegate",
   "year": "2019"
@@ -12368,6 +12605,10 @@
   "studio": "EA Black Box",
   "year": "2007"
  },
+ "pc-modern__need-for-speed-run": {
+  "studio": "EA Black Box",
+  "year": "2011"
+ },
  "pc-modern__need-for-speed-shift": {
   "studio": "Slightly Mad Studios",
   "year": "2009"
@@ -12442,6 +12683,10 @@
  },
  "pc-modern__overkill-s-the-walking-dead": {
   "studio": "OVERKILL Software",
+  "year": "2018"
+ },
+ "pc-modern__overkill-s-walking-dead": {
+  "studio": "Overkill Software",
   "year": "2018"
  },
  "pc-modern__overwatch-2": {
@@ -12592,6 +12837,33 @@
   "studio": "Koei",
   "year": "2020"
  },
+ "pc-modern__romance-of-three-kingdoms-ix": {
+  "studio": "Koei",
+  "year": "2003"
+ },
+ "pc-modern__romance-of-three-kingdoms-viii": {
+  "studio": "Koei",
+  "year": "2001"
+ },
+ "pc-modern__romance-of-three-kingdoms-x": {
+  "studio": "Koei",
+  "year": "2004"
+ },
+ "pc-modern__romance-of-three-kingdoms-xi": {
+  "studio": "Koei",
+  "year": "2006"
+ },
+ "pc-modern__romance-of-three-kingdoms-xii": {
+  "studio": "Koei"
+ },
+ "pc-modern__romance-of-three-kingdoms-xiii": {
+  "studio": "Koei Tecmo",
+  "year": "2016"
+ },
+ "pc-modern__romance-of-three-kingdoms-xiv": {
+  "studio": "Koei Tecmo",
+  "year": "2020"
+ },
  "pc-modern__rome-total-war": {
   "studio": "The Creative Assembly",
   "year": "2004"
@@ -12605,6 +12877,14 @@
   "year": "2009"
  },
  "pc-modern__s-t-a-l-k-e-r-clear-sky": {
+  "studio": "GSC Game World",
+  "year": "2008"
+ },
+ "pc-modern__s-t-l-k-e-r-call-of-pripyat": {
+  "studio": "GSC Game World",
+  "year": "2009"
+ },
+ "pc-modern__s-t-l-k-e-r-clear-sky": {
   "studio": "GSC Game World",
   "year": "2008"
  },
@@ -12755,6 +13035,10 @@
  "pc-modern__star-wars-knights-of-old-republic": {
   "studio": "BioWare",
   "year": "2003"
+ },
+ "pc-modern__star-wars-old-republic": {
+  "studio": "BioWare",
+  "year": "2011"
  },
  "pc-modern__star-wars-republic-commando": {
   "studio": "LucasArts",
@@ -12948,6 +13232,10 @@
   "studio": "Frozenbyte",
   "year": "2023"
  },
+ "pc-modern__trine-5-clockwork-conspiracy": {
+  "studio": "Frozenbyte",
+  "year": "2023"
+ },
  "pc-modern__tropico-4": {
   "studio": "Haemimont Games",
   "year": "2011"
@@ -13032,9 +13320,21 @@
   "studio": "Pterodon",
   "year": "2004"
  },
+ "pc-modern__walking-dead-new-frontier": {
+  "studio": "Telltale Games",
+  "year": "2016"
+ },
+ "pc-modern__walking-dead-season-two": {
+  "studio": "Telltale Games",
+  "year": "2013"
+ },
  "pc-modern__war-thunder": {
   "studio": "Gaijin Entertainment",
   "year": "2012"
+ },
+ "pc-modern__warcraft-iii-frozen-throne": {
+  "studio": "Blizzard Entertainment",
+  "year": "2003"
  },
  "pc-modern__warcraft-iii-reign-of-chaos": {
   "studio": "Blizzard Entertainment",
@@ -13070,6 +13370,10 @@
  },
  "pc-modern__witcher-3-wild-hunt": {
   "studio": "CD Projekt RED",
+  "year": "2015"
+ },
+ "pc-modern__witcher-adventure-game": {
+  "studio": "CD Projekt Red",
   "year": "2015"
  },
  "pc-modern__wolfenstein": {
@@ -13151,6 +13455,10 @@
  "pc-modern__ys-origin": {
   "studio": "Nihon Falcom",
   "year": "2006"
+ },
+ "pc-modern__ys-vi-ark-of-napishtim": {
+  "studio": "Nihon Falcom",
+  "year": "2003"
  },
  "pc-modern__ys-vi-the-ark-of-napishtim": {
   "studio": "Nihon Falcom",
@@ -13281,6 +13589,7 @@
   "year": "2018"
  },
  "pico-8__celeste-classic": {
+  "studio": "Matt Makes Games",
   "year": "2018"
  },
  "pico-8__chibi-knight": {
@@ -13401,6 +13710,10 @@
  "playstation__bust-move": {
   "studio": "Taito",
   "year": "1996"
+ },
+ "playstation__c-contra-adventure": {
+  "studio": "Appaloosa Interactive",
+  "year": "1998"
  },
  "playstation__c-the-contra-adventure": {
   "studio": "Appaloosa Interactive",
@@ -13603,6 +13916,7 @@
   "year": "1997"
  },
  "playstation__mortal-kombat-trilogy": {
+  "studio": "Midway",
   "year": "1996"
  },
  "playstation__need-for-speed-high-stakes": {
@@ -13725,6 +14039,7 @@
   "year": "1998"
  },
  "playstation__star-trek-deep-space-nine-fallen": {
+  "studio": "The Collective",
   "year": "1999"
  },
  "playstation__star-trek-invasion": {
@@ -14624,6 +14939,9 @@
   "studio": "Square Enix",
   "year": "2005"
  },
+ "ps2__front-mission-5-scars-of-war": {
+  "year": "2005"
+ },
  "ps2__gauntlet-seven-sorrows": {
   "studio": "Midway Games",
   "year": "2005"
@@ -14786,6 +15104,16 @@
  },
  "ps2__legaia-2-duel-saga": {
   "studio": "Contrail",
+  "year": "2002"
+ },
+ "ps2__legend-of-spyro-new-beginning": {
+  "studio": "Krome Studios",
+  "year": "2006"
+ },
+ "ps2__lord-of-rings-third-age": {
+  "year": "2004"
+ },
+ "ps2__lord-of-rings-two-towers": {
   "year": "2002"
  },
  "ps2__manhunt": {
@@ -15040,6 +15368,10 @@
   "studio": "Nautilus",
   "year": "2006"
  },
+ "ps2__shadow-hedgehog": {
+  "studio": "Sega Studio USA",
+  "year": "2005"
+ },
  "ps2__shadow-of-colossus": {
   "studio": "Team Ico",
   "year": "2005"
@@ -15180,6 +15512,10 @@
   "studio": "Taito",
   "year": "2004"
  },
+ "ps2__super-bust-move": {
+  "studio": "Taito",
+  "year": "2004"
+ },
  "ps2__tales-of-abyss": {
   "studio": "Namco Tales Studio",
   "year": "2005"
@@ -15235,6 +15571,10 @@
  "ps2__tom-clancy-s-ghost-recon-2": {
   "studio": "Ubisoft Shanghai",
   "year": "2004"
+ },
+ "ps2__tomb-raider-angel-of-darkness": {
+  "studio": "Core Design",
+  "year": "2003"
  },
  "ps2__tomb-raider-legend": {
   "studio": "Crystal Dynamics",
@@ -15315,6 +15655,10 @@
  "ps2__wipeout-fusion": {
   "studio": "Studio Liverpool",
   "year": "2002"
+ },
+ "ps2__wizardry-tale-of-forsaken-land": {
+  "studio": "Media.Vision",
+  "year": "2001"
  },
  "ps2__wizardry-tale-of-the-forsaken-land": {
   "studio": "Racjin",
@@ -15608,6 +15952,10 @@
   "studio": "Nippon Ichi Software",
   "year": "2013"
  },
+ "ps3__disgaea-d2-brighter-darkness": {
+  "studio": "Nippon Ichi Software",
+  "year": "2012"
+ },
  "ps3__disney-pixar-toy-story-3": {
   "studio": "Avalanche Software",
   "year": "2010"
@@ -15816,6 +16164,10 @@
   "studio": "Traveller's Tales",
   "year": "2013"
  },
+ "ps3__lego-star-wars-iii-clone-wars": {
+  "studio": "Traveller's Tales",
+  "year": "2011"
+ },
  "ps3__lego-star-wars-iii-the-clone-wars": {
   "studio": "Traveller's Tales",
   "year": "2011"
@@ -15843,6 +16195,10 @@
  "ps3__littlebigplanet-karting": {
   "studio": "United Front Games",
   "year": "2012"
+ },
+ "ps3__lord-of-rings-war-in-north": {
+  "studio": "Snowblind Studios",
+  "year": "2011"
  },
  "ps3__lost-planet-extreme-condition-colonies-edition": {
   "studio": "Capcom",
@@ -15936,6 +16292,10 @@
   "studio": "EA Black Box",
   "year": "2007"
  },
+ "ps3__need-for-speed-run": {
+  "studio": "Black Box",
+  "year": "2011"
+ },
  "ps3__need-for-speed-shift-2-unleashed": {
   "studio": "Slightly Mad Studios",
   "year": "2011"
@@ -16012,6 +16372,10 @@
   "studio": "Ubisoft Montreal",
   "year": "2008"
  },
+ "ps3__prince-of-persia-forgotten-sands": {
+  "studio": "Ubisoft Montreal",
+  "year": "2010"
+ },
  "ps3__prince-of-persia-the-forgotten-sands": {
   "studio": "Ubisoft Montreal",
   "year": "2010"
@@ -16043,6 +16407,10 @@
  "ps3__ratchet-and-clank-future-tools-of-destruction": {
   "studio": "Insomniac Games",
   "year": "2007"
+ },
+ "ps3__ratchet-and-clank-into-nexus": {
+  "studio": "Insomniac Games",
+  "year": "2013"
  },
  "ps3__ratchet-and-clank-into-the-nexus": {
   "studio": "Insomniac Games",
@@ -16540,6 +16908,10 @@
   "studio": "Arkane Studios",
   "year": "2016"
  },
+ "ps4__dishonored-death-of-outsider": {
+  "studio": "Arkane Studios",
+  "year": "2017"
+ },
  "ps4__dishonored-death-of-the-outsider": {
   "studio": "Arkane Studios",
   "year": "2017"
@@ -16587,6 +16959,10 @@
  "ps4__elden-ring": {
   "studio": "FromSoftware",
   "year": "2022"
+ },
+ "ps4__elden-ring-shadow-of-erdtree": {
+  "studio": "FromSoftware",
+  "year": "2024"
  },
  "ps4__elden-ring-shadow-of-the-erdtree": {
   "studio": "FromSoftware",
@@ -16751,6 +17127,10 @@
  "ps4__kingdom-hearts-melody-of-memory": {
   "studio": "h.a.n.d. Inc.",
   "year": "2020"
+ },
+ "ps4__lara-croft-and-temple-of-osiris": {
+  "studio": "Crystal Dynamics",
+  "year": "2014"
  },
  "ps4__lara-croft-and-the-temple-of-osiris": {
   "studio": "Crystal Dynamics",
@@ -17156,6 +17536,14 @@
   "studio": "PlatinumGames",
   "year": "2017"
  },
+ "ps4__walking-dead-final-season": {
+  "studio": "Telltale Games",
+  "year": "2018"
+ },
+ "ps4__walking-dead-michonne": {
+  "studio": "Telltale Games",
+  "year": "2016"
+ },
  "ps4__what-remains-of-edith-finch": {
   "studio": "Giant Sparrow",
   "year": "2017"
@@ -17427,6 +17815,10 @@
  "ps5__elden-ring": {
   "studio": "FromSoftware",
   "year": "2022"
+ },
+ "ps5__elden-ring-shadow-of-erdtree": {
+  "studio": "FromSoftware",
+  "year": "2024"
  },
  "ps5__elden-ring-shadow-of-the-erdtree": {
   "studio": "FromSoftware",
@@ -17784,6 +18176,10 @@
   "studio": "NeoBards Entertainment",
   "year": "2025"
  },
+ "ps5__silent-hill-short-message": {
+  "studio": "Konami",
+  "year": "2024"
+ },
  "ps5__silent-hill-the-short-message": {
   "studio": "Konami",
   "year": "2024"
@@ -17888,6 +18284,10 @@
   "studio": "poncle",
   "year": "2024"
  },
+ "ps5__walking-dead-destinies": {
+  "studio": "Ballistic Moon",
+  "year": "2023"
+ },
  "ps5__warhammer-40-000-space-marine-2": {
   "studio": "Saber Interactive",
   "year": "2024"
@@ -17921,6 +18321,7 @@
   "year": "2007"
  },
  "psp__burnout-legends": {
+  "studio": "Bugbear Entertainment",
   "year": "2005"
  },
  "psp__call-of-duty-roads-to-victory": {
@@ -17951,6 +18352,7 @@
   "year": "2006"
  },
  "psp__fifa-street-2": {
+  "studio": "EA Canada",
   "year": "2006"
  },
  "psp__fight-night-round-3": {
@@ -18038,6 +18440,7 @@
   "year": "2006"
  },
  "psp__mercury-archer-maclean-s-mercury": {
+  "studio": "Awesome Play",
   "year": "2005"
  },
  "psp__metal-gear-ac-d": {
@@ -18197,6 +18600,7 @@
   "year": "2007"
  },
  "psp__star-wars-force-unleashed": {
+  "studio": "Krome Studios",
   "year": "2008"
  },
  "psp__star-wars-lethal-alliance": {
@@ -18658,6 +19062,7 @@
   "year": "1996"
  },
  "saturn__albert-odyssey-legend-of-eldean": {
+  "studio": "Success",
   "year": "1996"
  },
  "saturn__athlete-kings": {
@@ -18665,6 +19070,7 @@
   "year": "1996"
  },
  "saturn__baku-baku-animal": {
+  "studio": "Sega",
   "year": "1995"
  },
  "saturn__battle-garegga": {
@@ -18688,7 +19094,11 @@
   "year": "1998"
  },
  "saturn__clockwork-knight": {
+  "studio": "Sega",
   "year": "1994"
+ },
+ "saturn__clockwork-knight-1-and-2": {
+  "studio": "Sega"
  },
  "saturn__command-and-conquer": {
   "studio": "Westwood Studios",
@@ -18728,6 +19138,9 @@
  "saturn__die-hard-trilogy": {
   "studio": "Probe Entertainment",
   "year": "1996"
+ },
+ "saturn__dragon-ball-z-shin-butoden": {
+  "year": "1995"
  },
  "saturn__dragon-force-ii": {
   "studio": "Sega / Career Soft",
@@ -18836,11 +19249,15 @@
   "studio": "Sega AM2",
   "year": "1997"
  },
+ "saturn__sega-worldwide-soccer": {
+  "studio": "Sega"
+ },
  "saturn__shienryu": {
   "studio": "Warashi",
   "year": "1997"
  },
  "saturn__shining-holy-ark": {
+  "studio": "Camelot Software Planning",
   "year": "1996"
  },
  "saturn__shining-wisdom": {
@@ -19038,6 +19455,7 @@
   "year": "1991"
  },
  "snes__arkanoid-doh-it-again": {
+  "studio": "Taito",
   "year": "1997"
  },
  "snes__axelay": {
@@ -19193,12 +19611,15 @@
   "year": "1994"
  },
  "snes__nba-jam": {
+  "studio": "Iguana Entertainment",
   "year": "1994"
  },
  "snes__nhl-94": {
+  "studio": "EA Canada",
   "year": "1993"
  },
  "snes__nhl-96": {
+  "studio": "EA Canada",
   "year": "1995"
  },
  "snes__nigel-mansell-s-world-championship-racing": {
@@ -19231,6 +19652,9 @@
   "year": "1992"
  },
  "snes__rendering-ranger-r2": {},
+ "snes__robocop-versus-terminator": {
+  "year": "1993"
+ },
  "snes__robocop-versus-the-terminator": {
   "studio": "Interplay (Team Rivet)",
   "year": "1993"
@@ -19568,6 +19992,10 @@
   "studio": "PlatinumGames",
   "year": "2022"
  },
+ "switch__bayonetta-origins-cereza-and-lost-demon": {
+  "studio": "PlatinumGames",
+  "year": "2023"
+ },
  "switch__bayonetta-origins-cereza-and-the-lost-demon": {
   "studio": "PlatinumGames",
   "year": "2023"
@@ -19591,6 +20019,10 @@
  "switch__burnout-paradise-remastered": {
   "studio": "Stellar Entertainment",
   "year": "2020"
+ },
+ "switch__cadence-of-hyrule-crypt-of-necrodancer-featuring-legend-of-zelda": {
+  "studio": "Brace Yourself Games",
+  "year": "2019"
  },
  "switch__cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda": {
   "studio": "Brace Yourself Games",
@@ -19637,6 +20069,10 @@
   "year": "2021"
  },
  "switch__disgaea-7-vows-of-the-virtueless": {
+  "studio": "Nippon Ichi Software",
+  "year": "2023"
+ },
+ "switch__disgaea-7-vows-of-virtueless": {
   "studio": "Nippon Ichi Software",
   "year": "2023"
  },
@@ -19711,6 +20147,10 @@
  "switch__hollow-knight-silksong": {
   "studio": "Team Cherry",
   "year": "2025"
+ },
+ "switch__house-of-dead-remake": {
+  "studio": "MegaPixel Studio",
+  "year": "2021"
  },
  "switch__hyper-light-drifter-special-edition": {
   "studio": "Heart Machine",
@@ -19844,6 +20284,10 @@
   "studio": "Bandai Namco Studios",
   "year": "2021"
  },
+ "switch__new-pokemon-snap": {
+  "studio": "Bandai Namco Studios",
+  "year": "2021"
+ },
  "switch__new-super-mario-bros-u-deluxe": {
   "studio": "Nintendo EAD",
   "year": "2012"
@@ -19899,6 +20343,10 @@
  "switch__pokemon-legends-arceus": {
   "studio": "Game Freak",
   "year": "2022"
+ },
+ "switch__pokemon-let-s-go-pikachu-let-s-go-eevee": {
+  "studio": "Game Freak",
+  "year": "2018"
  },
  "switch__pokemon-scarlet-and-violet": {
   "studio": "Game Freak",
@@ -20020,6 +20468,10 @@
   "studio": "Square Enix",
   "year": "2022"
  },
+ "switch__tales-from-borderlands": {
+  "studio": "Telltale Games",
+  "year": "2019"
+ },
  "switch__tales-from-the-borderlands": {
   "studio": "Telltale Games",
   "year": "2021"
@@ -20091,6 +20543,10 @@
  "switch__xenoblade-chronicles-2": {
   "studio": "Monolith Soft",
   "year": "2017"
+ },
+ "switch__xenoblade-chronicles-2-torna-golden-country": {
+  "studio": "Monolith Soft",
+  "year": "2018"
  },
  "switch__xenoblade-chronicles-2-torna-the-golden-country": {
   "studio": "Monolith Soft",
@@ -20213,15 +20669,18 @@
   "year": "1994"
  },
  "vic20__adventureland": {
+  "studio": "Adventure International",
   "year": "1982"
  },
  "vic20__avenger": {
+  "studio": "Commodore",
   "year": "1982"
  },
  "vic20__cosmic-cruncher": {
   "year": "1982"
  },
  "vic20__gorf": {
+  "studio": "Roklan",
   "year": "1983"
  },
  "vic20__gridrunner": {
@@ -20229,12 +20688,15 @@
   "year": "1982"
  },
  "vic20__jelly-monsters": {
+  "studio": "HAL Laboratory",
   "year": "1982"
  },
  "vic20__jupiter-lander": {
+  "studio": "HAL Laboratory",
   "year": "1981"
  },
  "vic20__radar-rat-race": {
+  "studio": "HAL Laboratory",
   "year": "1982"
  },
  "virtual-boy__3-d-tetris": {
@@ -20981,6 +21443,10 @@
   "studio": "Bandai Namco Studios / Game Freak",
   "year": "2016"
  },
+ "wii-u__pokken-tournament": {
+  "studio": "Bandai Namco Studios",
+  "year": "2016"
+ },
  "wii-u__rayman-legends": {
   "studio": "Ubisoft Montpellier",
   "year": "2013"
@@ -21225,8 +21691,16 @@
   "studio": "Monster Games",
   "year": "2006"
  },
+ "wii__final-fantasy-crystal-chronicles-crystal-bearers": {
+  "studio": "Square Enix",
+  "year": "2009"
+ },
  "wii__final-fantasy-crystal-chronicles-my-life-as-a-king": {
   "studio": "Square Enix",
+  "year": "2008"
+ },
+ "wii__final-fantasy-crystal-chronicles-my-life-as-king": {
+  "studio": "h.a.n.d",
   "year": "2008"
  },
  "wii__final-fantasy-crystal-chronicles-the-crystal-bearers": {
@@ -21281,6 +21755,9 @@
   "studio": "Mistwalker",
   "year": "2011"
  },
+ "wii__legend-of-spyro-eternal-night": {
+  "year": "2007"
+ },
  "wii__legend-of-zelda-skyward-sword": {
   "studio": "Nintendo EAD",
   "year": "2011"
@@ -21300,6 +21777,9 @@
  "wii__little-king-s-story": {
   "studio": "Cing",
   "year": "2009"
+ },
+ "wii__lord-of-rings-aragorn-s-quest": {
+  "year": "2010"
  },
  "wii__lostwinds": {
   "studio": "Frontier Developments",
@@ -21444,6 +21924,14 @@
  "wii__skate-it": {
   "studio": "EA Black Box",
   "year": "2008"
+ },
+ "wii__sonic-and-black-knight": {
+  "studio": "Sonic Team",
+  "year": "2009"
+ },
+ "wii__sonic-and-secret-rings": {
+  "studio": "Sonic Team",
+  "year": "2007"
  },
  "wii__sonic-and-sega-all-stars-racing": {
   "studio": "Sumo Digital",
@@ -21805,6 +22293,14 @@
   "studio": "Obsidian Entertainment",
   "year": "2010"
  },
+ "xbox-360__amazing-spider-man": {
+  "studio": "Beenox",
+  "year": "2012"
+ },
+ "xbox-360__amazing-spider-man-2": {
+  "studio": "Beenox",
+  "year": "2014"
+ },
  "xbox-360__armored-core-4": {
   "studio": "FromSoftware",
   "year": "2007"
@@ -22009,6 +22505,10 @@
   "studio": "Blue Castle Games",
   "year": "2010"
  },
+ "xbox-360__dead-rising-2-off-record": {
+  "studio": "Capcom Vancouver",
+  "year": "2011"
+ },
  "xbox-360__dead-rising-2-off-the-record": {
   "studio": "Capcom Vancouver",
   "year": "2011"
@@ -22104,6 +22604,10 @@
  "xbox-360__fable-iii": {
   "studio": "Lionhead Studios",
   "year": "2010"
+ },
+ "xbox-360__fable-journey": {
+  "studio": "Lionhead Studios",
+  "year": "2012"
  },
  "xbox-360__fable-the-journey": {
   "studio": "Lionhead Studios",
@@ -22269,6 +22773,10 @@
   "studio": "Team Bondi",
   "year": "2011"
  },
+ "xbox-360__lara-croft-and-guardian-of-light": {
+  "studio": "Crystal Dynamics",
+  "year": "2010"
+ },
  "xbox-360__lara-croft-and-the-guardian-of-light": {
   "studio": "Crystal Dynamics",
   "year": "2010"
@@ -22285,6 +22793,10 @@
   "studio": "Valve",
   "year": "2009"
  },
+ "xbox-360__legend-of-spyro-dawn-of-dragon": {
+  "studio": "Etranges Libellules",
+  "year": "2008"
+ },
  "xbox-360__lightning-returns-final-fantasy-xiii": {
   "studio": "Square Enix",
   "year": "2014"
@@ -22292,6 +22804,10 @@
  "xbox-360__limbo": {
   "studio": "Playdead",
   "year": "2010"
+ },
+ "xbox-360__lord-of-rings-conquest": {
+  "studio": "Pandemic Studios",
+  "year": "2009"
  },
  "xbox-360__lost-odyssey": {
   "studio": "Mistwalker/feelplus",
@@ -22368,6 +22884,10 @@
  "xbox-360__need-for-speed-prostreet": {
   "studio": "EA Black Box",
   "year": "2007"
+ },
+ "xbox-360__need-for-speed-run": {
+  "studio": "EA Black Box",
+  "year": "2011"
  },
  "xbox-360__need-for-speed-shift-2-unleashed": {
   "studio": "Slightly Mad Studios",
@@ -22505,6 +23025,14 @@
   "studio": "Sonic Team",
   "year": "2010"
  },
+ "xbox-360__sonic-hedgehog-4-episode-i": {
+  "studio": "Dimps",
+  "year": "2010"
+ },
+ "xbox-360__sonic-hedgehog-4-episode-ii": {
+  "studio": "Sonic Team",
+  "year": "2012"
+ },
  "xbox-360__sonic-the-hedgehog-4-episode-i": {
   "studio": "Sonic Team / Dimps",
   "year": "2010"
@@ -22572,6 +23100,10 @@
  "xbox-360__team-fortress-2": {
   "studio": "Valve",
   "year": "2007"
+ },
+ "xbox-360__teenage-mutant-ninja-turtles-out-of-shadows": {
+  "studio": "Red Fly Studio",
+  "year": "2013"
  },
  "xbox-360__teenage-mutant-ninja-turtles-out-of-the-shadows": {
   "studio": "Red Fly Studio",
@@ -22936,6 +23468,10 @@
  "xbox-one__elden-ring": {
   "studio": "FromSoftware",
   "year": "2022"
+ },
+ "xbox-one__elden-ring-shadow-of-erdtree": {
+  "studio": "FromSoftware",
+  "year": "2024"
  },
  "xbox-one__elden-ring-shadow-of-the-erdtree": {
   "studio": "FromSoftware",
@@ -23664,6 +24200,10 @@
  "xbox-series__elden-ring": {
   "studio": "FromSoftware",
   "year": "2022"
+ },
+ "xbox-series__elden-ring-shadow-of-erdtree": {
+  "studio": "FromSoftware",
+  "year": "2024"
  },
  "xbox-series__elden-ring-shadow-of-the-erdtree": {
   "studio": "FromSoftware",
