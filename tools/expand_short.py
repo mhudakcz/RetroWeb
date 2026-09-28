@@ -30,6 +30,10 @@ MIN = int(opt("--min", 1600))
 SIZE = int(opt("--size", 20))
 PLATS = opt("--platforms", "")
 wanted = set(PLATS.split(",")) if PLATS else None
+# Ve výchozím stavu bere jen hry, které článek mají a je krátký. S --chybejici
+# vezme naopak ty, které nemají žádný text — na stránce jim pak zbyde jen
+# teaser a tabulka údajů. Jako podklad se jim dá aspoň kratší `detail`.
+CHYBEJICI = "--chybejici" in args
 
 d = json.loads((ROOT / "src/data/dataset.json").read_text("utf-8"))
 
@@ -39,7 +43,11 @@ for p in d["platforms"]:
         continue
     for g in p["games"]:
         art = g.get("article") or ""
-        if not art or len(art) >= MIN:
+        if CHYBEJICI:
+            if art:
+                continue
+            art = g.get("detail") or ""
+        elif not art or len(art) >= MIN:
             continue
         items.append({
             "slug": g["slug"],
