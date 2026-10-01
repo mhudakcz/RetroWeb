@@ -1048,6 +1048,19 @@ ITCH_OK = {"pico-8", "tic-80", "game-watch", "web"}  # web: rada prohlizecovek z
 STEAM_MIN_PLATFORM_YEAR = 2000
 
 
+def _dost_nova(g, od=STEAM_MIN_PLATFORM_YEAR):
+    """Je hra z roku `od` nebo novejsiho?
+
+    Rok u hry muze chybet uplne nebo byt zapsany i slovy — "1993 (DX 1998)",
+    "1996 (JP) / 1998 (West)". Drivejsi podminka na nej volala isdigit() na
+    hodnote s dosazenou nulou, ale int() uz na puvodni: u hry bez roku tak
+    stráž propustila None a cely pruchod Steamu spadl na TypeError. Navic
+    kazdy rok se zavorkou propadl, i kdyz ho slo precist.
+    """
+    m = P.re.search(r"\d{4}", str(g.get("year") or ""))
+    return bool(m) and int(m.group()) >= od
+
+
 def _itch_search(name):
     """Vrátí list (title, url) z itch.io vyhledávání."""
     url = "https://itch.io/search?" + urllib.parse.urlencode({"q": name})
@@ -1260,8 +1273,7 @@ def fetch_games_steam(only=None):
         missing = [g for g in plat["games"] if not g.get("image")]
         if prubezna:
             missing = [g for g in missing
-                       if str(g.get("year") or "0").isdigit()
-                       and int(g["year"]) >= STEAM_MIN_PLATFORM_YEAR]
+                       if _dost_nova(g)]
         if not missing:
             continue
         out = IMG / "games" / slug
@@ -1497,8 +1509,7 @@ def fetch_games_gog(only=None, shots_only=False):
             cile = [g for g in plat["games"] if not g.get("image")]
         if prubezna:
             cile = [g for g in cile
-                    if str(g.get("year") or "0").isdigit()
-                    and int(g["year"]) >= STEAM_MIN_PLATFORM_YEAR]
+                    if _dost_nova(g)]
         if not cile:
             continue
         out = IMG / "games" / slug
@@ -1709,8 +1720,7 @@ def fetch_games_steam_shots(only=None):
         targets = [g for g in plat["games"] if g.get("image") and len(g.get("gallery") or []) < 10]
         if prubezna:
             targets = [g for g in targets
-                       if str(g.get("year") or "0").isdigit()
-                       and int(g["year"]) >= STEAM_MIN_PLATFORM_YEAR]
+                       if _dost_nova(g)]
         if not targets:
             continue
         out = IMG / "games" / slug
