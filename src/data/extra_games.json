@@ -981,6 +981,66 @@
    "genre": "party / mikrohry",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Dead or Alive Dimensions",
+   "genre": "bojová hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Hyrule Warriors Legends",
+   "genre": "Hack and slash / Musou akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Luigi's Mansion",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Minecraft: New Nintendo 3DS Edition",
+   "genre": "Sandbox / přežití",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Rayman Origins",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Super Mario Maker for Nintendo 3DS",
+   "genre": "Plošinovka / editor levelů",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tales of the Abyss",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Poochy & Yoshi's Woolly World",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Captain Toad: Treasure Tracker",
+   "genre": "plošinovka s hádankami",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest VIII: Journey of the Cursed King",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
   }
  ],
  "amiga": [
@@ -1448,6 +1508,36 @@
    "name": "RoboCop 3",
    "genre": "akční simulace / plošinovka",
    "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Albion",
+   "genre": "akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ishar 2: Messengers of Doom",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ishar 3: The Seven Gates of Infinity",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Top Gear 2",
+   "genre": "Závodní / arkádové",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Flashback: The Quest for Identity",
+   "genre": "akční plošinovka",
+   "length": "M",
    "flags": []
   }
  ],
@@ -2817,6 +2907,294 @@
   {
    "name": "Virtua Tennis 3",
    "genre": "sportovní / tenis",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Gradius IV: Fukkatsu",
+   "genre": "Horizontální shoot 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Time Crisis 4",
+   "genre": "Střílečka se světelnou zbraní",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Altered Beast",
+   "genre": "Akční / mlátička (beat 'em up)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Ghost Squad",
+   "genre": "světelná pistolová střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Gradius III",
+   "genre": "shoot 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Joe & Mac: Caveman Ninja",
+   "genre": "akční plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Killer Instinct",
+   "genre": "bojová hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Manx TT Super Bike",
+   "genre": "Závodní hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Mars Matrix: Eternal Shooter Kouenkan",
+   "genre": "shoot 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Marvel Super Heroes vs. Street Fighter",
+   "genre": "bojová hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Marvel vs. Capcom 2: New Age of Heroes",
+   "genre": "bojová hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "DecAthlete",
+   "genre": "sportovní arkáda (atletika)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "NBA Jam Tournament Edition",
+   "genre": "arkádový basketbal",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Out Run",
+   "genre": "Závodní arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "OutRun 2",
+   "genre": "Závodní arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Radiant Silvergun",
+   "genre": "Vertikální shoot 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "RayStorm",
+   "genre": "Vertikální shoot 'em up (3D)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Ridge Racer",
+   "genre": "Závodní arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Rival Schools: United by Fate",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Samba de Amigo",
+   "genre": "Rytmická hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sega Bass Fishing",
+   "genre": "Rybářská simulace",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sega Touring Car Championship",
+   "genre": "Závodní hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Soulcalibur",
+   "genre": "3D bojovka se zbraněmi",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Soulcalibur II",
+   "genre": "3D bojovka se zbraněmi",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Soukyuu Gurentai",
+   "genre": "Vertikální střílečka (shmup)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Street Fighter Alpha 2",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "2020 Super Baseball",
+   "genre": "Sportovní hra (baseball)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Super Hang-On",
+   "genre": "Závodní",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Super Monkey Ball",
+   "genre": "Akční / skill hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Super Off Road",
+   "genre": "Závodní",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Teenage Mutant Ninja Turtles: Turtles in Time",
+   "genre": "Beat 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Tekken 3",
+   "genre": "Bojovka 3D",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Tekken Tag Tournament",
+   "genre": "Bojovka 3D",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Tekken 5",
+   "genre": "Bojovka 3D",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Bloody Roar 2",
+   "genre": "bojová hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Bonanza Bros",
+   "genre": "akční plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "The House of the Dead III",
+   "genre": "Lightgun rail shooter",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Time Crisis 3",
+   "genre": "Lightgun střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "U.N. Squadron",
+   "genre": "Horizontální střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Virtua Fighter 4",
+   "genre": "3D bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Virtua Racing",
+   "genre": "Závodní",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Virtua Tennis",
+   "genre": "Sport",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Virtual On: Cyber Troopers",
+   "genre": "Mechová akce / 3D bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "X-Men vs. Street Fighter",
+   "genre": "2D bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Zero Wing",
+   "genre": "Horizontální střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Dance Dance Revolution",
+   "genre": "hudební/taneční",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Darius Gaiden",
+   "genre": "střílečka (shoot 'em up)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Fighting Vipers",
+   "genre": "bojová hra",
    "length": "S",
    "flags": []
   }
@@ -4554,6 +4932,30 @@
    "genre": "roguelike (dungeon crawler)",
    "length": "M",
    "flags": []
+  },
+  {
+   "name": "Ishar 2: Messengers of Doom",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ishar 3: The Seven Gates of Infinity",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ishar: Legend of the Fortress",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Oxyd",
+   "genre": "Logická hra",
+   "length": "L",
+   "flags": []
   }
  ],
  "c64": [
@@ -5046,6 +5448,42 @@
    "genre": "roguelike (dungeon crawler)",
    "length": "M",
    "flags": []
+  },
+  {
+   "name": "Pool of Radiance",
+   "genre": "Taktické RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Red Storm Rising",
+   "genre": "Simulace ponorky",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Shadow of the Beast",
+   "genre": "Akční plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Test Drive II: The Duel",
+   "genre": "Závodní hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ultima VI: The False Prophet",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Zak McKracken and the Alien Mindbenders",
+   "genre": "Point-and-click adventura",
+   "length": "L",
+   "flags": []
   }
  ],
  "cardboard": [
@@ -5437,6 +5875,44 @@
    "genre": "párty hra",
    "length": "M",
    "flags": []
+  },
+  {
+   "name": "Hidden & Dangerous",
+   "genre": "taktická střílečka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Re-Volt",
+   "genre": "Závodní arkáda",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Resident Evil 3: Nemesis",
+   "genre": "Survival horror",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Unreal Tournament",
+   "genre": "Arénová střílečka (FPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Worms Armageddon",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dino Crisis",
+   "genre": "Survival horor",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
   }
  ],
  "game-boy": [
@@ -6089,6 +6565,30 @@
    "name": "Wizardry Gaiden II: Curse of the Ancient Emperor",
    "genre": "RPG (dungeon crawler)",
    "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Killer Instinct",
+   "genre": "bojová hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Mortal Kombat II",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "The Lion King",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Cool Spot",
+   "genre": "plošinovka",
+   "length": "S",
    "flags": []
   }
  ],
@@ -6775,6 +7275,114 @@
    "genre": "logická arkáda",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Crash Bandicoot Purple: Ripto's Rampage",
+   "genre": "plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Donkey Kong: King of Swing",
+   "genre": "plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Mortal Kombat: Deadly Alliance",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed: Most Wanted",
+   "genre": "Arkádové závodění",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed: Underground 2",
+   "genre": "Arkádové závodění",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Gyakuten Saiban",
+   "genre": "Adventura / vizuální novela",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Spider-Man 2",
+   "genre": "Akční hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Street Fighter Alpha 3",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Super Ghouls 'n Ghosts",
+   "genre": "Plošinovka / akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Incredibles",
+   "genre": "Akční plošinovka / beat 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "The Lord of the Rings: The Return of the King",
+   "genre": "Taktické RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Sims Bustin' Out",
+   "genre": "Simulátor života",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Urbz: Sims in the City",
+   "genre": "Simulátor života",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell",
+   "genre": "Stealth akce",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "ChuChu Rocket!",
+   "genre": "logická arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Donkey Kong Country 2",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Donkey Kong Country 3",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Final Fight One",
+   "genre": "mlátička (beat 'em up)",
+   "length": "S",
+   "flags": []
   }
  ],
  "game-boy-color": [
@@ -7355,6 +7963,18 @@
    "genre": "puzzle",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Disney's Tarzan",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Croc: Legend of the Gobbos",
+   "genre": "plošinovka",
+   "length": "S",
+   "flags": []
   }
  ],
  "game-gear": [
@@ -7409,6 +8029,54 @@
    "genre": "Sport / Baseball",
    "length": "S",
    "name": "World Series Baseball"
+  },
+  {
+   "name": "Mortal Kombat II",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "NBA Jam",
+   "genre": "arkádový basketbal",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Ristar",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sonic the Hedgehog 2",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Dr. Robotnik's Mean Bean Machine",
+   "genre": "logická hra (puzzle)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Dynamite Headdy",
+   "genre": "plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Ecco the Dolphin",
+   "genre": "akční adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Ecco: The Tides of Time",
+   "genre": "akční adventura",
+   "length": "S",
+   "flags": []
   }
  ],
  "game-watch": [
@@ -8075,6 +8743,24 @@
    "name": "Viewtiful Joe: Red Hot Rumble",
    "genre": "bojová hra / party",
    "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Donkey Konga 2",
+   "genre": "rytmická hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Legend of Zelda: Ocarina of Time - Master Quest",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Capcom vs. SNK 2 EO",
+   "genre": "bojová hra",
+   "length": "M",
    "flags": []
   }
  ],
@@ -8966,6 +9652,30 @@
    "genre": "Akční střílečka",
    "length": "S",
    "name": "Operation Wolf"
+  },
+  {
+   "name": "Altered Beast",
+   "genre": "Akční / mlátička (beat 'em up)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sonic the Hedgehog 2",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Bonanza Bros",
+   "genre": "akční plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Ecco the Dolphin",
+   "genre": "akční adventura",
+   "length": "S",
+   "flags": []
   }
  ],
  "mega-cd": [
@@ -9729,6 +10439,78 @@
    "name": "Teenage Mutant Ninja Turtles: Tournament Fighters",
    "genre": "bojová hra (fighting)",
    "length": "S",
+   "flags": []
+  },
+  {
+   "name": "FIFA Soccer 95",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Micro Machines",
+   "genre": "Závodní hra z ptačí perspektivy",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "NBA Jam Tournament Edition",
+   "genre": "arkádový basketbal",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sensible Soccer",
+   "genre": "Fotbal z ptačí perspektivy",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Speedball 2: Brutal Deluxe",
+   "genre": "Sportovní akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Steel Empire",
+   "genre": "Horizontální střílečka (shoot 'em up)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Syndicate",
+   "genre": "Taktika v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Lion King",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Theme Park",
+   "genre": "Ekonomická simulace",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Top Gear 2",
+   "genre": "Závodní / arkádové",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "F-15 Strike Eagle II",
+   "genre": "letecká simulace",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Flashback: The Quest for Identity",
+   "genre": "akční plošinovka",
+   "length": "M",
    "flags": []
   }
  ],
@@ -11987,6 +12769,204 @@
    "genre": "RPG (dungeon crawler)",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Asphalt Overdrive",
+   "genre": "Arkádové závody",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Asphalt Xtreme",
+   "genre": "Off-roadové arkádové závody",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Command & Conquer: Rivals",
+   "genre": "real-time strategie",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy Dimensions",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Worms 3",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ghost Trick: Phantom Detective",
+   "genre": "adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Apex Legends Mobile",
+   "genre": "battle royale (FPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Gwent: The Witcher Card Game",
+   "genre": "karetní hra / strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Happy Game",
+   "genre": "adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Magic: The Gathering Arena",
+   "genre": "Digitální karetní hra (TCG)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Atlantic Fleet",
+   "genre": "taktická válečná strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Attentat 1942",
+   "genre": "interaktivní dokument / adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Professor Layton and the Curious Village",
+   "genre": "Logická adventura / hádanky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "RuneScape",
+   "genre": "MMORPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Secret of Mana",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Civilization Revolution",
+   "genre": "tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Beneath a Steel Sky",
+   "genre": "adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Sonic the Hedgehog 2",
+   "genre": "Plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Super Monkey Ball",
+   "genre": "Akční / skill hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Last Express",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Witness",
+   "genre": "Logická hra z první osoby",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "What Remains of Edith Finch",
+   "genre": "Narativní adventura / walking simulator",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "World of Goo",
+   "genre": "Fyzikální logická hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Corpse Party: Blood Drive",
+   "genre": "survival horor / vizuální novela",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Crazy Taxi",
+   "genre": "arkádové závody",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Dead by Daylight Mobile",
+   "genre": "asymetrická multiplayerová horor akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest IV: Chapters of the Chosen",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest V: Hand of the Heavenly Bride",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest VI: Realms of Revelation",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest VIII: Journey of the Cursed King",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Enter the Gungeon",
+   "genre": "roguelite akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy VIII",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Flower",
+   "genre": "meditativní adventura",
+   "length": "S",
+   "flags": []
   }
  ],
  "msx": [
@@ -12208,6 +13188,72 @@
    "name": "Turok 3: Shadow of Oblivion",
    "genre": "akční střílečka (FPS)",
    "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Hexen",
+   "genre": "akční RPG / fantasy FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Bangai-O",
+   "genre": "run and gun / arkádová akce",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Quake",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Quake II",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Re-Volt",
+   "genre": "Závodní arkáda",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Resident Evil 2",
+   "genre": "Survival horor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Spider-Man",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "StarCraft 64",
+   "genre": "Strategie v reálném čase",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Tony Hawk's Pro Skater 2",
+   "genre": "Sportovní / skateboarding",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Worms Armageddon",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Duke Nukem 64",
+   "genre": "FPS / akce",
+   "length": "M",
    "flags": []
   }
  ],
@@ -13066,6 +14112,108 @@
    "genre": "tahová strategie",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Asphalt Urban GT 2",
+   "genre": "Arkádové závody",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Donkey Kong: Jungle Climber",
+   "genre": "plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Mario vs. Donkey Kong 2: March of the Minis",
+   "genre": "logická plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Mario vs. Donkey Kong: Minis March Again!",
+   "genre": "logická plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest Monsters: Joker",
+   "genre": "sbírání a trénink monster (RPG)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy: The 4 Heroes of Light",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Age of Empires: The Age of Kings",
+   "genre": "tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Might & Magic: Clash of Heroes",
+   "genre": "Logické RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed Carbon: Own the City",
+   "genre": "Závodní",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ni no Kuni: Shikkoku no Madōshi",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Rayman DS",
+   "genre": "3D plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Rayman Raving Rabbids",
+   "genre": "Minihry",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Civilization Revolution",
+   "genre": "tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Urbz: Sims in the City",
+   "genre": "Simulátor života",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Call of Duty: Modern Warfare 2",
+   "genre": "akční střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Colin McRae: DiRT 2",
+   "genre": "Závodní hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Exit DS",
+   "genre": "logická hra / plošinovka",
+   "length": "S",
+   "flags": []
   }
  ],
  "neogeo": [
@@ -13656,6 +14804,42 @@
    "name": "Splatterhouse: Wanpaku Graffiti",
    "genre": "akční plošinovka",
    "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Contra Force",
+   "genre": "run and gun akce",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Maniac Mansion",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Silent Service",
+   "genre": "ponorková simulace",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ultima: Exodus",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ultima: Warriors of Destiny",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Wizardry: Proving Grounds of the Mad Overlord",
+   "genre": "Dungeon crawler RPG",
+   "length": "L",
    "flags": []
   }
  ],
@@ -15505,6 +16689,142 @@
    "genre": "akční střílečka",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Command & Conquer: Sole Survivor",
+   "genre": "Akční multiplayer / arénová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 97",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 99",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 2001",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA Football 2002",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA Football 2003",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA Football 2004",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed II",
+   "genre": "Arkádové závodění",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Rayman 2: The Great Escape",
+   "genre": "3D plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Silent Hill 2: Director's Cut",
+   "genre": "Survival horror",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars Episode I: Racer",
+   "genre": "závodní hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars Episode I: The Phantom Menace",
+   "genre": "akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: Shadows of the Empire",
+   "genre": "Akční / třetí osoba",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Thief: Deadly Shadows",
+   "genre": "Stealth",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tomb Raider: The Last Revelation",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Turok 2: Seeds of Evil",
+   "genre": "Střílečka z pohledu první osoby",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Warhammer: Dark Omen",
+   "genre": "Real-time taktika",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dino Crisis",
+   "genre": "Survival horor",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Dino Crisis 2",
+   "genre": "Action / Survival horror",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Die Hard Trilogy",
+   "genre": "Akční (multižánrová)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Enemy Zero",
+   "genre": "survival horor",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy VIII",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
   }
  ],
  "pc-dos": [
@@ -16869,6 +18189,60 @@
    "name": "Return to Zork",
    "genre": "adventura",
    "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Wizardry II: The Knight of Diamonds",
+   "genre": "Dungeon crawler (RPG)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Wizardry III: Legacy of Llylgamyn",
+   "genre": "Dungeon crawler (RPG)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "King's Bounty",
+   "genre": "tahová strategie s RPG prvky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Rayman",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "SimCity 2000",
+   "genre": "budovatelska simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: Rebel Assault II - The Hidden Empire",
+   "genre": "Železniční střílečka (FMV)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Buck Rogers: Countdown to Doomsday",
+   "genre": "taktické RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Civilization II",
+   "genre": "tahová strategie (4X)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Destruction Derby",
+   "genre": "závodní hra / demoliční derby",
+   "length": "S",
    "flags": []
   }
  ],
@@ -20245,6 +21619,612 @@
    "genre": "Akční RPG",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Broken Sword: The Angel of Death",
+   "genre": "Point-and-click adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Command & Conquer: Red Alert 3 - Uprising",
+   "genre": "real-time strategie",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Quake Live",
+   "genre": "Arénová FPS (multiplayer)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Tom Clancy's Rainbow Six 3: Raven Shield",
+   "genre": "Taktická FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Worms Crazy Golf",
+   "genre": "Minigolf",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Alan Wake",
+   "genre": "psychologický thriller / akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "GRID Autosport",
+   "genre": "závodní hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Gears of War 4",
+   "genre": "Akční střílečka (TPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Gears of War: Ultimate Edition",
+   "genre": "akční střílečka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ghost Trick: Phantom Detective",
+   "genre": "adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ghost of Tsushima Director's Cut",
+   "genre": "akční adventura",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "God Eater 2: Rage Burst",
+   "genre": "akční RPG (hack and slash)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Guitar Hero III: Legends of Rock",
+   "genre": "rytmicka hudebni hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Hades",
+   "genre": "roguelike akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Halo 2",
+   "genre": "FPS",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Halo Infinite",
+   "genre": "FPS",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Halo Wars 2",
+   "genre": "real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Halo: Reach",
+   "genre": "FPS",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Heavy Rain",
+   "genre": "interaktivní drama / adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Horizon Forbidden West Complete Edition",
+   "genre": "akční RPG / open world",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Horizon Zero Dawn Complete Edition",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Intrepid Izzy",
+   "genre": "metroidvania / plosinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "It Takes Two",
+   "genre": "kooperativni akcni adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Arx Fatalis",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Journey",
+   "genre": "adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Lost Judgment",
+   "genre": "akční adventura / detektivní RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Mad Max",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Marvel's Spider-Man Remastered",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Marvel's Spider-Man: Miles Morales",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Metro 2033",
+   "genre": "FPS / survival horror",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Metro Exodus",
+   "genre": "FPS / survival horror",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Monster Hunter Rise",
+   "genre": "akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Monster Hunter: World",
+   "genre": "akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Never Alone",
+   "genre": "Logická plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "NieR:Automata",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Nioh: Complete Edition",
+   "genre": "Akční RPG (soulslike)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Nioh 2: The Complete Edition",
+   "genre": "Akční RPG (soulslike)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Octopath Traveler",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Overwatch",
+   "genre": "Týmová střílečka (hero shooter)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Persona 4 Golden",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Plants vs. Zombies",
+   "genre": "Tower defense",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "PlayerUnknown's Battlegrounds",
+   "genre": "Battle royale",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Ratchet & Clank: Rift Apart",
+   "genre": "Akční plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Red Dead Redemption 2",
+   "genre": "Western akce / open world",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Red Faction: Guerrilla",
+   "genre": "Akce / ničení prostředí",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Resident Evil 4",
+   "genre": "Survival horror / akční",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Returnal",
+   "genre": "Roguelike střílečka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Rise of the Tomb Raider",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Risen",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ryse: Son of Rome",
+   "genre": "akční hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "genre": "akční hra / survival FPS",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Bayonetta",
+   "genre": "Akční hra",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Shadow of the Tomb Raider",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Beyond: Two Souls",
+   "genre": "interaktivní drama",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sleeping Dogs",
+   "genre": "Akce s otevřeným světem",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Star Wars Jedi: Fallen Order",
+   "genre": "akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: Battlefront",
+   "genre": "Akční střílečka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: Battlefront II",
+   "genre": "Akční střílečka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: Jedi Knight II - Jedi Outcast",
+   "genre": "Akční hra z pohledu první a třetí osoby",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: Knights of the Old Republic II - The Sith Lords",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Stardew Valley",
+   "genre": "Farmářská simulace / RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Starfield",
+   "genre": "Akční RPG / vesmírná sandbox hra",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Stellar Blade",
+   "genre": "Akční hra (hack and slash)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "genre": "Roguelike akce",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Elder Scrolls V: Skyrim Special Edition",
+   "genre": "Akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Last of Us Part I",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Last of Us Part II Remastered",
+   "genre": "akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Legend of Heroes: Trails of Cold Steel",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Legend of Heroes: Trails of Cold Steel II",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Borderlands 2",
+   "genre": "looter-shooter / RPG akce",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Witness",
+   "genre": "Logická hra z první osoby",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Trials Evolution: Gold Edition",
+   "genre": "Motokros, fyzikální závody",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Trine 2",
+   "genre": "Akční plošinovka s fyzikálními hádankami",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Uncharted: Legacy of Thieves Collection",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Vanquish",
+   "genre": "akční střílečka z třetí osoby",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Warframe",
+   "genre": "Akční střílečka / looter-shooter",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Watch Dogs",
+   "genre": "Akční open-world",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Wolfenstein II: The New Colossus",
+   "genre": "Akční střílečka z pohledu první osoby",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Wreckfest",
+   "genre": "Závodní hra s destrukcí",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Burnout Paradise",
+   "genre": "arkádové závody",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Yakuza 0",
+   "genre": "Akční adventura / beat 'em up",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Ys: The Oath in Felghana",
+   "genre": "Akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Cave Story",
+   "genre": "Akční plošinovka / metroidvania",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Company of Heroes 3",
+   "genre": "realtimová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Corpse Party: Blood Drive",
+   "genre": "survival horor / vizuální novela",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Day of the Tentacle Remastered",
+   "genre": "point-and-click adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Days Gone",
+   "genre": "akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dead Rising 3",
+   "genre": "akční survival v otevřeném světě",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Death Stranding",
+   "genre": "akční adventura",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Death Stranding Director's Cut",
+   "genre": "akční adventura",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Destiny 2",
+   "genre": "sci-fi akční stříleč (looter shooter)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Detroit: Become Human",
+   "genre": "interaktivní drama / adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest XI: Echoes of an Elusive Age",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Enslaved: Odyssey to the West Premium Edition",
+   "genre": "akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "F1 2011",
+   "genre": "závodní simulace",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Fable III",
+   "genre": "akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Fable Anniversary",
+   "genre": "akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy XV: Windows Edition",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy XVI",
+   "genre": "akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Flower",
+   "genre": "meditativní adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Forza Motorsport 7",
+   "genre": "závodní simulátor",
+   "length": "L",
+   "flags": []
   }
  ],
  "pc-vr": [
@@ -21279,6 +23259,174 @@
    "genre": "vehicular combat (bojová aréna vozidel)",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Crash Bash",
+   "genre": "party hra / minihry",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 96",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Mortal Kombat: Special Forces",
+   "genre": "Akční adventura / 3D rubačka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "007: The World Is Not Enough",
+   "genre": "akční hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Hexen",
+   "genre": "akční RPG / fantasy FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Hidden & Dangerous",
+   "genre": "taktická střílečka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed III: Hot Pursuit",
+   "genre": "Arkádové závodění",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed: Porsche 2000",
+   "genre": "Závodní simulace",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Panzer General",
+   "genre": "Tahová válečná strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Quake II",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Re-Volt",
+   "genre": "Závodní arkáda",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Resident Evil",
+   "genre": "Survival horor",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Rollcage",
+   "genre": "arkádové závodění",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Revelations: Persona",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Civilization II",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "TOCA Touring Car Championship",
+   "genre": "Závodní hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tales of Phantasia",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tony Hawk's Pro Skater 3",
+   "genre": "Sportovní / skateboarding",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Transport Tycoon",
+   "genre": "Ekonomická simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Broken Sword II: The Smoking Mirror",
+   "genre": "adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Wing Commander III: Heart of the Tiger",
+   "genre": "Vesmírná akce / interaktivní film",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Chrono Trigger",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Colin McRae Rally",
+   "genre": "závodní hra (rallye)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dead or Alive",
+   "genre": "bojová hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Descent",
+   "genre": "akční 6DoF střílečka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Diablo",
+   "genre": "Akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Discworld",
+   "genre": "adventura (point-and-click)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy VI",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
   }
  ],
  "ps-vita": [
@@ -22142,6 +24290,18 @@
   {
    "name": "Uncharted: Fight for Fortune",
    "genre": "karetní strategie",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Asphalt Injection",
+   "genre": "Arkádové závody",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Flower",
+   "genre": "meditativní adventura",
    "length": "S",
    "flags": []
   }
@@ -23786,6 +25946,138 @@
    "name": "Yakuza 2",
    "genre": "akční adventura",
    "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Crash Tag Team Racing",
+   "genre": "závodní akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA Street",
+   "genre": "Sportovní arkáda (street fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 06",
+   "genre": "Fotbalová simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 07",
+   "genre": "Fotbalová simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 3",
+   "genre": "Závodní hra (motocyklové závody)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 4",
+   "genre": "Závodní hra (motocyklové závody)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Guitar Hero III: Legends of Rock",
+   "genre": "rytmicka hudebni hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Half-Life",
+   "genre": "střílečka z pohledu vlastních očí",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Harvest Moon: A Wonderful Life Special Edition",
+   "genre": "farmářská simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Mafia",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Rayman Revolution",
+   "genre": "3D plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars Battlefront II",
+   "genre": "akční střílečka (třetí/první osoba)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Syphon Filter: Dark Mirror",
+   "genre": "Akční střílečka z pohledu třetí osoby",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Test Drive Unlimited",
+   "genre": "Závodní hra / otevřený svět",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell",
+   "genre": "Stealth akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell: Chaos Theory",
+   "genre": "Stealth akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tony Hawk's Project 8",
+   "genre": "Sportovní / skateboarding",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Unreal Tournament",
+   "genre": "Arénová střílečka (FPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Deus Ex: The Conspiracy",
+   "genre": "imerzní simulace / RPG-akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Ball Z: Budokai Tenkaichi 3",
+   "genre": "bojová hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA Football 2005",
+   "genre": "sportovni simulace / fotbal",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "FIFA Street 2",
+   "genre": "arkadovy fotbal",
+   "length": "M",
    "flags": []
   }
  ],
@@ -25526,6 +27818,234 @@
    "genre": "akční adventura",
    "length": "XL",
    "flags": []
+  },
+  {
+   "name": "FIFA 09",
+   "genre": "Fotbalová simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 10",
+   "genre": "Fotbalová simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 11",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 12",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 14",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 09/10",
+   "genre": "Závodní simulace / motorky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 14",
+   "genre": "Závodní simulace / motorky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Wizardry: Labyrinth of Lost Souls",
+   "genre": "Dungeon crawler (RPG)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Alien: Isolation",
+   "genre": "survival horor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "God of War Collection",
+   "genre": "akční adventura (hack and slash)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Half-Life 2",
+   "genre": "střílečka z pohledu vlastních očí",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Injustice: Gods Among Us",
+   "genre": "bojová hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Mass Effect 3",
+   "genre": "Sci-fi akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Metal Gear Solid V: The Phantom Pain",
+   "genre": "Stealth akce s otevřeným světem",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Metal Gear Solid: Peace Walker HD Edition",
+   "genre": "Taktická stealth akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 13",
+   "genre": "Závodní",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "NBA 2K13",
+   "genre": "Basketbalový simulátor",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed Rivals",
+   "genre": "Závodní / akční",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ninja Gaiden Sigma 2",
+   "genre": "Akční hack and slash",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Pro Evolution Soccer 2008",
+   "genre": "Fotbal / sportovní simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Pro Evolution Soccer 2011",
+   "genre": "Fotbal / sportovní simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Ratchet & Clank Collection",
+   "genre": "Akční plošinovka",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Battlefield 4",
+   "genre": "akční střílečka (FPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "SingStar",
+   "genre": "Hudební / karaoke",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Street Fighter X Tekken",
+   "genre": "Bojovka (týmová 2v2)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tales of Berseria",
+   "genre": "Akční JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The House of the Dead: Overkill - Extended Cut",
+   "genre": "Lightgun rail shooter",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "The Sly Collection",
+   "genre": "Plošinovka / stealth",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ultimate Marvel vs. Capcom 3",
+   "genre": "Bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Virtua Tennis 4",
+   "genre": "Sport",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Watch Dogs",
+   "genre": "Akční open-world",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Wolfenstein: The New Order",
+   "genre": "Akční střílečka z pohledu první osoby",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Destiny",
+   "genre": "sci-fi akční stříleč (looter shooter)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Diablo III: Ultimate Evil Edition",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Age II",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Age: Inquisition",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Dragon's Dogma: Dark Arisen",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "FIFA 17 Legacy Edition",
+   "genre": "sportovni simulace / fotbal",
+   "length": "M",
+   "flags": []
   }
  ],
  "ps4": [
@@ -27034,6 +29554,378 @@
    "genre": "Akční RPG",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Dead or Alive Xtreme 3",
+   "genre": "sportovní simulátor",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "genre": "Akční RPG (musou / hack and slash)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest Heroes II",
+   "genre": "Akční RPG (musou / hack and slash)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest Builders 2",
+   "genre": "Stavební RPG / survival crafting",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 15",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 16",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 18",
+   "genre": "sportovni simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 19",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "FIFA 20",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 15",
+   "genre": "Závodní simulace / motorky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 17",
+   "genre": "Závodní simulace / motorky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 18",
+   "genre": "Závodní simulace / motorky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 19",
+   "genre": "Závodní simulace (motorky)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 20",
+   "genre": "Závodní simulace (motorky)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 21",
+   "genre": "Závodní simulace (motorky)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 22",
+   "genre": "Závodní simulace (motorky)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Alan Wake Remastered",
+   "genre": "psychologický thriller / akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Frostpunk",
+   "genre": "survival strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ghost of Tsushima Director's Cut",
+   "genre": "Akční adventura",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "God Eater 2: Rage Burst",
+   "genre": "akční RPG (hack and slash)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Granblue Fantasy: Relink",
+   "genre": "akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Hitman",
+   "genre": "stealth akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Hitman 3",
+   "genre": "stealth akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Hogwarts Legacy",
+   "genre": "akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Injustice: Gods Among Us: Ultimate Edition",
+   "genre": "bojová hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "It Takes Two",
+   "genre": "kooperativni akcni adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Lies of P",
+   "genre": "akční RPG (soulslike)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Madden NFL 24",
+   "genre": "Sportovní simulace (americký fotbal)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Metaphor: ReFantazio",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Atomic Heart",
+   "genre": "akční RPG / střílečka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Minecraft: PlayStation 4 Edition",
+   "genre": "Sandbox / přežití",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "NBA 2K14",
+   "genre": "Basketbalový simulátor",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "NHL 24",
+   "genre": "Hokejová simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Onimusha: Warlords",
+   "genre": "akční adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Resogun",
+   "genre": "Horizontální střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "RimWorld Console Edition",
+   "genre": "Strategie / simulace kolonie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Sifu",
+   "genre": "akční bojovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Skylanders: Trap Team",
+   "genre": "Akční plošinovka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sniper Elite 5",
+   "genre": "Taktická střílečka / stealth",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "SnowRunner",
+   "genre": "Simulátor jízdy v terénu",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Black Desert",
+   "genre": "MMORPG / akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Blasphemous 2",
+   "genre": "metroidvania / soulslike plošinovka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Stellaris: Console Edition",
+   "genre": "Vesmírná velkostrategie (4X)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Stray",
+   "genre": "Dobrodružná adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Street Fighter 6",
+   "genre": "Bojovka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Callisto Protocol",
+   "genre": "Survival horror",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Crew Motorfest",
+   "genre": "Závodní hra, open world",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Elder Scrolls Online: Tamriel Unlimited",
+   "genre": "MMORPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Toukiden: Kiwami",
+   "genre": "Akční RPG / lov příšer",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "War Thunder",
+   "genre": "Bojový simulátor / online akce",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Wo Long: Fallen Dynasty",
+   "genre": "Akční RPG (soulslike)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "World of Final Fantasy",
+   "genre": "JRPG se sbíráním nestvůr",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Day of the Tentacle Remastered",
+   "genre": "point-and-click adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "DayZ",
+   "genre": "survival",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Devil May Cry 3: Dante's Awakening Special Edition",
+   "genre": "Akční hra (hack and slash)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Diablo II: Resurrected",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Diablo IV",
+   "genre": "Akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Digimon Story: Cyber Sleuth",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dirt 5",
+   "genre": "závodní hra (arkádové rallye)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "EA Sports FC 24",
+   "genre": "sportovní simulace (fotbal)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "EA Sports FC 25",
+   "genre": "sportovní simulace (fotbal)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Escape Plan Ultimate",
+   "genre": "puzzle plošinovka",
+   "length": "S",
+   "flags": []
   }
  ],
  "ps5": [
@@ -28253,6 +31145,54 @@
    "genre": "Akční RPG",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "FIFA 22",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Stranger of Paradise: Final Fantasy Origin",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Hi-Fi RUSH",
+   "genre": "rytmická akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Marvel's Spider-Man Remastered",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "NBA 2K21",
+   "genre": "Basketbalový simulátor",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Witcher 3: Wild Hunt - Complete Edition",
+   "genre": "Akční RPG s otevřeným světem",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Valorant",
+   "genre": "Taktická týmová FPS",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Crusader Kings III",
+   "genre": "grand strategy",
+   "length": "XL",
+   "flags": []
   }
  ],
  "psp": [
@@ -28657,6 +31597,90 @@
   {
    "name": "Worms: Open Warfare 2",
    "genre": "tahová strategie",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Dead or Alive Paradise",
+   "genre": "sportovní / minihry",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Prinny: Can I Really Be the Hero?",
+   "genre": "akční plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Prinny 2: Dawn of Operation Panties, Dood!",
+   "genre": "akční plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Grand Theft Auto: Chinatown Wars",
+   "genre": "akční adventura, open-world",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed Carbon: Own the City",
+   "genre": "Závodní",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Pro Evolution Soccer 2008",
+   "genre": "Fotbal / sportovní simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tales of Phantasia: Full Voice Edition",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Test Drive Unlimited",
+   "genre": "Závodní hra / otevřený svět",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Breath of Fire III",
+   "genre": "JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Danganronpa 2: Goodbye Despair",
+   "genre": "adventura / vizuální román",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Danganronpa: Trigger Happy Havoc",
+   "genre": "adventura / vizuální román",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Colin McRae: DiRT 2",
+   "genre": "Závodní hra",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Disgaea: Afternoon of Darkness",
+   "genre": "taktická RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Fat Princess: Fistful of Cake",
+   "genre": "akční strategie",
    "length": "S",
    "flags": []
   }
@@ -29708,6 +32732,30 @@
    "genre": "závodní hra",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Grandia",
+   "genre": "JRPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Hexen",
+   "genre": "akční RPG / fantasy FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Quake",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Command & Conquer: Red Alert",
+   "genre": "realtimová strategie (RTS)",
+   "length": "M",
+   "flags": []
   }
  ],
  "sega-32x": [
@@ -30414,6 +33462,102 @@
   {
    "name": "Ys V: Lost Kefin, Kingdom of Sand",
    "genre": "Akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ys IV: Mask of the Sun - A New Theory",
+   "genre": "Akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "King's Quest V: Absence Makes the Heart Go Yonder!",
+   "genre": "point-and-click adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Mortal Kombat",
+   "genre": "bojovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Civilization",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "SimCity 2000",
+   "genre": "budovatelska simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Syndicate",
+   "genre": "Taktika v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tactics Ogre: Let Us Cling Together",
+   "genre": "Taktické RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Adventures of Batman & Robin",
+   "genre": "Akční hra s bočním posuvem",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Ultima VI: The False Prophet",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Ultima VII: The Black Gate",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Wing Commander",
+   "genre": "Vesmírná akce / simulátor",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "genre": "Střílečka z pohledu první osoby",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Clock Tower",
+   "genre": "survival horor / adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Disney's Aladdin",
+   "genre": "plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Final Fantasy IV",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Flashback: The Quest for Identity",
+   "genre": "akční plošinovka",
    "length": "M",
    "flags": []
   }
@@ -31421,6 +34565,258 @@
    "name": "Xenoblade Chronicles 2: Torna – The Golden Country",
    "genre": "JRPG",
    "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest Treasures",
+   "genre": "Akční RPG s průzkumem",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 20 Legacy Edition",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "FIFA 22 Legacy Edition",
+   "genre": "Sportovní simulace (fotbal)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Apex Legends",
+   "genre": "battle royale (FPS)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Hogwarts Legacy",
+   "genre": "akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Inside",
+   "genre": "atmosférická plošinovka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "LEGO Star Wars: The Skywalker Saga",
+   "genre": "Akční adventura",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Astroneer",
+   "genre": "sandboxová survival adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Mortal Kombat 1",
+   "genre": "bojovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Neon White",
+   "genre": "Akční FPS na čas",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "NieR:Automata The End of YoRHa Edition",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "No Man's Sky",
+   "genre": "Sci-fi průzkumný sandbox",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Overwatch: Legendary Edition",
+   "genre": "Týmová střílečka (hero shooter)",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Bastion",
+   "genre": "akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Pikmin",
+   "genre": "Strategie / Puzzle",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Pikmin 2",
+   "genre": "Strategie / Puzzle",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Red Dead Redemption",
+   "genre": "Western akce / open world",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Bayonetta",
+   "genre": "Akční hra",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Civilization VI",
+   "genre": "tahová strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Sonic Frontiers",
+   "genre": "Akční plošinovka / open zone",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Outer Worlds",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Trials Rising",
+   "genre": "Motocyklová plošinovka / závodní",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Vampyr",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sega Ages: Virtua Racing",
+   "genre": "Závodní",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Warframe",
+   "genre": "Akční střílečka / looter-shooter",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "CHUCHEL",
+   "genre": "point-and-click adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Cities: Skylines",
+   "genre": "simulace / city builder",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Crash Bandicoot 4: It's About Time",
+   "genre": "plošinovka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Crash Bandicoot N. Sane Trilogy",
+   "genre": "plošinovka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Cricket 24",
+   "genre": "sportovní simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Darkest Dungeon",
+   "genre": "roguelike RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dead by Daylight",
+   "genre": "asymetrická multiplayerová horor akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Death's Door",
+   "genre": "akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Devil May Cry 3: Dante's Awakening Special Edition",
+   "genre": "Akční hra (hack and slash)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Diablo II: Resurrected",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest Builders",
+   "genre": "stavitelské RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon's Dogma: Dark Arisen",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "EA Sports FC 24",
+   "genre": "sportovní simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "EA Sports FC 25",
+   "genre": "sportovní simulace (fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 21 Legacy Edition",
+   "genre": "sportovni simulace / fotbal",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 23 Legacy Edition",
+   "genre": "sportovni simulace / fotbal",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Firewatch",
+   "genre": "walking simulator / adventura",
+   "length": "S",
    "flags": []
   }
  ],
@@ -33572,6 +36968,138 @@
    "genre": "sportovní arkáda (skateboarding a snowboarding)",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Donkey Kong Barrel Blast",
+   "genre": "závodní arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Dragon Quest X",
+   "genre": "MMORPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Worms: A Space Oddity",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Worms Battle Islands",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Mario & Sonic at the Olympic Winter Games",
+   "genre": "Sportovní / Minihry",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "New Play Control! Mario Power Tennis",
+   "genre": "Sportovní / tenis",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed: Hot Pursuit",
+   "genre": "Závodní / akční",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Need for Speed: Nitro",
+   "genre": "Arkádové závodění",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "New Play Control! Pikmin",
+   "genre": "Strategie / Puzzle",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "New Play Control! Pikmin 2",
+   "genre": "Strategie / Puzzle",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Pro Evolution Soccer 2008",
+   "genre": "Fotbal / sportovní simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Rayman Origins",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Rock Band 3",
+   "genre": "Hudební hra",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Samba de Amigo",
+   "genre": "Rytmická hra s pohybovým ovládáním",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Sega Bass Fishing",
+   "genre": "Rybářská simulace",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Big Brain Academy: Wii Degree",
+   "genre": "procvičování mozku / party puzzle",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Tales of Graces",
+   "genre": "Akční JRPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Top Spin 4",
+   "genre": "Tenisová simulace",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Virtua Tennis 4",
+   "genre": "Sport",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Colin McRae: DiRT 2",
+   "genre": "Závodní hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "New Play Control! Donkey Kong Jungle Beat",
+   "genre": "Plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA 13",
+   "genre": "sportovní simulace",
+   "length": "M",
+   "flags": []
   }
  ],
  "wii-u": [
@@ -34149,6 +37677,24 @@
    "name": "Star Fox Guard",
    "genre": "tower defense",
    "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Mario vs. Donkey Kong: Tipping Stars",
+   "genre": "logická plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Assassin's Creed III",
+   "genre": "akční adventura",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Minecraft: Wii U Edition",
+   "genre": "Sandbox / přežití",
+   "length": "XL",
    "flags": []
   }
  ],
@@ -35677,6 +39223,18 @@
    "name": "Tony Hawk's American Wasteland",
    "genre": "Sportovní arkáda",
    "length": "L",
+   "flags": []
+  },
+  {
+   "name": "RollerCoaster Tycoon",
+   "genre": "ekonomická simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Fatal Frame II: Crimson Butterfly",
+   "genre": "survival horor",
+   "length": "M",
    "flags": []
   }
  ],
@@ -37234,6 +40792,192 @@
    "genre": "akční střílečka (FPS)",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Crash of the Titans",
+   "genre": "akční plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Crash: Mind Over Mutant",
+   "genre": "akční plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dead or Alive 4",
+   "genre": "bojová hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Dead or Alive Xtreme 2",
+   "genre": "sportovní / minihry",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FIFA Street 3",
+   "genre": "Sportovní arkáda (street fotbal)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 07",
+   "genre": "Závodní hra (motocyklové závody)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 08",
+   "genre": "Závodní hra (motocyklové závody)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "MotoGP 10/11",
+   "genre": "Závodní simulace / motorky",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Worms Ultimate Mayhem",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Alien: Isolation",
+   "genre": "survival horor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ikaruga",
+   "genre": "Shoot 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Middle-earth: Shadow of Mordor",
+   "genre": "Akční adventura v otevřeném světě",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Radiant Silvergun",
+   "genre": "Vertikální shoot 'em up",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Battlefield 4",
+   "genre": "akční střílečka (FPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Rise of the Tomb Raider",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "SEGA Superstars Tennis",
+   "genre": "sportovní hra (tenis)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Spelunky HD",
+   "genre": "Roguelike plošinovka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Star Wars: The Force Unleashed",
+   "genre": "Akční / hack and slash",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Street Fighter X Tekken",
+   "genre": "Bojovka (týmová 2v2)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Terraria",
+   "genre": "Sandbox / akční dobrodružství",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Evil Within",
+   "genre": "Survival horror",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Titanfall",
+   "genre": "Multiplayerová FPS s piloty a mechy",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell: Double Agent",
+   "genre": "Stealth akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Trials Fusion",
+   "genre": "Motocyklová plošinovka / závodní",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Counter-Strike: Global Offensive",
+   "genre": "akční střílečka (FPS)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Destiny",
+   "genre": "sci-fi akční stříleč (looter shooter)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Diablo III: Ultimate Evil Edition",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Age II",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dragon Age: Inquisition",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Dragon's Dogma: Dark Arisen",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Forza Horizon 2",
+   "genre": "závodní hra (arkádové závody v otevřeném světě)",
+   "length": "M",
+   "flags": []
   }
  ],
  "xbox-one": [
@@ -38592,6 +42336,84 @@
    "genre": "akční horor",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Alan Wake Remastered",
+   "genre": "psychologický thriller / akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Hitman 3",
+   "genre": "stealth akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Hogwarts Legacy",
+   "genre": "akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "It Takes Two",
+   "genre": "kooperativni akcni adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Lies of P",
+   "genre": "akční RPG (soulslike)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Atomic Heart",
+   "genre": "akční RPG / střílečka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Black Desert",
+   "genre": "MMORPG / akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Blasphemous 2",
+   "genre": "metroidvania / soulslike plošinovka",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Devil May Cry 3: Dante's Awakening Special Edition",
+   "genre": "Akční hra (hack and slash)",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Diablo II: Resurrected",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Diablo IV",
+   "genre": "Akční RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "EA Sports FC 24",
+   "genre": "sportovní simulace (fotbal)",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "EA Sports FC 25",
+   "genre": "sportovní simulace (fotbal)",
+   "length": "L",
+   "flags": []
   }
  ],
  "xbox-series": [
@@ -39728,6 +43550,24 @@
    "genre": "Akční RPG (soulslike)",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Grand Theft Auto V",
+   "genre": "akční open-world",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Crusader Kings III",
+   "genre": "grand strategy",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Devil May Cry 5 Special Edition",
+   "genre": "Akční hra (hack and slash)",
+   "length": "M",
+   "flags": []
   }
  ],
  "zx-spectrum": [
@@ -40224,6 +44064,12 @@
    "name": "Rogue",
    "genre": "roguelike (dungeon crawler)",
    "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Out Run",
+   "genre": "Závodní arkáda",
+   "length": "S",
    "flags": []
   }
  ],

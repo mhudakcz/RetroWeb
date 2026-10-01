@@ -27,6 +27,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 EXTRA = ROOT / "src/data/extra_games.json"
 META = ROOT / "src/data/game_meta.json"
 ARTDIR = ROOT / "src/data/articles"
+TEASERY = ROOT / "src/data/game_teasers.json"
 
 # Platformy, na ktere smi agent doplnovat. Drzi se seznamu ve workflow —
 # u osmibitu a arkad je "port" casto uplne jina hra pod stejnym nazvem.
@@ -125,6 +126,7 @@ def merge(work: Path) -> None:
     extra = json.loads(EXTRA.read_text("utf-8")) if EXTRA.exists() else {}
     meta = json.loads(META.read_text("utf-8")) if META.exists() else {}
     clanky = {}
+    teasery = {}
 
     pridano = preskoceno = 0
     duvody = {}
@@ -189,6 +191,10 @@ def merge(work: Path) -> None:
             if (it.get("studio") or "").strip():
                 meta[gslug]["studio"] = it["studio"].strip()
             clanky[gslug] = clanek
+            # Teaser agenti vraceji, ale drive se zahazoval — hry z davek portu
+            # pak na kartach neměly uvodni vetu a musel se dohanet zvlast.
+            if (it.get("teaser") or "").strip():
+                teasery[gslug] = it["teaser"].strip()
             znamy_slug.add(gslug)
             zname.add((plat, _norm(nazev)))
             pridano += 1
@@ -202,7 +208,14 @@ def merge(work: Path) -> None:
         stare.update(clanky)
         cil.write_text(json.dumps(stare, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    print(f"vydani pridano: {pridano}, preskoceno: {preskoceno}")
+    if teasery:
+        stare = json.loads(TEASERY.read_text("utf-8")) if TEASERY.exists() else {}
+        stare.update(teasery)
+        TEASERY.write_text(json.dumps(stare, ensure_ascii=False, indent=1,
+                                      sort_keys=True), encoding="utf-8")
+
+    print(f"vydani pridano: {pridano}, preskoceno: {preskoceno},"
+          f" teaseru: {len(teasery)}")
     for k, v in sorted(duvody.items(), key=lambda x: -x[1]):
         print(f"  {v:5}  {k}")
     print("spust jeste tools/parse_content.py")

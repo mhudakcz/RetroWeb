@@ -162,6 +162,10 @@
  "3ds__bust-move-universe": {
   "year": "2011"
  },
+ "3ds__captain-toad-treasure-tracker": {
+  "studio": "Nintendo",
+  "year": "2018"
+ },
  "3ds__castlevania-lords-of-shadow-mirror-of-fate": {
   "studio": "MercurySteam",
   "year": "2013"
@@ -177,6 +181,10 @@
   "studio": "Intelligent Systems",
   "year": "2012"
  },
+ "3ds__dead-or-alive-dimensions": {
+  "studio": "Team Ninja",
+  "year": "2011"
+ },
  "3ds__donkey-kong-country-returns-3d": {
   "studio": "Monster Games",
   "year": "2013"
@@ -188,6 +196,10 @@
  "3ds__dragon-quest-viii": {
   "studio": "Level-5",
   "year": "2004"
+ },
+ "3ds__dragon-quest-viii-journey-of-the-cursed-king": {
+  "studio": "Square Enix",
+  "year": "2017"
  },
  "3ds__driver-renegade": {
   "studio": "Ubisoft Reflections",
@@ -241,6 +253,10 @@
   "studio": "Arzest",
   "year": "2017"
  },
+ "3ds__hyrule-warriors-legends": {
+  "studio": "Omega Force / Team Ninja",
+  "year": "2016"
+ },
  "3ds__inazuma-eleven-go": {
   "studio": "Level-5",
   "year": "2013"
@@ -284,6 +300,10 @@
  "3ds__legend-of-zelda-tri-force-heroes": {
   "studio": "Grezzo",
   "year": "2015"
+ },
+ "3ds__luigi-s-mansion": {
+  "studio": "Grezzo",
+  "year": "2018"
  },
  "3ds__luigi-s-mansion-dark-moon": {
   "studio": "Next Level Games",
@@ -340,6 +360,10 @@
  "3ds__mighty-switch-force": {
   "studio": "WayForward",
   "year": "2011"
+ },
+ "3ds__minecraft-new-nintendo-3ds-edition": {
+  "studio": "4J Studios / Mojang",
+  "year": "2017"
  },
  "3ds__monster-hunter-3-ultimate": {
   "studio": "Capcom",
@@ -433,6 +457,10 @@
   "studio": "Game Freak",
   "year": "2013"
  },
+ "3ds__poochy-and-yoshi-s-woolly-world": {
+  "studio": "Good-Feel",
+  "year": "2017"
+ },
  "3ds__pro-evolution-soccer-2011-3d": {
   "studio": "Konami",
   "year": "2011"
@@ -464,6 +492,10 @@
  "3ds__rayman-3d": {
   "studio": "Ubisoft",
   "year": "2011"
+ },
+ "3ds__rayman-origins": {
+  "studio": "Ubisoft",
+  "year": "2012"
  },
  "3ds__resident-evil-mercenaries-3d": {
   "studio": "Capcom",
@@ -561,6 +593,10 @@
   "studio": "Nintendo Entertainment Analysis & Development",
   "year": "2011"
  },
+ "3ds__super-mario-maker-for-nintendo-3ds": {
+  "studio": "Nintendo",
+  "year": "2016"
+ },
  "3ds__super-monkey-ball-3d": {
   "studio": "Sega",
   "year": "2011"
@@ -571,6 +607,10 @@
  },
  "3ds__super-street-fighter-iv-3d-edition": {
   "studio": "Capcom",
+  "year": "2011"
+ },
+ "3ds__tales-of-the-abyss": {
+  "studio": "Namco Bandai Games",
   "year": "2011"
  },
  "3ds__tank-troopers": {
@@ -654,6 +694,10 @@
  "amiga__agony": {
   "studio": "Art & Magic",
   "year": "1992"
+ },
+ "amiga__albion": {
+  "studio": "Blue Byte Software",
+  "year": "1995"
  },
  "amiga__alien-breed-tower-assault": {
   "studio": "Team17"
@@ -748,6 +792,10 @@
   "studio": "Delphine Software",
   "year": "1992"
  },
+ "amiga__flashback-the-quest-for-identity": {
+  "studio": "Delphine Software International",
+  "year": "1992"
+ },
  "amiga__formula-one-grand-prix": {
   "studio": "MicroProse",
   "year": "1991"
@@ -791,6 +839,14 @@
  "amiga__indiana-jones-and-fate-of-atlantis": {
   "studio": "LucasArts",
   "year": "1992"
+ },
+ "amiga__ishar-2-messengers-of-doom": {
+  "studio": "Silmarils",
+  "year": "1993"
+ },
+ "amiga__ishar-3-the-seven-gates-of-infinity": {
+  "studio": "Silmarils",
+  "year": "1994"
  },
  "amiga__ishar-legend-of-fortress": {
   "studio": "Silmarils",
@@ -979,6 +1035,10 @@
   "studio": "Bullfrog Productions",
   "year": "1994"
  },
+ "amiga__top-gear-2": {
+  "studio": "Gremlin Graphics",
+  "year": "1993"
+ },
  "amiga__turrican": {
   "studio": "Factor 5 / Rainbow Arts",
   "year": "1990"
@@ -1083,6 +1143,10 @@
   "studio": "Capcom",
   "year": "1987"
  },
+ "arcade__2020-super-baseball": {
+  "studio": "Pallas",
+  "year": "1991"
+ },
  "arcade__after-burner-ii": {
   "studio": "Sega AM2",
   "year": "1987"
@@ -1090,6 +1154,10 @@
  "arcade__aliens": {
   "studio": "Konami",
   "year": "1990"
+ },
+ "arcade__altered-beast": {
+  "studio": "Sega",
+  "year": "1988"
  },
  "arcade__arkanoid-2-revenge-of-doh": {
   "studio": "Taito",
@@ -1135,9 +1203,17 @@
   "studio": "Atari Games",
   "year": "1987"
  },
+ "arcade__bloody-roar-2": {
+  "studio": "Eighting/Raizing",
+  "year": "1998"
+ },
  "arcade__bomb-jack": {
   "studio": "Tehkan",
   "year": "1984"
+ },
+ "arcade__bonanza-bros": {
+  "studio": "Sega",
+  "year": "1990"
  },
  "arcade__cabal": {
   "studio": "TAD Corporation",
@@ -1199,9 +1275,17 @@
   "studio": "Konami",
   "year": "1984"
  },
+ "arcade__dance-dance-revolution": {
+  "studio": "Konami",
+  "year": "1998"
+ },
  "arcade__dance-dance-revolution-extreme": {
   "studio": "Konami",
   "year": "2002"
+ },
+ "arcade__darius-gaiden": {
+  "studio": "Taito",
+  "year": "1994"
  },
  "arcade__darkstalkers-night-warriors": {
   "studio": "Capcom",
@@ -1210,6 +1294,10 @@
  "arcade__daytona-usa": {
   "studio": "Sega AM2",
   "year": "1994"
+ },
+ "arcade__decathlete": {
+  "studio": "Sega AM3",
+  "year": "1996"
  },
  "arcade__defender": {
   "studio": "Williams",
@@ -1271,6 +1359,10 @@
   "studio": "SNK",
   "year": "1991"
  },
+ "arcade__fighting-vipers": {
+  "studio": "Sega AM2",
+  "year": "1995"
+ },
  "arcade__frogger": {
   "studio": "Konami",
   "year": "1981"
@@ -1299,6 +1391,10 @@
   "studio": "Atari Games",
   "year": "1998"
  },
+ "arcade__ghost-squad": {
+  "studio": "Sega (Wow Entertainment)",
+  "year": "2004"
+ },
  "arcade__golden-axe": {
   "studio": "Sega",
   "year": "1989"
@@ -1314,6 +1410,14 @@
  "arcade__gradius": {
   "studio": "Konami",
   "year": "1985"
+ },
+ "arcade__gradius-iii": {
+  "studio": "Konami",
+  "year": "1989"
+ },
+ "arcade__gradius-iv-fukkatsu": {
+  "studio": "Konami",
+  "year": "1999"
  },
  "arcade__gradius-salamander": {
   "studio": "Konami"
@@ -1373,6 +1477,10 @@
   "studio": "Leland Corporation",
   "year": "1989"
  },
+ "arcade__joe-and-mac-caveman-ninja": {
+  "studio": "Data East",
+  "year": "1991"
+ },
  "arcade__joust": {
   "studio": "Williams",
   "year": "1982"
@@ -1384,6 +1492,10 @@
  "arcade__ketsui": {
   "studio": "Cave",
   "year": "2002"
+ },
+ "arcade__killer-instinct": {
+  "studio": "Rare",
+  "year": "1994"
  },
  "arcade__king-of-dragons": {
   "studio": "Capcom",
@@ -1413,6 +1525,10 @@
   "studio": "Sega",
   "year": "2012"
  },
+ "arcade__manx-tt-super-bike": {
+  "studio": "Sega AM3",
+  "year": "1995"
+ },
  "arcade__marble-madness": {
   "studio": "Atari",
   "year": "1984"
@@ -1420,6 +1536,18 @@
  "arcade__mario-bros": {
   "studio": "Nintendo",
   "year": "1983"
+ },
+ "arcade__mars-matrix-eternal-shooter-kouenkan": {
+  "studio": "Takumi",
+  "year": "2000"
+ },
+ "arcade__marvel-super-heroes-vs-street-fighter": {
+  "studio": "Capcom",
+  "year": "1997"
+ },
+ "arcade__marvel-vs-capcom-2-new-age-of-heroes": {
+  "studio": "Capcom",
+  "year": "2000"
  },
  "arcade__metal-slug-4": {
   "studio": "Mega Enterprise / Noise Factory",
@@ -1481,6 +1609,10 @@
   "studio": "Midway",
   "year": "1993"
  },
+ "arcade__nba-jam-tournament-edition": {
+  "studio": "Midway",
+  "year": "1994"
+ },
  "arcade__ninja-warriors": {
   "studio": "Taito",
   "year": "1987"
@@ -1492,6 +1624,14 @@
  "arcade__operation-wolf": {
   "studio": "Taito",
   "year": "1987"
+ },
+ "arcade__out-run": {
+  "studio": "Sega AM2",
+  "year": "1986"
+ },
+ "arcade__outrun-2": {
+  "studio": "Sega AM2",
+  "year": "2003"
  },
  "arcade__p-o-w-prisoners-of-war": {
   "studio": "SNK",
@@ -1568,6 +1708,10 @@
   "studio": "Irem",
   "year": "1992"
  },
+ "arcade__radiant-silvergun": {
+  "studio": "Treasure",
+  "year": "1998"
+ },
  "arcade__raiden-fighters-jet": {
   "studio": "Seibu Kaihatsu",
   "year": "1998"
@@ -1592,9 +1736,21 @@
   "studio": "Taito",
   "year": "1987"
  },
+ "arcade__raystorm": {
+  "studio": "Taito",
+  "year": "1996"
+ },
  "arcade__return-of-jedi": {
   "studio": "Atari",
   "year": "1984"
+ },
+ "arcade__ridge-racer": {
+  "studio": "Namco",
+  "year": "1993"
+ },
+ "arcade__rival-schools-united-by-fate": {
+  "studio": "Capcom",
+  "year": "1997"
  },
  "arcade__robocop": {
   "studio": "Data East",
@@ -1620,6 +1776,10 @@
   "studio": "Konami",
   "year": "1986"
  },
+ "arcade__samba-de-amigo": {
+  "studio": "Sonic Team",
+  "year": "1999"
+ },
  "arcade__samurai-shodown": {
   "studio": "SNK",
   "year": "1993"
@@ -1636,6 +1796,10 @@
   "studio": "Midway",
   "year": "1976"
  },
+ "arcade__sega-bass-fishing": {
+  "studio": "Sega",
+  "year": "1997"
+ },
  "arcade__sega-rally": {
   "studio": "Sega",
   "year": "1995"
@@ -1647,6 +1811,10 @@
  "arcade__sega-rally-championship": {
   "studio": "Sega",
   "year": "1994"
+ },
+ "arcade__sega-touring-car-championship": {
+  "studio": "Sega",
+  "year": "1996"
  },
  "arcade__silent-scope": {
   "studio": "Konami",
@@ -1664,9 +1832,21 @@
   "studio": "Noise Factory",
   "year": "2003"
  },
+ "arcade__soukyuu-gurentai": {
+  "studio": "Raizing",
+  "year": "1996"
+ },
  "arcade__soul-edge": {
   "studio": "Namco (Project Soul)",
   "year": "1995"
+ },
+ "arcade__soulcalibur": {
+  "studio": "Namco",
+  "year": "1998"
+ },
+ "arcade__soulcalibur-ii": {
+  "studio": "Namco",
+  "year": "2002"
  },
  "arcade__space-gun": {
   "studio": "Taito",
@@ -1712,6 +1892,10 @@
   "studio": "Capcom",
   "year": "1987"
  },
+ "arcade__street-fighter-alpha-2": {
+  "studio": "Capcom",
+  "year": "1996"
+ },
  "arcade__street-fighter-iii-2nd-impact": {
   "studio": "Capcom",
   "year": "1997"
@@ -1731,6 +1915,18 @@
  "arcade__super-contra": {
   "studio": "Konami",
   "year": "1988"
+ },
+ "arcade__super-hang-on": {
+  "studio": "Sega",
+  "year": "1987"
+ },
+ "arcade__super-monkey-ball": {
+  "studio": "Amusement Vision",
+  "year": "2001"
+ },
+ "arcade__super-off-road": {
+  "studio": "Leland Corporation",
+  "year": "1989"
  },
  "arcade__super-sprint": {
   "studio": "Atari",
@@ -1752,6 +1948,10 @@
   "studio": "Konami",
   "year": "1989"
  },
+ "arcade__teenage-mutant-ninja-turtles-turtles-in-time": {
+  "studio": "Konami",
+  "year": "1991"
+ },
  "arcade__tehkan-world-cup": {
   "studio": "Tehkan",
   "year": "1985"
@@ -1764,6 +1964,14 @@
   "studio": "Namco",
   "year": "1995"
  },
+ "arcade__tekken-3": {
+  "studio": "Namco",
+  "year": "1997"
+ },
+ "arcade__tekken-5": {
+  "studio": "Namco",
+  "year": "2004"
+ },
  "arcade__tekken-6": {
   "studio": "Namco",
   "year": "2007"
@@ -1771,6 +1979,10 @@
  "arcade__tekken-7": {
   "studio": "Bandai Namco Studios",
   "year": "2015"
+ },
+ "arcade__tekken-tag-tournament": {
+  "studio": "Namco",
+  "year": "1999"
  },
  "arcade__tekken-tag-tournament-2": {
   "studio": "Namco Bandai Games",
@@ -1788,6 +2000,10 @@
   "studio": "Wow Entertainment",
   "year": "2005"
  },
+ "arcade__the-house-of-the-dead-iii": {
+  "studio": "Sega (Wow Entertainment)",
+  "year": "2002"
+ },
  "arcade__the-house-of-the-dead-scarlet-dawn": {
   "studio": "Sega",
   "year": "2018"
@@ -1803,6 +2019,14 @@
  "arcade__time-crisis-2": {
   "studio": "Namco",
   "year": "1997"
+ },
+ "arcade__time-crisis-3": {
+  "studio": "Namco",
+  "year": "2002"
+ },
+ "arcade__time-crisis-4": {
+  "studio": "Namco",
+  "year": "2006"
  },
  "arcade__time-crisis-5": {
   "studio": "Bandai Namco Entertainment",
@@ -1836,6 +2060,10 @@
   "studio": "Taito",
   "year": "1985"
  },
+ "arcade__u-n-squadron": {
+  "studio": "Capcom",
+  "year": "1989"
+ },
  "arcade__ultimate-mortal-kombat-3": {
   "studio": "Midway",
   "year": "1995"
@@ -1864,6 +2092,10 @@
   "studio": "Sega AM2",
   "year": "1996"
  },
+ "arcade__virtua-fighter-4": {
+  "studio": "Sega AM2",
+  "year": "2001"
+ },
  "arcade__virtua-fighter-5": {
   "studio": "Sega AM2",
   "year": "2006"
@@ -1872,6 +2104,14 @@
   "studio": "Sega AM2",
   "year": "1996"
  },
+ "arcade__virtua-racing": {
+  "studio": "Sega AM2",
+  "year": "1992"
+ },
+ "arcade__virtua-tennis": {
+  "studio": "Hitmaker",
+  "year": "2000"
+ },
  "arcade__virtua-tennis-2": {
   "studio": "Sega AM3",
   "year": "2001"
@@ -1879,6 +2119,10 @@
  "arcade__virtua-tennis-3": {
   "studio": "Sega AM3",
   "year": "2006"
+ },
+ "arcade__virtual-on-cyber-troopers": {
+  "studio": "Sega AM3",
+  "year": "1995"
  },
  "arcade__volfied": {
   "studio": "Taito",
@@ -1896,6 +2140,10 @@
   "studio": "Konami",
   "year": "1992"
  },
+ "arcade__x-men-vs-street-fighter": {
+  "studio": "Capcom",
+  "year": "1996"
+ },
  "arcade__xevious": {
   "studio": "Namco",
   "year": "1983"
@@ -1907,6 +2155,10 @@
  "arcade__zaxxon": {
   "studio": "Sega",
   "year": "1982"
+ },
+ "arcade__zero-wing": {
+  "studio": "Toaplan",
+  "year": "1989"
  },
  "atari-2600__activision-decathlon": {
   "studio": "Activision",
@@ -2985,6 +3237,18 @@
   "studio": "System 3",
   "year": "1987"
  },
+ "atari-st__ishar-2-messengers-of-doom": {
+  "studio": "Silmarils",
+  "year": "1993"
+ },
+ "atari-st__ishar-3-the-seven-gates-of-infinity": {
+  "studio": "Silmarils",
+  "year": "1994"
+ },
+ "atari-st__ishar-legend-of-the-fortress": {
+  "studio": "Silmarils",
+  "year": "1992"
+ },
  "atari-st__ivan-ironman-stewart-s-super-off-road": {
   "studio": "Leland / Virgin Games",
   "year": "1990"
@@ -3040,6 +3304,10 @@
  "atari-st__out-run": {
   "studio": "Probe Software",
   "year": "1988"
+ },
+ "atari-st__oxyd": {
+  "studio": "Dongleware",
+  "year": "1990"
  },
  "atari-st__populous": {
   "studio": "Bullfrog Productions",
@@ -3337,6 +3605,10 @@
   "studio": "Atarisoft",
   "year": "1984"
  },
+ "c64__pool-of-radiance": {
+  "studio": "SSI",
+  "year": "1988"
+ },
  "c64__populous": {
   "studio": "Bullfrog Productions / Electronic Arts",
   "year": "1990"
@@ -3355,6 +3627,10 @@
  },
  "c64__rainbow-islands": {
   "year": "1990"
+ },
+ "c64__red-storm-rising": {
+  "studio": "MicroProse",
+  "year": "1988"
  },
  "c64__renegade": {
   "studio": "Ocean Software",
@@ -3383,6 +3659,10 @@
  "c64__seven-cities-of-gold": {
   "studio": "Electronic Arts (Ozark Softscape)",
   "year": "1984"
+ },
+ "c64__shadow-of-the-beast": {
+  "studio": "Psygnosis",
+  "year": "1990"
  },
  "c64__silent-service": {
   "studio": "MicroProse",
@@ -3429,6 +3709,10 @@
   "studio": "Distinctive Software",
   "year": "1987"
  },
+ "c64__test-drive-ii-the-duel": {
+  "studio": "Accolade",
+  "year": "1989"
+ },
  "c64__thrust": {
   "studio": "Firebird",
   "year": "1986"
@@ -3440,6 +3724,10 @@
  "c64__ultima-v-warriors-of-destiny": {
   "studio": "Origin Systems",
   "year": "1988"
+ },
+ "c64__ultima-vi-the-false-prophet": {
+  "studio": "Origin Systems",
+  "year": "1991"
  },
  "c64__uridium": {
   "studio": "Graftgold",
@@ -3478,6 +3766,10 @@
   "year": "1990"
  },
  "c64__zak-mckracken": {
+  "studio": "Lucasfilm Games",
+  "year": "1988"
+ },
+ "c64__zak-mckracken-and-the-alien-mindbenders": {
   "studio": "Lucasfilm Games",
   "year": "1988"
  },
@@ -3740,12 +4032,20 @@
   "studio": "Sega Rosso",
   "year": "2001"
  },
+ "dreamcast__dino-crisis": {
+  "studio": "Capcom",
+  "year": "2000"
+ },
  "dreamcast__ecco-dolphin-defender-of-future": {
   "studio": "Appaloosa Interactive",
   "year": "2000"
  },
  "dreamcast__garou-mark-of-wolves": {
   "studio": "SNK",
+  "year": "2000"
+ },
+ "dreamcast__hidden-and-dangerous": {
+  "studio": "Illusion Softworks",
   "year": "2000"
  },
  "dreamcast__house-of-dead-2": {
@@ -3782,6 +4082,14 @@
  },
  "dreamcast__quake-iii-arena": {
   "studio": "Raster Productions",
+  "year": "2000"
+ },
+ "dreamcast__re-volt": {
+  "studio": "Acclaim Entertainment",
+  "year": "2000"
+ },
+ "dreamcast__resident-evil-3-nemesis": {
+  "studio": "Capcom",
   "year": "2000"
  },
  "dreamcast__resident-evil-code-veronica": {
@@ -3835,6 +4143,14 @@
  "dreamcast__under-defeat": {
   "studio": "G.rev",
   "year": "2006"
+ },
+ "dreamcast__unreal-tournament": {
+  "studio": "Secret Level",
+  "year": "2001"
+ },
+ "dreamcast__worms-armageddon": {
+  "studio": "Team17",
+  "year": "2000"
  },
  "dreamcast__xenocider": {
   "studio": "Retro Sumus",
@@ -3905,6 +4221,10 @@
   "studio": "Konami",
   "year": "2002"
  },
+ "game-boy-advance__chuchu-rocket": {
+  "studio": "Sonic Team",
+  "year": "2001"
+ },
  "game-boy-advance__contra-advance-alien-wars-ex": {
   "studio": "Konami",
   "year": "2002"
@@ -3917,6 +4237,10 @@
   "studio": "Vicarious Visions",
   "year": "2002"
  },
+ "game-boy-advance__crash-bandicoot-purple-ripto-s-rampage": {
+  "studio": "Vicarious Visions",
+  "year": "2004"
+ },
  "game-boy-advance__crash-nitro-kart": {
   "studio": "Vicarious Visions",
   "year": "2003"
@@ -3926,12 +4250,24 @@
   "studio": "Rare",
   "year": "2003"
  },
+ "game-boy-advance__donkey-kong-country-2": {
+  "studio": "Rare",
+  "year": "2004"
+ },
  "game-boy-advance__donkey-kong-country-2-diddy-s-kong-quest": {
   "studio": "Rare",
   "year": "2004"
  },
+ "game-boy-advance__donkey-kong-country-3": {
+  "studio": "Rare",
+  "year": "2005"
+ },
  "game-boy-advance__donkey-kong-country-3-dixie-kong-s-double-trouble": {
   "studio": "Rare",
+  "year": "2005"
+ },
+ "game-boy-advance__donkey-kong-king-of-swing": {
+  "studio": "Paon",
   "year": "2005"
  },
  "game-boy-advance__doom": {
@@ -3989,6 +4325,10 @@
   "year": "2006"
  },
  "game-boy-advance__final-fantasy-vi-advance": {},
+ "game-boy-advance__final-fight-one": {
+  "studio": "Capcom",
+  "year": "2001"
+ },
  "game-boy-advance__fire-emblem": {},
  "game-boy-advance__fire-emblem-binding-blade": {
   "studio": "Intelligent Systems",
@@ -4013,6 +4353,10 @@
   "year": "2004"
  },
  "game-boy-advance__gunstar-super-heroes": {},
+ "game-boy-advance__gyakuten-saiban": {
+  "studio": "Capcom",
+  "year": "2001"
+ },
  "game-boy-advance__harry-potter-and-chamber-of-secrets": {
   "studio": "Griptonite Games",
   "year": "2002"
@@ -4126,13 +4470,25 @@
  },
  "game-boy-advance__metroid-fusion": {},
  "game-boy-advance__metroid-zero-mission": {},
+ "game-boy-advance__mortal-kombat-deadly-alliance": {
+  "studio": "Torus Games",
+  "year": "2002"
+ },
  "game-boy-advance__mother-3": {},
  "game-boy-advance__mr-driller-2-ace": {
   "studio": "Namco",
   "year": "2001"
  },
+ "game-boy-advance__need-for-speed-most-wanted": {
+  "studio": "Electronic Arts",
+  "year": "2005"
+ },
  "game-boy-advance__need-for-speed-underground": {
   "studio": "Pocketeers",
+  "year": "2004"
+ },
+ "game-boy-advance__need-for-speed-underground-2": {
+  "studio": "Electronic Arts",
   "year": "2004"
  },
  "game-boy-advance__ninja-five-o": {},
@@ -4227,6 +4583,10 @@
   "studio": "Torus Games",
   "year": "2002"
  },
+ "game-boy-advance__spider-man-2": {
+  "studio": "Vicarious Visions",
+  "year": "2004"
+ },
  "game-boy-advance__spider-man-mysterio-s-menace": {
   "studio": "Vicarious Visions",
   "year": "2001"
@@ -4255,6 +4615,10 @@
   "studio": "Amaze Entertainment",
   "year": "2004"
  },
+ "game-boy-advance__street-fighter-alpha-3": {
+  "studio": "Capcom",
+  "year": "2002"
+ },
  "game-boy-advance__street-fighter-alpha-3-upper": {
   "studio": "Crawfish Interactive",
   "year": "2002"
@@ -4266,6 +4630,10 @@
  "game-boy-advance__summon-night-swordcraft-story-2": {
   "studio": "Flight-Plan",
   "year": "2005"
+ },
+ "game-boy-advance__super-ghouls-n-ghosts": {
+  "studio": "Capcom",
+  "year": "2002"
  },
  "game-boy-advance__super-mario-advance-4-super-mario-bros-3": {},
  "game-boy-advance__super-monkey-ball-jr": {
@@ -4299,6 +4667,26 @@
  "game-boy-advance__tekken-advance": {
   "studio": "Namco",
   "year": "2001"
+ },
+ "game-boy-advance__the-incredibles": {
+  "studio": "Helixe",
+  "year": "2004"
+ },
+ "game-boy-advance__the-lord-of-the-rings-the-return-of-the-king": {
+  "studio": "Griptonite Games",
+  "year": "2003"
+ },
+ "game-boy-advance__the-sims-bustin-out": {
+  "studio": "Electronic Arts",
+  "year": "2003"
+ },
+ "game-boy-advance__the-urbz-sims-in-the-city": {
+  "studio": "Electronic Arts",
+  "year": "2004"
+ },
+ "game-boy-advance__tom-clancy-s-splinter-cell": {
+  "studio": "Ubisoft",
+  "year": "2003"
  },
  "game-boy-advance__tony-hawk-s-pro-skater-2": {
   "studio": "Vicarious Visions",
@@ -4428,6 +4816,10 @@
   "studio": "Argonaut",
   "year": "2000"
  },
+ "game-boy-color__croc-legend-of-the-gobbos": {
+  "studio": "Virtucraft",
+  "year": "2000"
+ },
  "game-boy-color__der-langrisser": {
   "studio": "NCS/Masaya",
   "year": "1998"
@@ -4439,6 +4831,10 @@
  "game-boy-color__disney-s-emperor-s-new-groove": {
   "studio": "Crawfish Interactive",
   "year": "2001"
+ },
+ "game-boy-color__disney-s-tarzan": {
+  "studio": "Digital Eclipse",
+  "year": "1999"
  },
  "game-boy-color__donkey-kong-country": {},
  "game-boy-color__dragon-s-lair": {
@@ -4869,6 +5265,10 @@
   "studio": "The Software Toolworks",
   "year": "1990"
  },
+ "game-boy__cool-spot": {
+  "studio": "NMS Software",
+  "year": "1994"
+ },
  "game-boy__cosmo-tank": {
   "studio": "SNK",
   "year": "1991"
@@ -4983,6 +5383,10 @@
   "studio": "Nintendo",
   "year": "1991"
  },
+ "game-boy__killer-instinct": {
+  "studio": "Rare",
+  "year": "1995"
+ },
  "game-boy__kirby-s-block-ball": {
   "studio": "HAL Laboratory",
   "year": "1995"
@@ -5044,6 +5448,10 @@
  },
  "game-boy__mortal-kombat": {
   "year": "1993"
+ },
+ "game-boy__mortal-kombat-ii": {
+  "studio": "Probe Software",
+  "year": "1994"
  },
  "game-boy__motocross-maniacs": {
   "studio": "Konami",
@@ -5156,6 +5564,10 @@
   "studio": "Intelligent Systems / Nintendo",
   "year": "1996"
  },
+ "game-boy__the-lion-king": {
+  "studio": "Virgin Interactive",
+  "year": "1994"
+ },
  "game-boy__tobu-tobu-girl": {
   "year": "2017"
  },
@@ -5241,9 +5653,25 @@
   "year": "1993"
  },
  "game-gear__defenders-of-oasis": {},
+ "game-gear__dr-robotnik-s-mean-bean-machine": {
+  "studio": "Sega",
+  "year": "1993"
+ },
  "game-gear__dragon-crystal": {
   "studio": "Sega",
   "year": "1990"
+ },
+ "game-gear__dynamite-headdy": {
+  "studio": "Sega",
+  "year": "1996"
+ },
+ "game-gear__ecco-the-dolphin": {
+  "studio": "Novotrade",
+  "year": "1993"
+ },
+ "game-gear__ecco-the-tides-of-time": {
+  "studio": "Novotrade",
+  "year": "1994"
  },
  "game-gear__fantasy-zone": {
   "year": "1991"
@@ -5272,11 +5700,23 @@
   "studio": "Probe Entertainment",
   "year": "1993"
  },
+ "game-gear__mortal-kombat-ii": {
+  "studio": "Probe Software",
+  "year": "1994"
+ },
+ "game-gear__nba-jam": {
+  "studio": "Acclaim Entertainment",
+  "year": "1994"
+ },
  "game-gear__ninja-gaiden": {
   "year": "1991"
  },
  "game-gear__out-run": {
   "year": "1991"
+ },
+ "game-gear__ristar": {
+  "studio": "Sega",
+  "year": "1995"
  },
  "game-gear__shinobi": {
   "year": "1991"
@@ -5289,6 +5729,10 @@
  "game-gear__sonic-hedgehog": {
   "studio": "Sonic Team",
   "year": "1991"
+ },
+ "game-gear__sonic-the-hedgehog-2": {
+  "studio": "Aspect",
+  "year": "1992"
  },
  "game-gear__sonic-triple-trouble": {},
  "game-gear__streets-of-rage": {
@@ -5390,6 +5834,10 @@
   "studio": "Spark Unlimited",
   "year": "2004"
  },
+ "gamecube__capcom-vs-snk-2-eo": {
+  "studio": "Capcom",
+  "year": "2002"
+ },
  "gamecube__chibi-robo": {
   "studio": "Skip Ltd.",
   "year": "2006"
@@ -5407,6 +5855,10 @@
   "year": "2004"
  },
  "gamecube__donkey-konga": {
+  "studio": "Namco",
+  "year": "2004"
+ },
+ "gamecube__donkey-konga-2": {
   "studio": "Namco",
   "year": "2004"
  },
@@ -5697,6 +6149,10 @@
  "gamecube__teenage-mutant-ninja-turtles": {
   "studio": "Konami",
   "year": "2003"
+ },
+ "gamecube__the-legend-of-zelda-ocarina-of-time-master-quest": {
+  "studio": "Nintendo EAD",
+  "year": "2002"
  },
  "gamecube__timesplitters-2": {
   "studio": "Free Radical Design",
@@ -6135,6 +6591,10 @@
   "studio": "Sega",
   "year": "1988"
  },
+ "master-system__altered-beast": {
+  "studio": "Sega",
+  "year": "1988"
+ },
  "master-system__asterix": {
   "year": "1991"
  },
@@ -6151,6 +6611,10 @@
   "studio": "Sega",
   "year": "1986"
  },
+ "master-system__bonanza-bros": {
+  "studio": "Sega",
+  "year": "1991"
+ },
  "master-system__bubble-bobble": {
   "studio": "Taito",
   "year": "1986"
@@ -6166,6 +6630,10 @@
  },
  "master-system__double-dragon": {
   "year": "1988"
+ },
+ "master-system__ecco-the-dolphin": {
+  "studio": "TecToy",
+  "year": "1993"
  },
  "master-system__enduro-racer": {
   "studio": "Sega",
@@ -6286,6 +6754,10 @@
  },
  "master-system__sonic-hedgehog-2": {
   "studio": "Sega / Aspect",
+  "year": "1992"
+ },
+ "master-system__sonic-the-hedgehog-2": {
+  "studio": "Aspect",
   "year": "1992"
  },
  "master-system__space-harrier": {},
@@ -6558,12 +7030,24 @@
   "studio": "Novotrade",
   "year": "1994"
  },
+ "mega-drive__f-15-strike-eagle-ii": {
+  "studio": "MPS Labs",
+  "year": "1993"
+ },
  "mega-drive__fatal-labyrinth": {
   "studio": "Sega",
   "year": "1990"
  },
  "mega-drive__fifa-international-soccer": {
   "studio": "Extended Play Productions",
+  "year": "1993"
+ },
+ "mega-drive__fifa-soccer-95": {
+  "studio": "EA Canada",
+  "year": "1994"
+ },
+ "mega-drive__flashback-the-quest-for-identity": {
+  "studio": "Delphine Software International",
   "year": "1993"
  },
  "mega-drive__gaiares": {
@@ -6635,6 +7119,10 @@
   "studio": "Factor 5",
   "year": "1994"
  },
+ "mega-drive__micro-machines": {
+  "studio": "Codemasters",
+  "year": "1993"
+ },
  "mega-drive__micro-machines-2-turbo-tournament": {
   "studio": "Codemasters",
   "year": "1994"
@@ -6657,6 +7145,10 @@
   "year": "1993"
  },
  "mega-drive__nba-jam": {
+  "studio": "Acclaim Entertainment",
+  "year": "1994"
+ },
+ "mega-drive__nba-jam-tournament-edition": {
   "studio": "Acclaim Entertainment",
   "year": "1994"
  },
@@ -6743,6 +7235,10 @@
   "studio": "Software Creations",
   "year": "1993"
  },
+ "mega-drive__sensible-soccer": {
+  "studio": "Sensible Software",
+  "year": "1993"
+ },
  "mega-drive__shadow-of-beast": {
   "year": "1990"
  },
@@ -6774,6 +7270,10 @@
   "studio": "Konami",
   "year": "1994"
  },
+ "mega-drive__speedball-2-brutal-deluxe": {
+  "studio": "The Bitmap Brothers",
+  "year": "1991"
+ },
  "mega-drive__star-trek-deep-space-nine-crossroads-of-time": {
   "studio": "Bitmasters",
   "year": "1995"
@@ -6784,6 +7284,10 @@
  "mega-drive__star-wars": {
   "studio": "Atari, Inc.",
   "year": "1983"
+ },
+ "mega-drive__steel-empire": {
+  "studio": "Hot-B",
+  "year": "1992"
  },
  "mega-drive__story-of-thor": {
   "studio": "Ancient",
@@ -6816,6 +7320,10 @@
   "studio": "Sega",
   "year": "1989"
  },
+ "mega-drive__syndicate": {
+  "studio": "Bullfrog Productions",
+  "year": "1995"
+ },
  "mega-drive__tanglewood-ish": {},
  "mega-drive__tanzer": {
   "year": "2019"
@@ -6823,6 +7331,14 @@
  "mega-drive__teenage-mutant-ninja-turtles-tournament-fighters": {
   "studio": "Konami",
   "year": "1993"
+ },
+ "mega-drive__the-lion-king": {
+  "studio": "Westwood Studios",
+  "year": "1994"
+ },
+ "mega-drive__theme-park": {
+  "studio": "Bullfrog Productions",
+  "year": "1995"
  },
  "mega-drive__thunder-force-iii": {
   "studio": "Technosoft",
@@ -6836,6 +7352,10 @@
  "mega-drive__toejam-and-earl": {},
  "mega-drive__toejam-and-earl-in-panic-on-funkotron": {
   "studio": "ToeJam & Earl Productions",
+  "year": "1993"
+ },
+ "mega-drive__top-gear-2": {
+  "studio": "Gremlin Graphics",
   "year": "1993"
  },
  "mega-drive__vectorman": {
@@ -6946,6 +7466,10 @@
   "studio": "DotEmu",
   "year": "2012"
  },
+ "mobil__apex-legends-mobile": {
+  "studio": "Respawn Entertainment a Lightspeed & Quantum Studio (Tencent)",
+  "year": "2022"
+ },
  "mobil__archero": {
   "studio": "Habby",
   "year": "2019"
@@ -6982,9 +7506,25 @@
   "studio": "Gameloft",
   "year": "2018"
  },
+ "mobil__asphalt-overdrive": {
+  "studio": "Gameloft",
+  "year": "2014"
+ },
+ "mobil__asphalt-xtreme": {
+  "studio": "Gameloft",
+  "year": "2016"
+ },
  "mobil__assassin-s-creed-mirage": {
   "studio": "Ubisoft",
   "year": "2025"
+ },
+ "mobil__atlantic-fleet": {
+  "studio": "Killerfish Games",
+  "year": "2015"
+ },
+ "mobil__attentat-1942": {
+  "studio": "Charles Games",
+  "year": "2020"
  },
  "mobil__azur-lane": {
   "studio": "Manjuu",
@@ -7037,6 +7577,10 @@
  "mobil__beatstar": {
   "studio": "Space Ape Games",
   "year": "2021"
+ },
+ "mobil__beneath-a-steel-sky": {
+  "studio": "Revolution Software",
+  "year": "2009"
  },
  "mobil__beneath-steel-sky-remastered": {
   "studio": "Revolution Software",
@@ -7146,6 +7690,10 @@
   "studio": "Moon Active",
   "year": "2015"
  },
+ "mobil__command-and-conquer-rivals": {
+  "studio": "Electronic Arts",
+  "year": "2018"
+ },
  "mobil__company-of-heroes": {
   "studio": "Feral Interactive",
   "year": "2020"
@@ -7154,9 +7702,17 @@
   "studio": "Mokus Games",
   "year": "2011"
  },
+ "mobil__corpse-party-blood-drive": {
+  "studio": "MAGES.",
+  "year": "2017"
+ },
  "mobil__crashlands": {
   "studio": "Butterscotch Shenanigans",
   "year": "2016"
+ },
+ "mobil__crazy-taxi": {
+  "studio": "Sega",
+  "year": "2012"
  },
  "mobil__creaks": {
   "studio": "Amanita Design",
@@ -7205,6 +7761,10 @@
  "mobil__day-of-tentacle-remastered": {
   "studio": "Double Fine Productions",
   "year": "2016"
+ },
+ "mobil__dead-by-daylight-mobile": {
+  "studio": "NetEase Games ve spolupráci s Behaviour Interactive",
+  "year": "2020"
  },
  "mobil__dead-cells": {
   "studio": "Playdigious",
@@ -7282,6 +7842,22 @@
   "studio": "Square Enix",
   "year": "2014"
  },
+ "mobil__dragon-quest-iv-chapters-of-the-chosen": {
+  "studio": "Square Enix",
+  "year": "2014"
+ },
+ "mobil__dragon-quest-v-hand-of-the-heavenly-bride": {
+  "studio": "Square Enix",
+  "year": "2014"
+ },
+ "mobil__dragon-quest-vi-realms-of-revelation": {
+  "studio": "Square Enix",
+  "year": "2015"
+ },
+ "mobil__dragon-quest-viii-journey-of-the-cursed-king": {
+  "studio": "Square Enix",
+  "year": "2013"
+ },
  "mobil__draw-something": {
   "studio": "OMGPOP",
   "year": "2012"
@@ -7310,6 +7886,10 @@
   "studio": "Small Giant Games",
   "year": "2017"
  },
+ "mobil__enter-the-gungeon": {
+  "studio": "Dodge Roll",
+  "year": "2025"
+ },
  "mobil__evoland": {
   "studio": "Shiro Games",
   "year": "2013"
@@ -7334,6 +7914,10 @@
   "studio": "Electronic Arts",
   "year": "2016"
  },
+ "mobil__final-fantasy-dimensions": {
+  "studio": "Square Enix",
+  "year": "2012"
+ },
  "mobil__final-fantasy-ix": {
   "studio": "Square Enix",
   "year": "2016"
@@ -7349,6 +7933,10 @@
  "mobil__final-fantasy-vii": {
   "studio": "Square Enix",
   "year": "2015"
+ },
+ "mobil__final-fantasy-viii": {
+  "studio": "Square Enix",
+  "year": "2013"
  },
  "mobil__fire-emblem-heroes": {
   "studio": "Intelligent Systems",
@@ -7373,6 +7961,10 @@
  "mobil__flow-free": {
   "studio": "Big Duck Games",
   "year": "2012"
+ },
+ "mobil__flower": {
+  "studio": "thatgamecompany",
+  "year": "2017"
  },
  "mobil__football-manager-2024-mobile": {
   "studio": "Sports Interactive",
@@ -7425,6 +8017,10 @@
  "mobil__getting-over-it-with-bennett-foddy": {
   "studio": "Bennett Foddy",
   "year": "2017"
+ },
+ "mobil__ghost-trick-phantom-detective": {
+  "studio": "Capcom",
+  "year": "2012"
  },
  "mobil__goddess-of-victory-nikke": {
   "studio": "Shift Up",
@@ -7482,9 +8078,17 @@
   "studio": "Capybara Games",
   "year": "2019"
  },
+ "mobil__gwent-the-witcher-card-game": {
+  "studio": "CD Projekt Red",
+  "year": "2020"
+ },
  "mobil__hades": {
   "studio": "Supergiant Games",
   "year": "2024"
+ },
+ "mobil__happy-game": {
+  "studio": "Amanita Design",
+  "year": "2022"
  },
  "mobil__hay-day": {
   "studio": "Supercell",
@@ -7657,6 +8261,10 @@
   "studio": "Amanita Design",
   "year": "2011"
  },
+ "mobil__magic-the-gathering-arena": {
+  "studio": "Wizards of the Coast",
+  "year": "2021"
+ },
  "mobil__mario-kart-tour": {
   "studio": "Nintendo",
   "year": "2019"
@@ -7821,6 +8429,10 @@
   "studio": "Zakeh",
   "year": "2012"
  },
+ "mobil__professor-layton-and-the-curious-village": {
+  "studio": "Level-5",
+  "year": "2012"
+ },
  "mobil__prune": {
   "studio": "Joel McDonald",
   "year": "2015"
@@ -7925,6 +8537,10 @@
   "studio": "Dream Games",
   "year": "2021"
  },
+ "mobil__runescape": {
+  "studio": "Jagex",
+  "year": "2018"
+ },
  "mobil__rusty-lake-hotel": {
   "studio": "Rusty Lake",
   "year": "2015"
@@ -7941,6 +8557,10 @@
   "studio": "Simogo",
   "year": "2019"
  },
+ "mobil__secret-of-mana": {
+  "studio": "Square Enix",
+  "year": "2014"
+ },
  "mobil__secret-of-monkey-island-2-special-edition": {
   "studio": "LucasArts",
   "year": "2010"
@@ -7956,6 +8576,10 @@
  "mobil__shadowgun-legends": {
   "studio": "Madfinger Games",
   "year": "2018"
+ },
+ "mobil__sid-meier-s-civilization-revolution": {
+  "studio": "Firaxis Games",
+  "year": "2010"
  },
  "mobil__sid-meier-s-civilization-revolution-2": {
   "studio": "Firaxis Games",
@@ -8004,6 +8628,10 @@
  "mobil__sonic-mania-plus": {
   "studio": "SEGA",
   "year": "2023"
+ },
+ "mobil__sonic-the-hedgehog-2": {
+  "studio": "Christian Whitehead (Taxman), Simon Thomley, Headcannon",
+  "year": "2013"
  },
  "mobil__sorcery": {
   "studio": "inkle",
@@ -8069,6 +8697,10 @@
   "studio": "Nintendo",
   "year": "2016"
  },
+ "mobil__super-monkey-ball": {
+  "studio": "Other Ocean Interactive",
+  "year": "2008"
+ },
  "mobil__superbrothers-sword-and-sworcery-ep": {
   "studio": "Capybara Games",
   "year": "2011"
@@ -8099,6 +8731,14 @@
  "mobil__terraria": {
   "studio": "505 Games",
   "year": "2013"
+ },
+ "mobil__the-last-express": {
+  "studio": "DotEmu",
+  "year": "2012"
+ },
+ "mobil__the-witness": {
+  "studio": "Thekla, Inc.",
+  "year": "2017"
  },
  "mobil__threes": {
   "studio": "Sirvo",
@@ -8168,6 +8808,10 @@
   "studio": "Triband",
   "year": "2019"
  },
+ "mobil__what-remains-of-edith-finch": {
+  "studio": "Giant Sparrow",
+  "year": "2019"
+ },
  "mobil__where-s-my-water": {
   "studio": "Disney Mobile",
   "year": "2011"
@@ -8187,6 +8831,14 @@
  "mobil__wordscapes": {
   "studio": "PeopleFun",
   "year": "2017"
+ },
+ "mobil__world-of-goo": {
+  "studio": "2D Boy",
+  "year": "2010"
+ },
+ "mobil__worms-3": {
+  "studio": "Team17",
+  "year": "2013"
  },
  "mobil__wuthering-waves": {
   "studio": "Kuro Games",
@@ -8291,6 +8943,10 @@
   "studio": "Nintendo EAD",
   "year": "1998"
  },
+ "n64__bangai-o": {
+  "studio": "Treasure",
+  "year": "1999"
+ },
  "n64__banjo-tooie": {
   "studio": "Rare",
   "year": "2000"
@@ -8330,6 +8986,10 @@
   "studio": "Midway",
   "year": "1997"
  },
+ "n64__duke-nukem-64": {
+  "studio": "Eurocom",
+  "year": "1997"
+ },
  "n64__excitebike-64": {
   "studio": "Left Field Productions",
   "year": "2000"
@@ -8340,6 +9000,10 @@
  },
  "n64__goldeneye-007": {
   "studio": "Rare",
+  "year": "1997"
+ },
+ "n64__hexen": {
+  "studio": "Software Creations",
   "year": "1997"
  },
  "n64__killer-instinct-gold": {
@@ -8411,6 +9075,22 @@
  "n64__pokemon-stadium-1-and-2": {
   "studio": "HAL Laboratory"
  },
+ "n64__quake": {
+  "studio": "Midway Games",
+  "year": "1998"
+ },
+ "n64__quake-ii": {
+  "studio": "Raster Productions",
+  "year": "1999"
+ },
+ "n64__re-volt": {
+  "studio": "Acclaim Entertainment",
+  "year": "1999"
+ },
+ "n64__resident-evil-2": {
+  "studio": "Angel Studios",
+  "year": "1999"
+ },
  "n64__road-rash-64": {
   "studio": "Pacific Coast Power and Light",
   "year": "1999"
@@ -8425,6 +9105,10 @@
  "n64__space-station-silicon-valley": {
   "studio": "DMA Design",
   "year": "1998"
+ },
+ "n64__spider-man": {
+  "studio": "Edge of Reality",
+  "year": "2001"
  },
  "n64__star-wars-episode-i-battle-for-naboo": {
   "studio": "Factor 5",
@@ -8442,6 +9126,10 @@
   "studio": "LucasArts",
   "year": "1996"
  },
+ "n64__starcraft-64": {
+  "studio": "Mass Media (vydal Nintendo)",
+  "year": "2000"
+ },
  "n64__super-smash-bros": {
   "studio": "HAL Laboratory",
   "year": "1999"
@@ -8453,6 +9141,10 @@
  "n64__tony-hawk-s-pro-skater": {
   "studio": "Edge of Reality",
   "year": "1999"
+ },
+ "n64__tony-hawk-s-pro-skater-2": {
+  "studio": "Edge of Reality",
+  "year": "2001"
  },
  "n64__turok-2-seeds-of-evil": {
   "studio": "Iguana Entertainment",
@@ -8474,6 +9166,10 @@
   "studio": "Zed Two",
   "year": "1998"
  },
+ "n64__worms-armageddon": {
+  "studio": "Team17",
+  "year": "2000"
+ },
  "n64__yoshi-s-story": {
   "studio": "Nintendo EAD",
   "year": "1997"
@@ -8490,6 +9186,10 @@
   "studio": "Intelligent Systems",
   "year": "2005"
  },
+ "nds__age-of-empires-the-age-of-kings": {
+  "studio": "Backbone Entertainment",
+  "year": "2006"
+ },
  "nds__animal-crossing-wild-world": {
   "studio": "Nintendo Entertainment Analysis & Development",
   "year": "2005"
@@ -8505,6 +9205,10 @@
  "nds__asphalt-urban-gt": {
   "studio": "Gameloft",
   "year": "2004"
+ },
+ "nds__asphalt-urban-gt-2": {
+  "studio": "Gameloft",
+  "year": "2005"
  },
  "nds__assassin-s-creed-alta-r-s-chronicles": {
   "studio": "Gameloft",
@@ -8538,6 +9242,10 @@
   "studio": "n-Space",
   "year": "2010"
  },
+ "nds__call-of-duty-modern-warfare-2": {
+  "studio": "n-Space",
+  "year": "2009"
+ },
  "nds__call-of-duty-modern-warfare-3-defiance": {
   "studio": "n-Space",
   "year": "2011"
@@ -8565,6 +9273,10 @@
  "nds__chrono-trigger": {
   "studio": "Tose",
   "year": "2008"
+ },
+ "nds__colin-mcrae-dirt-2": {
+  "studio": "Firebrand Games",
+  "year": "2009"
  },
  "nds__contra-4": {
   "studio": "WayForward Technologies",
@@ -8598,6 +9310,10 @@
   "studio": "Rare",
   "year": "2007"
  },
+ "nds__donkey-kong-jungle-climber": {
+  "studio": "Paon",
+  "year": "2007"
+ },
  "nds__dragon-quest-iv-chapters-of-chosen": {
   "studio": "Square Enix",
   "year": "2008"
@@ -8605,6 +9321,10 @@
  "nds__dragon-quest-ix-sentinels-of-starry-skies": {
   "studio": "Level-5",
   "year": "2009"
+ },
+ "nds__dragon-quest-monsters-joker": {
+  "studio": "TOSE",
+  "year": "2006"
  },
  "nds__dragon-quest-v-hand-of-heavenly-bride": {
   "studio": "Square Enix",
@@ -8621,6 +9341,10 @@
  "nds__etrian-odyssey": {
   "studio": "Atlus",
   "year": "2007"
+ },
+ "nds__exit-ds": {
+  "studio": "Taito",
+  "year": "2006"
  },
  "nds__final-fantasy-crystal-chronicles-echoes-of-time": {
   "studio": "Square Enix",
@@ -8641,6 +9365,10 @@
  "nds__final-fantasy-tactics-a2-grimoire-of-rift": {
   "studio": "Square Enix",
   "year": "2007"
+ },
+ "nds__final-fantasy-the-4-heroes-of-light": {
+  "studio": "Square Enix",
+  "year": "2010"
  },
  "nds__final-fantasy-xii-revenant-wings": {
   "studio": "Square Enix / Racjin",
@@ -8738,9 +9466,17 @@
   "studio": "Hudson Soft",
   "year": "2007"
  },
+ "nds__mario-vs-donkey-kong-2-march-of-the-minis": {
+  "studio": "Nintendo Software Technology",
+  "year": "2006"
+ },
  "nds__mario-vs-donkey-kong-mini-land-mayhem": {
   "studio": "Nintendo Software Technology",
   "year": "2010"
+ },
+ "nds__mario-vs-donkey-kong-minis-march-again": {
+  "studio": "Nintendo Software Technology",
+  "year": "2009"
  },
  "nds__mega-man-zx": {
   "studio": "Inti Creates",
@@ -8766,6 +9502,10 @@
   "studio": "Fuse Games",
   "year": "2005"
  },
+ "nds__might-and-magic-clash-of-heroes": {
+  "studio": "Capybara Games",
+  "year": "2009"
+ },
  "nds__moon": {
   "studio": "Renegade Kid",
   "year": "2009"
@@ -8777,6 +9517,10 @@
  "nds__nanostray-2": {
   "studio": "Shin'en Multimedia",
   "year": "2008"
+ },
+ "nds__need-for-speed-carbon-own-the-city": {
+  "studio": "EA Canada",
+  "year": "2006"
  },
  "nds__need-for-speed-most-wanted": {
   "year": "2005"
@@ -8794,6 +9538,10 @@
   "year": "2010"
  },
  "nds__ni-no-kuni-dominion-of-the-dark-djinn": {
+  "studio": "Level-5",
+  "year": "2010"
+ },
+ "nds__ni-no-kuni-shikkoku-no-mad-shi": {
   "studio": "Level-5",
   "year": "2010"
  },
@@ -8888,6 +9636,14 @@
   "studio": "Atlus",
   "year": "2010"
  },
+ "nds__rayman-ds": {
+  "studio": "Ubisoft",
+  "year": "2005"
+ },
+ "nds__rayman-raving-rabbids": {
+  "studio": "Ubisoft",
+  "year": "2006"
+ },
  "nds__resident-evil-deadly-silence": {
   "studio": "Capcom / TOSE",
   "year": "2006"
@@ -8923,6 +9679,10 @@
  "nds__shin-megami-tensei-strange-journey": {
   "studio": "Atlus",
   "year": "2010"
+ },
+ "nds__sid-meier-s-civilization-revolution": {
+  "studio": "Firaxis Games",
+  "year": "2008"
  },
  "nds__simcity-ds": {
   "studio": "Electronic Arts",
@@ -8963,6 +9723,10 @@
  "nds__tetris-ds": {
   "studio": "Nintendo",
   "year": "2006"
+ },
+ "nds__the-urbz-sims-in-the-city": {
+  "studio": "Electronic Arts",
+  "year": "2004"
  },
  "nds__tony-hawk-s-american-sk8land": {
   "studio": "Vicarious Visions",
@@ -9229,6 +9993,10 @@
   "year": "1990"
  },
  "nes__contra": {},
+ "nes__contra-force": {
+  "studio": "Konami",
+  "year": "1992"
+ },
  "nes__crash-n-boys-street-challenge": {
   "studio": "Technos",
   "year": "1992"
@@ -9322,6 +10090,10 @@
  "nes__mach-rider": {
   "studio": "Nintendo",
   "year": "1985"
+ },
+ "nes__maniac-mansion": {
+  "studio": "Lucasfilm Games",
+  "year": "1990"
  },
  "nes__mega-man": {
   "studio": "Capcom",
@@ -9420,6 +10192,10 @@
   "year": "2024"
  },
  "nes__shatterhand": {},
+ "nes__silent-service": {
+  "studio": "Konami",
+  "year": "1989"
+ },
  "nes__snake-rattle-n-roll": {
   "studio": "Rare Ltd.",
   "year": "1990"
@@ -9471,6 +10247,14 @@
   "studio": "Broke Studio",
   "year": "2019"
  },
+ "nes__ultima-exodus": {
+  "studio": "Pony Canyon",
+  "year": "1987"
+ },
+ "nes__ultima-warriors-of-destiny": {
+  "studio": "Origin Systems",
+  "year": "1993"
+ },
  "nes__vegas-dream": {
   "studio": "American Sammy",
   "year": "1990"
@@ -9480,6 +10264,10 @@
   "year": "1994"
  },
  "nes__witch-n-wiz": {},
+ "nes__wizardry-proving-grounds-of-the-mad-overlord": {
+  "studio": "ASCII Corporation (konverze), Sir-Tech (originál)",
+  "year": "1987"
+ },
  "nes__yie-ar-kung-fu": {
   "studio": "Konami",
   "year": "1985"
@@ -9805,6 +10593,10 @@
   "studio": "Westwood Studios",
   "year": "2002"
  },
+ "pc-9x__command-and-conquer-sole-survivor": {
+  "studio": "Westwood Studios",
+  "year": "1997"
+ },
  "pc-9x__command-and-conquer-tiberian-sun": {
   "studio": "Westwood Studios",
   "year": "1999"
@@ -9857,6 +10649,18 @@
   "studio": "Blizzard North",
   "year": "2001"
  },
+ "pc-9x__die-hard-trilogy": {
+  "studio": "Probe Entertainment",
+  "year": "1997"
+ },
+ "pc-9x__dino-crisis": {
+  "studio": "Capcom",
+  "year": "2000"
+ },
+ "pc-9x__dino-crisis-2": {
+  "studio": "Capcom",
+  "year": "2002"
+ },
  "pc-9x__divine-divinity": {
   "studio": "Larian Studios",
   "year": "2002"
@@ -9897,6 +10701,10 @@
   "studio": "Razorworks",
   "year": "1999"
  },
+ "pc-9x__enemy-zero": {
+  "studio": "Warp",
+  "year": "1998"
+ },
  "pc-9x__escape-from-monkey-island": {
   "studio": "LucasArts",
   "year": "2000"
@@ -9929,9 +10737,33 @@
   "studio": "Black Isle Studios",
   "year": "1998"
  },
+ "pc-9x__fifa-2001": {
+  "studio": "EA Canada",
+  "year": "2000"
+ },
+ "pc-9x__fifa-97": {
+  "studio": "EA Canada",
+  "year": "1996"
+ },
  "pc-9x__fifa-98-road-to-world-cup": {
   "studio": "EA Canada",
   "year": "1997"
+ },
+ "pc-9x__fifa-99": {
+  "studio": "EA Canada",
+  "year": "1998"
+ },
+ "pc-9x__fifa-football-2002": {
+  "studio": "EA Canada",
+  "year": "2001"
+ },
+ "pc-9x__fifa-football-2003": {
+  "studio": "EA Canada",
+  "year": "2002"
+ },
+ "pc-9x__fifa-football-2004": {
+  "studio": "EA Canada",
+  "year": "2003"
  },
  "pc-9x__fighting-steel": {
   "studio": "Quantum Quality Productions",
@@ -9940,6 +10772,10 @@
  "pc-9x__final-fantasy-vii": {
   "studio": "Square",
   "year": "1998"
+ },
+ "pc-9x__final-fantasy-viii": {
+  "studio": "Square",
+  "year": "2000"
  },
  "pc-9x__fish-fillets": {
   "studio": "ALTAR Interactive",
@@ -10173,6 +11009,10 @@
   "studio": "Papyrus Design Group",
   "year": "1999"
  },
+ "pc-9x__need-for-speed-ii": {
+  "studio": "Electronic Arts",
+  "year": "1997"
+ },
  "pc-9x__need-for-speed-iii-hot-pursuit": {
   "studio": "Electronic Arts",
   "year": "1998"
@@ -10257,6 +11097,10 @@
   "studio": "id Software",
   "year": "1999"
  },
+ "pc-9x__rayman-2-the-great-escape": {
+  "studio": "Ubi Soft Montpellier",
+  "year": "1999"
+ },
  "pc-9x__re-volt": {
   "studio": "Acclaim Studios London",
   "year": "1999"
@@ -10322,6 +11166,10 @@
   "studio": "MicroProse",
   "year": "1996"
  },
+ "pc-9x__silent-hill-2-director-s-cut": {
+  "studio": "Konami (Team Silent)",
+  "year": "2002"
+ },
  "pc-9x__silent-hunter": {
   "studio": "Aeon Electronic Entertainment",
   "year": "1996"
@@ -10366,8 +11214,20 @@
   "studio": "Raven Software",
   "year": "2000"
  },
+ "pc-9x__star-wars-episode-i-racer": {
+  "studio": "LucasArts",
+  "year": "1999"
+ },
+ "pc-9x__star-wars-episode-i-the-phantom-menace": {
+  "studio": "Big Ape Productions",
+  "year": "1999"
+ },
  "pc-9x__star-wars-jedi-knight-dark-forces-ii": {
   "studio": "LucasArts",
+  "year": "1997"
+ },
+ "pc-9x__star-wars-shadows-of-the-empire": {
+  "studio": "Realtime Associates / LucasArts",
   "year": "1997"
  },
  "pc-9x__star-wars-x-wing-alliance": {
@@ -10414,6 +11274,10 @@
   "studio": "Looking Glass Studios",
   "year": "1998"
  },
+ "pc-9x__thief-deadly-shadows": {
+  "studio": "Ion Storm",
+  "year": "2004"
+ },
  "pc-9x__thief-ii-metal-age": {
   "studio": "Looking Glass Studios",
   "year": "2000"
@@ -10442,6 +11306,10 @@
   "studio": "Core Design",
   "year": "1998"
  },
+ "pc-9x__tomb-raider-the-last-revelation": {
+  "studio": "Core Design",
+  "year": "1999"
+ },
  "pc-9x__total-annihilation": {
   "studio": "Cavedog Entertainment",
   "year": "1997"
@@ -10449,6 +11317,10 @@
  "pc-9x__transport-tycoon-deluxe": {
   "studio": "Chris Sawyer Productions",
   "year": "1995"
+ },
+ "pc-9x__turok-2-seeds-of-evil": {
+  "studio": "Acclaim Entertainment",
+  "year": "1998"
  },
  "pc-9x__turok-dinosaur-hunter": {
   "studio": "Iguana Entertainment",
@@ -10481,6 +11353,10 @@
  "pc-9x__warcraft-ii-tides-of-darkness": {
   "studio": "Blizzard Entertainment",
   "year": "1995"
+ },
+ "pc-9x__warhammer-dark-omen": {
+  "studio": "Mindscape",
+  "year": "1998"
  },
  "pc-9x__wing-commander-iv-price-of-freedom": {
   "studio": "Origin Systems",
@@ -10606,6 +11482,10 @@
   "studio": "Monolith Productions",
   "year": "1997"
  },
+ "pc-dos__buck-rogers-countdown-to-doomsday": {
+  "studio": "Strategic Simulations, Inc.",
+  "year": "1990"
+ },
  "pc-dos__caesar": {
   "studio": "Impressions Games",
   "year": "1992"
@@ -10617,6 +11497,10 @@
  "pc-dos__chuck-yeager-s-advanced-flight-trainer-2-0": {
   "studio": "Electronic Arts",
   "year": "1989"
+ },
+ "pc-dos__civilization-ii": {
+  "studio": "MicroProse",
+  "year": "1996"
  },
  "pc-dos__comanche-maximum-overkill": {
   "studio": "NovaLogic",
@@ -10657,6 +11541,10 @@
  "pc-dos__descent-ii": {
   "studio": "Parallax Software",
   "year": "1996"
+ },
+ "pc-dos__destruction-derby": {
+  "studio": "Reflections",
+  "year": "1995"
  },
  "pc-dos__digger": {
   "studio": "Windmill Software",
@@ -10821,6 +11709,10 @@
  "pc-dos__jill-of-jungle": {
   "studio": "Epic MegaGames",
   "year": "1992"
+ },
+ "pc-dos__king-s-bounty": {
+  "studio": "New World Computing",
+  "year": "1990"
  },
  "pc-dos__king-s-quest-iv-perils-of-rosella": {
   "studio": "Sierra On-Line",
@@ -10998,6 +11890,10 @@
   "studio": "DreamForge Intertainment",
   "year": "1994"
  },
+ "pc-dos__rayman": {
+  "studio": "Ubi Soft",
+  "year": "1995"
+ },
  "pc-dos__realms-of-arkania-blade-of-destiny": {
   "studio": "Attic Entertainment Software",
   "year": "1993"
@@ -11094,6 +11990,10 @@
   "studio": "Maxis",
   "year": "1989"
  },
+ "pc-dos__simcity-2000": {
+  "studio": "Maxis",
+  "year": "1993"
+ },
  "pc-dos__skyroads": {
   "studio": "Bluemoon Interactive",
   "year": "1993"
@@ -11121,6 +12021,10 @@
  "pc-dos__star-wars-rebel-assault": {
   "studio": "LucasArts",
   "year": "1993"
+ },
+ "pc-dos__star-wars-rebel-assault-ii-the-hidden-empire": {
+  "studio": "LucasArts",
+  "year": "1995"
  },
  "pc-dos__star-wars-tie-fighter": {
   "studio": "Totally Games",
@@ -11296,6 +12200,14 @@
  "pc-dos__wing-commander-the-secret-missions-2-crusade": {
   "studio": "Origin Systems",
   "year": "1991"
+ },
+ "pc-dos__wizardry-ii-the-knight-of-diamonds": {
+  "studio": "Sir-Tech",
+  "year": "1982"
+ },
+ "pc-dos__wizardry-iii-legacy-of-llylgamyn": {
+  "studio": "Sir-Tech",
+  "year": "1983"
  },
  "pc-dos__wizardry-iv-return-of-werdna": {
   "studio": "Sir-Tech",
@@ -11481,6 +12393,10 @@
   "studio": "Ensemble Studios",
   "year": "2002"
  },
+ "pc-modern__alan-wake": {
+  "studio": "Remedy Entertainment",
+  "year": "2012"
+ },
  "pc-modern__alien-isolation": {
   "studio": "Creative Assembly",
   "year": "2014"
@@ -11524,6 +12440,10 @@
  "pc-modern__arma-reforger": {
   "studio": "Bohemia Interactive",
   "year": "2022"
+ },
+ "pc-modern__arx-fatalis": {
+  "studio": "Arkane Studios",
+  "year": "2002"
  },
  "pc-modern__assassin-s-creed": {
   "studio": "Ubisoft Montreal",
@@ -11617,6 +12537,10 @@
   "studio": "Eidos Hungary",
   "year": "2009"
  },
+ "pc-modern__bayonetta": {
+  "studio": "PlatinumGames",
+  "year": "2017"
+ },
  "pc-modern__beat-saber": {
   "studio": "Beat Games",
   "year": "2018"
@@ -11624,6 +12548,10 @@
  "pc-modern__beyond-divinity": {
   "studio": "Larian Studios",
   "year": "2004"
+ },
+ "pc-modern__beyond-two-souls": {
+  "studio": "Quantic Dream",
+  "year": "2019"
  },
  "pc-modern__bioshock": {
   "studio": "2K Boston",
@@ -11653,6 +12581,10 @@
   "studio": "Gearbox Software",
   "year": "2009"
  },
+ "pc-modern__borderlands-2": {
+  "studio": "Gearbox Software",
+  "year": "2012"
+ },
  "pc-modern__borderlands-4": {
   "studio": "Gearbox Software",
   "year": "2025"
@@ -11669,9 +12601,17 @@
   "studio": "Amanita Design",
   "year": "2012"
  },
+ "pc-modern__broken-sword-the-angel-of-death": {
+  "studio": "Revolution Software",
+  "year": "2006"
+ },
  "pc-modern__bureau-xcom-declassified": {
   "studio": "2K Marin",
   "year": "2013"
+ },
+ "pc-modern__burnout-paradise": {
+  "studio": "Criterion Games",
+  "year": "2009"
  },
  "pc-modern__call-of-duty": {
   "studio": "Infinity Ward",
@@ -11765,6 +12705,10 @@
   "studio": "The Behemoth",
   "year": "2012"
  },
+ "pc-modern__cave-story": {
+  "studio": "Studio Pixel (Daisuke Amaya)",
+  "year": "2004"
+ },
  "pc-modern__chaser": {
   "studio": "Cauldron",
   "year": "2003"
@@ -11821,9 +12765,17 @@
   "studio": "EA Los Angeles",
   "year": "2008"
  },
+ "pc-modern__command-and-conquer-red-alert-3-uprising": {
+  "studio": "EA Los Angeles",
+  "year": "2009"
+ },
  "pc-modern__command-and-conquer-remastered-collection": {
   "studio": "Petroglyph Games",
   "year": "2020"
+ },
+ "pc-modern__company-of-heroes-3": {
+  "studio": "Relic Entertainment",
+  "year": "2023"
  },
  "pc-modern__condemned-criminal-origins": {
   "studio": "Monolith Productions",
@@ -11836,6 +12788,10 @@
  "pc-modern__contra-operation-galuga": {
   "studio": "WayForward",
   "year": "2024"
+ },
+ "pc-modern__corpse-party-blood-drive": {
+  "studio": "MAGES.",
+  "year": "2019"
  },
  "pc-modern__counter-strike-2": {
   "studio": "Valve",
@@ -11897,6 +12853,14 @@
   "studio": "Red Hook Studios",
   "year": "2016"
  },
+ "pc-modern__day-of-the-tentacle-remastered": {
+  "studio": "Double Fine Productions",
+  "year": "2016"
+ },
+ "pc-modern__days-gone": {
+  "studio": "Bend Studio",
+  "year": "2021"
+ },
  "pc-modern__dayz": {
   "studio": "Bohemia Interactive",
   "year": "2018"
@@ -11913,9 +12877,29 @@
   "studio": "Blue Castle Games",
   "year": "2010"
  },
+ "pc-modern__dead-rising-3": {
+  "studio": "Capcom Vancouver",
+  "year": "2014"
+ },
  "pc-modern__dead-space": {
   "studio": "EA Redwood Shores",
   "year": "2008"
+ },
+ "pc-modern__death-stranding": {
+  "studio": "Kojima Productions",
+  "year": "2020"
+ },
+ "pc-modern__death-stranding-director-s-cut": {
+  "studio": "Kojima Productions",
+  "year": "2022"
+ },
+ "pc-modern__destiny-2": {
+  "studio": "Bungie",
+  "year": "2017"
+ },
+ "pc-modern__detroit-become-human": {
+  "studio": "Quantic Dream",
+  "year": "2019"
  },
  "pc-modern__deus-ex-human-revolution": {
   "studio": "Eidos Montreal",
@@ -12021,6 +13005,10 @@
   "studio": "BioWare",
   "year": "2024"
  },
+ "pc-modern__dragon-quest-xi-echoes-of-an-elusive-age": {
+  "studio": "Square Enix",
+  "year": "2018"
+ },
  "pc-modern__dreamfall-longest-journey": {
   "studio": "Funcom",
   "year": "2006"
@@ -12061,6 +13049,10 @@
   "studio": "Splash Damage",
   "year": "2007"
  },
+ "pc-modern__enslaved-odyssey-to-the-west-premium-edition": {
+  "studio": "Ninja Theory",
+  "year": "2013"
+ },
  "pc-modern__euro-truck-simulator": {
   "studio": "SCS Software",
   "year": "2008"
@@ -12093,9 +13085,21 @@
   "studio": "Monolith Productions",
   "year": "2005"
  },
+ "pc-modern__f1-2011": {
+  "studio": "Codemasters",
+  "year": "2011"
+ },
+ "pc-modern__fable-anniversary": {
+  "studio": "Lionhead Studios",
+  "year": "2014"
+ },
  "pc-modern__fable-fortune": {
   "studio": "Flaming Fowl Studios",
   "year": "2018"
+ },
+ "pc-modern__fable-iii": {
+  "studio": "Lionhead Studios",
+  "year": "2011"
  },
  "pc-modern__fable-lost-chapters": {
   "studio": "Lionhead Studios",
@@ -12177,9 +13181,25 @@
   "studio": "Square Enix",
   "year": "2013"
  },
+ "pc-modern__final-fantasy-xv-windows-edition": {
+  "studio": "Square Enix",
+  "year": "2018"
+ },
+ "pc-modern__final-fantasy-xvi": {
+  "studio": "Square Enix",
+  "year": "2024"
+ },
  "pc-modern__fish-fillets-2": {
   "studio": "Altar Interactive",
   "year": "2004"
+ },
+ "pc-modern__flower": {
+  "studio": "thatgamecompany",
+  "year": "2019"
+ },
+ "pc-modern__forza-motorsport-7": {
+  "studio": "Turn 10 Studios",
+  "year": "2017"
  },
  "pc-modern__frostpunk": {
   "studio": "11 bit studios",
@@ -12197,9 +13217,29 @@
   "studio": "Epic Games",
   "year": "2007"
  },
+ "pc-modern__gears-of-war-4": {
+  "studio": "The Coalition",
+  "year": "2016"
+ },
+ "pc-modern__gears-of-war-ultimate-edition": {
+  "studio": "Splash Damage",
+  "year": "2016"
+ },
  "pc-modern__gears-tactics": {
   "studio": "Splash Damage",
   "year": "2020"
+ },
+ "pc-modern__ghost-of-tsushima-director-s-cut": {
+  "studio": "Nixxes Software",
+  "year": "2024"
+ },
+ "pc-modern__ghost-trick-phantom-detective": {
+  "studio": "Capcom",
+  "year": "2021"
+ },
+ "pc-modern__god-eater-2-rage-burst": {
+  "studio": "Shift",
+  "year": "2016"
  },
  "pc-modern__gothic": {
   "studio": "Piranha Bytes",
@@ -12233,6 +13273,10 @@
   "studio": "Rockstar North",
   "year": "2003"
  },
+ "pc-modern__grid-autosport": {
+  "studio": "Codemasters",
+  "year": "2014"
+ },
  "pc-modern__guacamelee": {
   "studio": "DrinkBox Studios",
   "year": "2013"
@@ -12245,9 +13289,17 @@
   "studio": "ArenaNet",
   "year": "2012"
  },
+ "pc-modern__guitar-hero-iii-legends-of-rock": {
+  "studio": "Aspyr Media",
+  "year": "2009"
+ },
  "pc-modern__gwent-witcher-card-game": {
   "studio": "CD Projekt Red",
   "year": "2018"
+ },
+ "pc-modern__hades": {
+  "studio": "Supergiant Games",
+  "year": "2020"
  },
  "pc-modern__hades-ii": {
   "studio": "Supergiant Games",
@@ -12257,13 +13309,29 @@
   "studio": "Valve",
   "year": "2004"
  },
+ "pc-modern__halo-2": {
+  "studio": "Bungie",
+  "year": "2007"
+ },
  "pc-modern__halo-combat-evolved": {
   "studio": "Bungie / Gearbox Software (PC port)",
   "year": "2003"
  },
+ "pc-modern__halo-infinite": {
+  "studio": "343 Industries",
+  "year": "2021"
+ },
  "pc-modern__halo-master-chief-collection": {
   "studio": "343 Industries",
   "year": "2019"
+ },
+ "pc-modern__halo-reach": {
+  "studio": "343 Industries",
+  "year": "2019"
+ },
+ "pc-modern__halo-wars-2": {
+  "studio": "Creative Assembly",
+  "year": "2017"
  },
  "pc-modern__happy-game": {
   "studio": "Amanita Design",
@@ -12288,6 +13356,10 @@
  "pc-modern__hearts-of-iron-iv": {
   "studio": "Paradox Development Studio",
   "year": "2016"
+ },
+ "pc-modern__heavy-rain": {
+  "studio": "Quantic Dream",
+  "year": "2019"
  },
  "pc-modern__hidden-and-dangerous-2": {
   "studio": "Illusion Softworks",
@@ -12333,6 +13405,14 @@
   "studio": "Gearbox Software",
   "year": "2015"
  },
+ "pc-modern__horizon-forbidden-west-complete-edition": {
+  "studio": "Guerrilla Games (port: Nixxes Software)",
+  "year": "2024"
+ },
+ "pc-modern__horizon-zero-dawn-complete-edition": {
+  "studio": "Guerrilla Games",
+  "year": "2020"
+ },
  "pc-modern__hyper-light-drifter": {
   "studio": "Heart Machine",
   "year": "2016"
@@ -12365,9 +13445,21 @@
   "studio": "Playdead",
   "year": "2016"
  },
+ "pc-modern__intrepid-izzy": {
+  "studio": "Senile Team",
+  "year": "2020"
+ },
+ "pc-modern__it-takes-two": {
+  "studio": "Hazelight Studios",
+  "year": "2021"
+ },
  "pc-modern__jade-empire-special-edition": {
   "studio": "BioWare",
   "year": "2007"
+ },
+ "pc-modern__journey": {
+  "studio": "thatgamecompany",
+  "year": "2019"
  },
  "pc-modern__just-cause": {
   "studio": "Avalanche Studios",
@@ -12449,6 +13541,10 @@
   "studio": "Smilegate",
   "year": "2019"
  },
+ "pc-modern__lost-judgment": {
+  "studio": "Ryu Ga Gotoku Studio",
+  "year": "2024"
+ },
  "pc-modern__lost-planet-extreme-condition": {
   "studio": "Capcom",
   "year": "2007"
@@ -12456,6 +13552,10 @@
  "pc-modern__machinarium": {
   "studio": "Amanita Design",
   "year": "2009"
+ },
+ "pc-modern__mad-max": {
+  "studio": "Avalanche Studios",
+  "year": "2015"
  },
  "pc-modern__mafia": {
   "studio": "Illusion Softworks",
@@ -12472,6 +13572,14 @@
  "pc-modern__magic-gathering-duels-of-planeswalkers": {
   "studio": "Stainless Games",
   "year": "2009"
+ },
+ "pc-modern__marvel-s-spider-man-miles-morales": {
+  "studio": "Nixxes Software",
+  "year": "2022"
+ },
+ "pc-modern__marvel-s-spider-man-remastered": {
+  "studio": "Nixxes Software",
+  "year": "2022"
  },
  "pc-modern__mashinky": {
   "studio": "Jan Zelený",
@@ -12541,9 +13649,17 @@
   "studio": "Leikir Studio",
   "year": "2024"
  },
+ "pc-modern__metro-2033": {
+  "studio": "4A Games",
+  "year": "2010"
+ },
  "pc-modern__metro-2033-redux": {
   "studio": "4A Games",
   "year": "2014"
+ },
+ "pc-modern__metro-exodus": {
+  "studio": "4A Games",
+  "year": "2019"
  },
  "pc-modern__metro-last-light": {
   "studio": "4A Games",
@@ -12564,6 +13680,14 @@
  "pc-modern__might-and-magic-x-legacy": {
   "studio": "Limbic Entertainment",
   "year": "2014"
+ },
+ "pc-modern__monster-hunter-rise": {
+  "studio": "Capcom",
+  "year": "2022"
+ },
+ "pc-modern__monster-hunter-world": {
+  "studio": "Capcom",
+  "year": "2018"
  },
  "pc-modern__monster-train": {
   "studio": "Shiny Shoe",
@@ -12633,6 +13757,10 @@
   "studio": "EA Black Box",
   "year": "2010"
  },
+ "pc-modern__never-alone": {
+  "studio": "Upper One Games",
+  "year": "2014"
+ },
  "pc-modern__neverwinter-nights": {
   "studio": "BioWare",
   "year": "2002"
@@ -12653,9 +13781,25 @@
   "studio": "Future Games",
   "year": "2005"
  },
+ "pc-modern__nier-automata": {
+  "studio": "PlatinumGames",
+  "year": "2017"
+ },
+ "pc-modern__nioh-2-the-complete-edition": {
+  "studio": "Team Ninja",
+  "year": "2021"
+ },
+ "pc-modern__nioh-complete-edition": {
+  "studio": "Team Ninja",
+  "year": "2017"
+ },
  "pc-modern__no-man-s-sky": {
   "studio": "Hello Games",
   "year": "2016"
+ },
+ "pc-modern__octopath-traveler": {
+  "studio": "Square Enix / Acquire",
+  "year": "2019"
  },
  "pc-modern__operation-flashpoint-cold-war-crisis": {
   "studio": "Bohemia Interactive",
@@ -12689,6 +13833,10 @@
   "studio": "Overkill Software",
   "year": "2018"
  },
+ "pc-modern__overwatch": {
+  "studio": "Blizzard Entertainment",
+  "year": "2016"
+ },
  "pc-modern__overwatch-2": {
   "studio": "Blizzard Entertainment",
   "year": "2022"
@@ -12704,6 +13852,10 @@
  "pc-modern__path-of-exile-2": {
   "studio": "Grinding Gear Games",
   "year": "2024"
+ },
+ "pc-modern__persona-4-golden": {
+  "studio": "Atlus",
+  "year": "2020"
  },
  "pc-modern__persona-5-strikers": {
   "studio": "Omega Force",
@@ -12732,6 +13884,14 @@
  "pc-modern__pizza-tower": {
   "studio": "Tour De Pizza",
   "year": "2023"
+ },
+ "pc-modern__plants-vs-zombies": {
+  "studio": "PopCap Games",
+  "year": "2009"
+ },
+ "pc-modern__playerunknown-s-battlegrounds": {
+  "studio": "PUBG Corporation",
+  "year": "2017"
  },
  "pc-modern__polda-4": {
   "studio": "Zima Software",
@@ -12781,6 +13941,10 @@
   "studio": "id Software",
   "year": "2017"
  },
+ "pc-modern__quake-live": {
+  "studio": "id Software",
+  "year": "2010"
+ },
  "pc-modern__race-driver-grid": {
   "studio": "Codemasters",
   "year": "2008"
@@ -12789,9 +13953,25 @@
   "studio": "Ubisoft Montreal",
   "year": "2015"
  },
+ "pc-modern__ratchet-and-clank-rift-apart": {
+  "studio": "Insomniac Games, Nixxes Software",
+  "year": "2023"
+ },
  "pc-modern__rayman-raving-rabbids": {
   "studio": "Ubisoft Montpellier",
   "year": "2006"
+ },
+ "pc-modern__red-dead-redemption-2": {
+  "studio": "Rockstar Games",
+  "year": "2019"
+ },
+ "pc-modern__red-faction-guerrilla": {
+  "studio": "Volition",
+  "year": "2009"
+ },
+ "pc-modern__resident-evil-4": {
+  "studio": "Ubisoft Montreal (port), Capcom",
+  "year": "2007"
  },
  "pc-modern__return-of-obra-dinn": {
   "studio": "Lucas Pope",
@@ -12801,6 +13981,10 @@
   "studio": "Terrible Toybox",
   "year": "2022"
  },
+ "pc-modern__returnal": {
+  "studio": "Housemarque (port Climax Studios)",
+  "year": "2023"
+ },
  "pc-modern__rimworld": {
   "studio": "Ludeon Studios",
   "year": "2018"
@@ -12808,6 +13992,14 @@
  "pc-modern__rise-of-nations": {
   "studio": "Big Huge Games",
   "year": "2003"
+ },
+ "pc-modern__rise-of-the-tomb-raider": {
+  "studio": "Crystal Dynamics (port Nixxes Software)",
+  "year": "2016"
+ },
+ "pc-modern__risen": {
+  "studio": "Piranha Bytes",
+  "year": "2009"
  },
  "pc-modern__romance-of-the-three-kingdoms-ix": {
   "studio": "Koei",
@@ -12872,6 +14064,14 @@
   "studio": "Jagex",
   "year": "2001"
  },
+ "pc-modern__ryse-son-of-rome": {
+  "studio": "Crytek",
+  "year": "2014"
+ },
+ "pc-modern__s-t-a-l-k-e-r-2-heart-of-chornobyl": {
+  "studio": "GSC Game World",
+  "year": "2024"
+ },
  "pc-modern__s-t-a-l-k-e-r-call-of-pripyat": {
   "studio": "GSC Game World",
   "year": "2009"
@@ -12919,6 +14119,10 @@
  "pc-modern__sekiro-shadows-die-twice": {
   "studio": "FromSoftware",
   "year": "2019"
+ },
+ "pc-modern__shadow-of-the-tomb-raider": {
+  "studio": "Eidos Montréal",
+  "year": "2018"
  },
  "pc-modern__ship-simulator-extremes": {
   "studio": "VSTEP",
@@ -12984,6 +14188,10 @@
   "studio": "Mega Crit Games",
   "year": "2019"
  },
+ "pc-modern__sleeping-dogs": {
+  "studio": "United Front Games",
+  "year": "2012"
+ },
  "pc-modern__someday-you-ll-return": {
   "studio": "CBE Software",
   "year": "2020"
@@ -13016,6 +14224,14 @@
   "studio": "Cryptic Studios",
   "year": "2010"
  },
+ "pc-modern__star-wars-battlefront": {
+  "studio": "Pandemic Studios",
+  "year": "2004"
+ },
+ "pc-modern__star-wars-battlefront-ii": {
+  "studio": "Pandemic Studios",
+  "year": "2005"
+ },
  "pc-modern__star-wars-dark-forces-remaster": {
   "studio": "Nightdive Studios",
   "year": "2024"
@@ -13028,6 +14244,14 @@
   "studio": "Sony Online Entertainment",
   "year": "2003"
  },
+ "pc-modern__star-wars-jedi-fallen-order": {
+  "studio": "Respawn Entertainment",
+  "year": "2019"
+ },
+ "pc-modern__star-wars-jedi-knight-ii-jedi-outcast": {
+  "studio": "Raven Software",
+  "year": "2002"
+ },
  "pc-modern__star-wars-jedi-knight-jedi-academy": {
   "studio": "Raven Software",
   "year": "2003"
@@ -13035,6 +14259,10 @@
  "pc-modern__star-wars-knights-of-old-republic": {
   "studio": "BioWare",
   "year": "2003"
+ },
+ "pc-modern__star-wars-knights-of-the-old-republic-ii-the-sith-lords": {
+  "studio": "Obsidian Entertainment",
+  "year": "2005"
  },
  "pc-modern__star-wars-old-republic": {
   "studio": "BioWare",
@@ -13051,6 +14279,18 @@
  "pc-modern__starcraft-ii-wings-of-liberty": {
   "studio": "Blizzard Entertainment",
   "year": "2010"
+ },
+ "pc-modern__stardew-valley": {
+  "studio": "ConcernedApe",
+  "year": "2016"
+ },
+ "pc-modern__starfield": {
+  "studio": "Bethesda Game Studios",
+  "year": "2023"
+ },
+ "pc-modern__stellar-blade": {
+  "studio": "Shift Up",
+  "year": "2025"
  },
  "pc-modern__stellaris": {
   "studio": "Paradox Development Studio",
@@ -13096,9 +14336,33 @@
   "studio": "Eden Games",
   "year": "2007"
  },
+ "pc-modern__the-binding-of-isaac-rebirth": {
+  "studio": "Nicalis (Edmund McMillen)",
+  "year": "2014"
+ },
  "pc-modern__the-bureau-xcom-declassified": {
   "studio": "2K Marin",
   "year": "2013"
+ },
+ "pc-modern__the-elder-scrolls-v-skyrim-special-edition": {
+  "studio": "Bethesda Game Studios",
+  "year": "2016"
+ },
+ "pc-modern__the-last-of-us-part-i": {
+  "studio": "Iron Galaxy",
+  "year": "2023"
+ },
+ "pc-modern__the-last-of-us-part-ii-remastered": {
+  "studio": "Naughty Dog",
+  "year": "2025"
+ },
+ "pc-modern__the-legend-of-heroes-trails-of-cold-steel": {
+  "studio": "Nihon Falcom",
+  "year": "2017"
+ },
+ "pc-modern__the-legend-of-heroes-trails-of-cold-steel-ii": {
+  "studio": "Nihon Falcom",
+  "year": "2018"
  },
  "pc-modern__the-lord-of-the-rings-online": {
   "studio": "Turbine, Inc.",
@@ -13124,6 +14388,10 @@
   "studio": "Fabryka Gier",
   "year": "2014"
  },
+ "pc-modern__the-witness": {
+  "studio": "Thekla, Inc.",
+  "year": "2016"
+ },
  "pc-modern__thief": {
   "studio": "Eidos Montreal",
   "year": "2014"
@@ -13147,6 +14415,10 @@
  "pc-modern__tom-clancy-s-rainbow-six-3-athena-sword": {
   "studio": "Ubisoft",
   "year": "2004"
+ },
+ "pc-modern__tom-clancy-s-rainbow-six-3-raven-shield": {
+  "studio": "Red Storm Entertainment",
+  "year": "2003"
  },
  "pc-modern__tom-clancy-s-rainbow-six-extraction": {
   "studio": "Ubisoft Montreal",
@@ -13220,9 +14492,17 @@
   "studio": "Creative Assembly",
   "year": "2022"
  },
+ "pc-modern__trials-evolution-gold-edition": {
+  "studio": "RedLynx",
+  "year": "2013"
+ },
  "pc-modern__tribes-2": {
   "studio": "Dynamix",
   "year": "2001"
+ },
+ "pc-modern__trine-2": {
+  "studio": "Frozenbyte",
+  "year": "2011"
  },
  "pc-modern__trine-3-artifacts-of-power": {
   "studio": "Frozenbyte",
@@ -13255,6 +14535,10 @@
  "pc-modern__ufo-aftermath": {
   "studio": "ALTAR Interactive",
   "year": "2003"
+ },
+ "pc-modern__uncharted-legacy-of-thieves-collection": {
+  "studio": "Iron Galaxy (port), Naughty Dog (původní hry)",
+  "year": "2022"
  },
  "pc-modern__undertale": {
   "studio": "Toby Fox",
@@ -13291,6 +14575,10 @@
  "pc-modern__vampire-survivors": {
   "studio": "poncle",
   "year": "2022"
+ },
+ "pc-modern__vanquish": {
+  "studio": "PlatinumGames",
+  "year": "2017"
  },
  "pc-modern__vaporum": {
   "studio": "Fatbot Games",
@@ -13344,6 +14632,10 @@
   "studio": "Blizzard Entertainment",
   "year": "2003"
  },
+ "pc-modern__warframe": {
+  "studio": "Digital Extremes",
+  "year": "2013"
+ },
  "pc-modern__warhammer-40-000-dawn-of-war": {
   "studio": "Relic Entertainment",
   "year": "2004"
@@ -13358,6 +14650,10 @@
  },
  "pc-modern__wasteland-2": {
   "studio": "inXile Entertainment",
+  "year": "2014"
+ },
+ "pc-modern__watch-dogs": {
+  "studio": "Ubisoft Montreal",
   "year": "2014"
  },
  "pc-modern__witcher": {
@@ -13379,6 +14675,10 @@
  "pc-modern__wolfenstein": {
   "studio": "Raven Software",
   "year": "2009"
+ },
+ "pc-modern__wolfenstein-ii-the-new-colossus": {
+  "studio": "MachineGames",
+  "year": "2017"
  },
  "pc-modern__wolfenstein-new-order": {
   "studio": "MachineGames",
@@ -13412,6 +14712,10 @@
   "studio": "Team17",
   "year": "2013"
  },
+ "pc-modern__worms-crazy-golf": {
+  "studio": "Team17",
+  "year": "2011"
+ },
  "pc-modern__worms-forts-under-siege": {
   "studio": "Team17",
   "year": "2004"
@@ -13427,6 +14731,10 @@
  "pc-modern__worms-w-m-d": {
   "studio": "Team17",
   "year": "2016"
+ },
+ "pc-modern__wreckfest": {
+  "studio": "Bugbear Entertainment",
+  "year": "2018"
  },
  "pc-modern__x-plane-11": {
   "studio": "Laminar Research",
@@ -13448,6 +14756,10 @@
   "studio": "Firaxis Games",
   "year": "2013"
  },
+ "pc-modern__yakuza-0": {
+  "studio": "Ryu Ga Gotoku Studio (Sega)",
+  "year": "2018"
+ },
  "pc-modern__ylands": {
   "studio": "Bohemia Interactive",
   "year": "2019"
@@ -13455,6 +14767,10 @@
  "pc-modern__ys-origin": {
   "studio": "Nihon Falcom",
   "year": "2006"
+ },
+ "pc-modern__ys-the-oath-in-felghana": {
+  "studio": "Nihon Falcom",
+  "year": "2005"
  },
  "pc-modern__ys-vi-ark-of-napishtim": {
   "studio": "Nihon Falcom",
@@ -13635,6 +14951,10 @@
   "studio": "Lexaloffle Games",
   "year": "2015"
  },
+ "playstation__007-the-world-is-not-enough": {
+  "studio": "Black Ops Entertainment",
+  "year": "2000"
+ },
  "playstation__alundra": {
   "studio": "Matrix Software",
   "year": "1997"
@@ -13687,6 +15007,10 @@
   "studio": "Hearty Robin",
   "year": "1998"
  },
+ "playstation__broken-sword-ii-the-smoking-mirror": {
+  "studio": "Revolution Software",
+  "year": "1998"
+ },
  "playstation__broken-sword-shadow-of-templars": {
   "studio": "Revolution Software",
   "year": "1997"
@@ -13727,12 +15051,20 @@
   "studio": "Konami",
   "year": "1997"
  },
+ "playstation__chrono-trigger": {
+  "studio": "Square",
+  "year": "1999"
+ },
  "playstation__civilization-ii": {
   "year": "1997"
  },
  "playstation__clock-tower": {
   "studio": "Human Entertainment",
   "year": "1997"
+ },
+ "playstation__colin-mcrae-rally": {
+  "studio": "Codemasters",
+  "year": "1998"
  },
  "playstation__colony-wars": {
   "studio": "Psygnosis",
@@ -13750,6 +15082,10 @@
   "studio": "UEP Systems",
   "year": "1996"
  },
+ "playstation__crash-bash": {
+  "studio": "Eurocom",
+  "year": "2000"
+ },
  "playstation__croc-legend-of-gobbos": {
   "studio": "Argonaut Software",
   "year": "1997"
@@ -13757,6 +15093,14 @@
  "playstation__dance-dance-revolution": {
   "studio": "Konami",
   "year": "1999"
+ },
+ "playstation__dead-or-alive": {
+  "studio": "Team Ninja",
+  "year": "1998"
+ },
+ "playstation__descent": {
+  "studio": "Parallax Software",
+  "year": "1996"
  },
  "playstation__descent-maximum": {
   "studio": "Parallax Software",
@@ -13768,6 +15112,10 @@
  },
  "playstation__devil-dice": {
   "studio": "Shift",
+  "year": "1998"
+ },
+ "playstation__diablo": {
+  "studio": "Climax Studios",
   "year": "1998"
  },
  "playstation__die-hard-trilogy": {
@@ -13782,15 +15130,27 @@
   "studio": "Capcom",
   "year": "2000"
  },
+ "playstation__discworld": {
+  "studio": "Perfect Entertainment",
+  "year": "1996"
+ },
  "playstation__fear-effect": {
   "studio": "Kronos Digital Entertainment",
   "year": "2000"
+ },
+ "playstation__fifa-96": {
+  "studio": "EA Canada",
+  "year": "1995"
  },
  "playstation__final-doom": {
   "studio": "Rage Software",
   "year": "1996"
  },
  "playstation__final-fantasy-v": {
+  "studio": "Square",
+  "year": "1999"
+ },
+ "playstation__final-fantasy-vi": {
   "studio": "Square",
   "year": "1999"
  },
@@ -13829,6 +15189,14 @@
  "playstation__harvest-moon-back-to-nature": {
   "studio": "Victor Interactive Software",
   "year": "1999"
+ },
+ "playstation__hexen": {
+  "studio": "Probe Entertainment",
+  "year": "1997"
+ },
+ "playstation__hidden-and-dangerous": {
+  "studio": "Tarantula Studios",
+  "year": "2001"
  },
  "playstation__hot-shots-golf": {
   "studio": "Camelot Software Planning",
@@ -13915,6 +15283,10 @@
   "studio": "Midway",
   "year": "1997"
  },
+ "playstation__mortal-kombat-special-forces": {
+  "studio": "Midway",
+  "year": "2000"
+ },
  "playstation__mortal-kombat-trilogy": {
   "studio": "Midway",
   "year": "1996"
@@ -13927,6 +15299,14 @@
   "studio": "Electronic Arts",
   "year": "1997"
  },
+ "playstation__need-for-speed-iii-hot-pursuit": {
+  "studio": "EA Seattle",
+  "year": "1998"
+ },
+ "playstation__need-for-speed-porsche-2000": {
+  "studio": "Electronic Arts",
+  "year": "2000"
+ },
  "playstation__oddworld-abe-s-exoddus": {
   "studio": "Oddworld Inhabitants",
   "year": "1998"
@@ -13938,6 +15318,10 @@
  "playstation__pandemonium": {
   "studio": "Toys for Bob",
   "year": "1996"
+ },
+ "playstation__panzer-general": {
+  "studio": "SSI (vydavatel Mindscape)",
+  "year": "1997"
  },
  "playstation__parappa-rapper": {
   "studio": "NanaOn-Sha",
@@ -13979,12 +15363,24 @@
   "studio": "Genki",
   "year": "1997"
  },
+ "playstation__quake-ii": {
+  "studio": "Hammerhead",
+  "year": "1999"
+ },
  "playstation__r-type-delta": {
   "studio": "Irem",
   "year": "1998"
  },
  "playstation__rage-racer": {
   "studio": "Namco",
+  "year": "1996"
+ },
+ "playstation__re-volt": {
+  "studio": "Acclaim Entertainment",
+  "year": "1999"
+ },
+ "playstation__resident-evil": {
+  "studio": "Capcom",
   "year": "1996"
  },
  "playstation__resident-evil-2": {
@@ -13998,6 +15394,10 @@
  "playstation__resident-evil-survivor": {
   "studio": "Capcom",
   "year": "2000"
+ },
+ "playstation__revelations-persona": {
+  "studio": "Atlus",
+  "year": "1996"
  },
  "playstation__ridge-racer": {
   "studio": "Namco",
@@ -14018,6 +15418,14 @@
  "playstation__road-rash-jailbreak": {
   "studio": "EA Redwood Shores",
   "year": "2000"
+ },
+ "playstation__rollcage": {
+  "studio": "Attention to Detail",
+  "year": "1999"
+ },
+ "playstation__sid-meier-s-civilization-ii": {
+  "studio": "MicroProse",
+  "year": "1998"
  },
  "playstation__silent-hill": {
   "studio": "Konami",
@@ -14072,6 +15480,10 @@
   "studio": "Quest",
   "year": "1997"
  },
+ "playstation__tales-of-phantasia": {
+  "studio": "Namco",
+  "year": "1998"
+ },
  "playstation__tarzan": {
   "studio": "Eurocom",
   "year": "1999"
@@ -14108,6 +15520,10 @@
   "studio": "Dream Factory",
   "year": "1996"
  },
+ "playstation__toca-touring-car-championship": {
+  "studio": "Codemasters",
+  "year": "1997"
+ },
  "playstation__tomb-raider-chronicles": {
   "studio": "Core Design",
   "year": "2000"
@@ -14127,6 +15543,14 @@
  "playstation__tony-hawk-s-pro-skater": {
   "studio": "Neversoft",
   "year": "1999"
+ },
+ "playstation__tony-hawk-s-pro-skater-3": {
+  "studio": "Neversoft",
+  "year": "2001"
+ },
+ "playstation__transport-tycoon": {
+  "studio": "MicroProse",
+  "year": "1996"
  },
  "playstation__twisted-metal": {
   "studio": "SingleTrac",
@@ -14179,6 +15603,10 @@
   "studio": "Media.Vision",
   "year": "1999"
  },
+ "playstation__wing-commander-iii-heart-of-the-tiger": {
+  "studio": "Origin Systems / Electronic Arts",
+  "year": "1996"
+ },
  "playstation__worms-armageddon": {
   "studio": "Team17",
   "year": "1999"
@@ -14194,6 +15622,10 @@
  "ps-vita__amnesia-memories": {
   "studio": "Idea Factory / Otomate",
   "year": "2015"
+ },
+ "ps-vita__asphalt-injection": {
+  "studio": "Gameloft",
+  "year": "2012"
  },
  "ps-vita__assassin-s-creed-iii-liberation": {
   "studio": "Ubisoft Sofia",
@@ -14306,6 +15738,10 @@
  "ps-vita__final-fantasy-x-x-2-hd-remaster": {
   "studio": "Square Enix",
   "year": "2014"
+ },
+ "ps-vita__flower": {
+  "studio": "thatgamecompany",
+  "year": "2013"
  },
  "ps-vita__freedom-wars": {
   "studio": "SCE Japan Studio / Dimps / Shift",
@@ -14819,6 +16255,10 @@
   "studio": "Vicarious Visions",
   "year": "2003"
  },
+ "ps2__crash-tag-team-racing": {
+  "studio": "Radical Entertainment",
+  "year": "2005"
+ },
  "ps2__crash-twinsanity": {
   "studio": "Traveller's Tales",
   "year": "2004"
@@ -14842,6 +16282,10 @@
  "ps2__def-jam-fight-for-ny": {
   "studio": "EA Canada",
   "year": "2004"
+ },
+ "ps2__deus-ex-the-conspiracy": {
+  "studio": "Ion Storm",
+  "year": "2002"
  },
  "ps2__devil-may-cry": {
   "studio": "Capcom",
@@ -14870,6 +16314,10 @@
  "ps2__disgaea-hour-of-darkness": {
   "studio": "Nippon Ichi Software",
   "year": "2003"
+ },
+ "ps2__dragon-ball-z-budokai-tenkaichi-3": {
+  "studio": "Spike",
+  "year": "2007"
  },
  "ps2__dragon-quest-viii-journey-of-cursed-king": {
   "studio": "Level-5",
@@ -14902,6 +16350,26 @@
  "ps2__fatal-frame-iii-tormented": {
   "studio": "Tecmo",
   "year": "2005"
+ },
+ "ps2__fifa-06": {
+  "studio": "EA Canada",
+  "year": "2005"
+ },
+ "ps2__fifa-07": {
+  "studio": "EA Canada",
+  "year": "2006"
+ },
+ "ps2__fifa-football-2005": {
+  "studio": "EA Canada",
+  "year": "2004"
+ },
+ "ps2__fifa-street": {
+  "studio": "EA Canada",
+  "year": "2005"
+ },
+ "ps2__fifa-street-2": {
+  "studio": "EA Black Box",
+  "year": "2006"
  },
  "ps2__fight-night-round-3": {
   "studio": "EA Chicago",
@@ -15010,6 +16478,10 @@
   "studio": "Harmonix",
   "year": "2006"
  },
+ "ps2__guitar-hero-iii-legends-of-rock": {
+  "studio": "Budcat Creations",
+  "year": "2007"
+ },
  "ps2__gungrave": {
   "studio": "Red Entertainment",
   "year": "2002"
@@ -15017,6 +16489,14 @@
  "ps2__hack-infection-part-1": {
   "studio": "CyberConnect2",
   "year": "2002"
+ },
+ "ps2__half-life": {
+  "studio": "Gearbox Software",
+  "year": "2001"
+ },
+ "ps2__harvest-moon-a-wonderful-life-special-edition": {
+  "studio": "Victor Interactive Games",
+  "year": "2004"
  },
  "ps2__haunting-ground": {
   "studio": "Capcom",
@@ -15116,6 +16596,10 @@
  "ps2__lord-of-rings-two-towers": {
   "year": "2002"
  },
+ "ps2__mafia": {
+  "studio": "Illusion Softworks",
+  "year": "2004"
+ },
  "ps2__manhunt": {
   "studio": "Rockstar North",
   "year": "2003"
@@ -15162,6 +16646,14 @@
  },
  "ps2__mortal-kombat-shaolin-monks": {
   "studio": "Just Games Interactive",
+  "year": "2005"
+ },
+ "ps2__motogp-3": {
+  "studio": "Namco",
+  "year": "2004"
+ },
+ "ps2__motogp-4": {
+  "studio": "Namco",
   "year": "2005"
  },
  "ps2__motorstorm-arctic-edge": {
@@ -15311,6 +16803,10 @@
  "ps2__rayman-raving-rabbids": {
   "studio": "Ubisoft Montpellier",
   "year": "2006"
+ },
+ "ps2__rayman-revolution": {
+  "studio": "Ubi Soft",
+  "year": "2000"
  },
  "ps2__red-dead-revolver": {
   "studio": "Rockstar San Diego",
@@ -15480,6 +16976,10 @@
   "studio": "tri-Ace",
   "year": "2003"
  },
+ "ps2__star-wars-battlefront-ii": {
+  "studio": "Pandemic Studios",
+  "year": "2005"
+ },
  "ps2__star-wars-bounty-hunter": {
   "studio": "LucasArts",
   "year": "2002"
@@ -15516,6 +17016,10 @@
   "studio": "Taito",
   "year": "2004"
  },
+ "ps2__syphon-filter-dark-mirror": {
+  "studio": "Bend Studio",
+  "year": "2007"
+ },
  "ps2__tales-of-abyss": {
   "studio": "Namco Tales Studio",
   "year": "2005"
@@ -15531,6 +17035,10 @@
  "ps2__tekken-tag-tournament": {
   "studio": "Namco",
   "year": "2000"
+ },
+ "ps2__test-drive-unlimited": {
+  "studio": "Melbourne House",
+  "year": "2007"
  },
  "ps2__tetris-worlds": {
   "studio": "Blue Planet Software",
@@ -15572,6 +17080,14 @@
   "studio": "Ubisoft Shanghai",
   "year": "2004"
  },
+ "ps2__tom-clancy-s-splinter-cell": {
+  "studio": "Ubisoft",
+  "year": "2003"
+ },
+ "ps2__tom-clancy-s-splinter-cell-chaos-theory": {
+  "studio": "Ubisoft",
+  "year": "2005"
+ },
  "ps2__tomb-raider-angel-of-darkness": {
   "studio": "Core Design",
   "year": "2003"
@@ -15591,6 +17107,10 @@
  "ps2__tony-hawk-s-pro-skater-4": {
   "studio": "Neversoft",
   "year": "2002"
+ },
+ "ps2__tony-hawk-s-project-8": {
+  "studio": "Page 44 Studios",
+  "year": "2006"
  },
  "ps2__tony-hawk-s-underground": {
   "studio": "Neversoft",
@@ -15615,6 +17135,10 @@
  "ps2__ultimate-spider-man": {
   "studio": "Treyarch",
   "year": "2005"
+ },
+ "ps2__unreal-tournament": {
+  "studio": "Secret Level",
+  "year": "2000"
  },
  "ps2__valkyrie-profile-2-silmeria": {
   "studio": "tri-Ace",
@@ -15696,6 +17220,10 @@
   "studio": "Project Aces / Bandai Namco Studios",
   "year": "2014"
  },
+ "ps3__alien-isolation": {
+  "studio": "Creative Assembly",
+  "year": "2014"
+ },
  "ps3__armored-core-4": {
   "studio": "FromSoftware",
   "year": "2006"
@@ -15771,6 +17299,10 @@
  "ps3__battlefield-3": {
   "studio": "DICE",
   "year": "2011"
+ },
+ "ps3__battlefield-4": {
+  "studio": "DICE",
+  "year": "2013"
  },
  "ps3__battlefield-bad-company": {
   "studio": "DICE",
@@ -15924,6 +17456,10 @@
   "studio": "FromSoftware",
   "year": "2009"
  },
+ "ps3__destiny": {
+  "studio": "Bungie",
+  "year": "2014"
+ },
  "ps3__deus-ex-human-revolution": {
   "studio": "Eidos Montréal",
   "year": "2011"
@@ -15935,6 +17471,10 @@
  "ps3__diablo-iii": {
   "studio": "Blizzard Entertainment",
   "year": "2013"
+ },
+ "ps3__diablo-iii-ultimate-evil-edition": {
+  "studio": "Blizzard Entertainment",
+  "year": "2014"
  },
  "ps3__dirt-2": {
   "studio": "Codemasters",
@@ -15968,6 +17508,14 @@
   "studio": "Ninja Theory",
   "year": "2013"
  },
+ "ps3__dragon-age-ii": {
+  "studio": "BioWare",
+  "year": "2011"
+ },
+ "ps3__dragon-age-inquisition": {
+  "studio": "BioWare",
+  "year": "2014"
+ },
  "ps3__dragon-age-origins": {
   "studio": "BioWare",
   "year": "2009"
@@ -15983,6 +17531,10 @@
  "ps3__dragon-s-dogma": {
   "studio": "Capcom",
   "year": "2012"
+ },
+ "ps3__dragon-s-dogma-dark-arisen": {
+  "studio": "Capcom",
+  "year": "2013"
  },
  "ps3__drakengard-3": {
   "studio": "Access Games",
@@ -16044,6 +17596,30 @@
   "studio": "Titan Studios",
   "year": "2009"
  },
+ "ps3__fifa-09": {
+  "studio": "EA Canada",
+  "year": "2008"
+ },
+ "ps3__fifa-10": {
+  "studio": "EA Canada",
+  "year": "2009"
+ },
+ "ps3__fifa-11": {
+  "studio": "EA Canada",
+  "year": "2010"
+ },
+ "ps3__fifa-12": {
+  "studio": "EA Canada",
+  "year": "2011"
+ },
+ "ps3__fifa-14": {
+  "studio": "EA Canada",
+  "year": "2013"
+ },
+ "ps3__fifa-17-legacy-edition": {
+  "studio": "EA Vancouver",
+  "year": "2016"
+ },
  "ps3__fight-night-round-3": {
   "studio": "EA Chicago",
   "year": "2006"
@@ -16076,6 +17652,10 @@
   "studio": "Santa Monica Studio",
   "year": "2013"
  },
+ "ps3__god-of-war-collection": {
+  "studio": "Bluepoint Games",
+  "year": "2009"
+ },
  "ps3__god-of-war-iii": {
   "studio": "Santa Monica Studio",
   "year": "2010"
@@ -16094,6 +17674,10 @@
  },
  "ps3__guitar-hero-iii-legends-of-rock": {
   "studio": "Neversoft",
+  "year": "2007"
+ },
+ "ps3__half-life-2": {
+  "studio": "Valve",
   "year": "2007"
  },
  "ps3__heavenly-sword": {
@@ -16123,6 +17707,10 @@
  "ps3__infamous-2": {
   "studio": "Sucker Punch Productions",
   "year": "2011"
+ },
+ "ps3__injustice-gods-among-us": {
+  "studio": "NetherRealm Studios",
+  "year": "2013"
  },
  "ps3__jak-and-daxter-collection": {
   "studio": "Mass Media Inc.",
@@ -16216,6 +17804,10 @@
   "studio": "BioWare",
   "year": "2011"
  },
+ "ps3__mass-effect-3": {
+  "studio": "BioWare",
+  "year": "2012"
+ },
  "ps3__max-payne-3": {
   "studio": "Rockstar Studios",
   "year": "2012"
@@ -16236,9 +17828,17 @@
   "studio": "Kojima Productions / Bluepoint Games",
   "year": "2011"
  },
+ "ps3__metal-gear-solid-peace-walker-hd-edition": {
+  "studio": "Kojima Productions",
+  "year": "2011"
+ },
  "ps3__metal-gear-solid-v-ground-zeroes": {
   "studio": "Kojima Productions",
   "year": "2014"
+ },
+ "ps3__metal-gear-solid-v-the-phantom-pain": {
+  "studio": "Kojima Productions",
+  "year": "2015"
  },
  "ps3__metro-last-light": {
   "studio": "4A Games",
@@ -16260,6 +17860,18 @@
   "studio": "Midway Chicago",
   "year": "2008"
  },
+ "ps3__motogp-09-10": {
+  "studio": "Monumental Games",
+  "year": "2010"
+ },
+ "ps3__motogp-13": {
+  "studio": "Milestone",
+  "year": "2013"
+ },
+ "ps3__motogp-14": {
+  "studio": "Milestone",
+  "year": "2014"
+ },
  "ps3__motorstorm": {
   "studio": "Evolution Studios",
   "year": "2006"
@@ -16280,6 +17892,10 @@
   "studio": "Visual Concepts",
   "year": "2010"
  },
+ "ps3__nba-2k13": {
+  "studio": "Visual Concepts",
+  "year": "2012"
+ },
  "ps3__need-for-speed-hot-pursuit": {
   "studio": "Criterion Games",
   "year": "2010"
@@ -16291,6 +17907,10 @@
  "ps3__need-for-speed-prostreet": {
   "studio": "EA Black Box",
   "year": "2007"
+ },
+ "ps3__need-for-speed-rivals": {
+  "studio": "Ghost Games",
+  "year": "2013"
  },
  "ps3__need-for-speed-run": {
   "studio": "Black Box",
@@ -16319,6 +17939,10 @@
  "ps3__ninja-gaiden-sigma": {
   "studio": "Team Ninja",
   "year": "2007"
+ },
+ "ps3__ninja-gaiden-sigma-2": {
+  "studio": "Team Ninja",
+  "year": "2009"
  },
  "ps3__okami-hd": {
   "studio": "Clover Studio / HexaDrive",
@@ -16380,6 +18004,14 @@
   "studio": "Ubisoft Montreal",
   "year": "2010"
  },
+ "ps3__pro-evolution-soccer-2008": {
+  "studio": "Konami",
+  "year": "2007"
+ },
+ "ps3__pro-evolution-soccer-2011": {
+  "studio": "Konami",
+  "year": "2010"
+ },
  "ps3__prototype": {
   "studio": "Radical Entertainment",
   "year": "2009"
@@ -16395,6 +18027,10 @@
  "ps3__ratchet-and-clank-all-4-one": {
   "studio": "Insomniac Games",
   "year": "2011"
+ },
+ "ps3__ratchet-and-clank-collection": {
+  "studio": "Insomniac Games, Idol Minds",
+  "year": "2012"
  },
  "ps3__ratchet-and-clank-full-frontal-assault": {
   "studio": "High Impact Games",
@@ -16490,6 +18126,10 @@
  },
  "ps3__silent-hill-homecoming": {
   "studio": "Double Helix Games",
+  "year": "2008"
+ },
+ "ps3__singstar": {
+  "studio": "SCE London Studio",
   "year": "2008"
  },
  "ps3__siren-blood-curse": {
@@ -16588,6 +18228,10 @@
   "studio": "Capcom",
   "year": "2009"
  },
+ "ps3__street-fighter-x-tekken": {
+  "studio": "Capcom",
+  "year": "2012"
+ },
  "ps3__super-stardust-hd": {
   "studio": "Housemarque",
   "year": "2007"
@@ -16595,6 +18239,10 @@
  "ps3__super-street-fighter-iv": {
   "studio": "Capcom",
   "year": "2010"
+ },
+ "ps3__tales-of-berseria": {
+  "studio": "Bandai Namco Studios",
+  "year": "2016"
  },
  "ps3__tales-of-graces-f": {
   "studio": "Namco Tales Studio",
@@ -16616,9 +18264,17 @@
   "studio": "Eden Games",
   "year": "2011"
  },
+ "ps3__the-house-of-the-dead-overkill-extended-cut": {
+  "studio": "Headstrong Games",
+  "year": "2011"
+ },
  "ps3__the-lord-of-the-rings-war-in-the-north": {
   "studio": "Snowblind Studios",
   "year": "2011"
+ },
+ "ps3__the-sly-collection": {
+  "studio": "Sanzaru Games / Sucker Punch Productions",
+  "year": "2010"
  },
  "ps3__tokyo-jungle": {
   "studio": "Crispy's / SCE Japan Studio",
@@ -16660,6 +18316,10 @@
   "studio": "Eat Sleep Play",
   "year": "2012"
  },
+ "ps3__ultimate-marvel-vs-capcom-3": {
+  "studio": "Capcom",
+  "year": "2011"
+ },
  "ps3__uncharted-2-among-thieves": {
   "studio": "Naughty Dog",
   "year": "2009"
@@ -16684,6 +18344,10 @@
   "studio": "PlatinumGames",
   "year": "2010"
  },
+ "ps3__virtua-tennis-4": {
+  "studio": "Sega",
+  "year": "2011"
+ },
  "ps3__walking-dead-season-one": {
   "studio": "Telltale Games",
   "year": "2012"
@@ -16691,6 +18355,10 @@
  "ps3__warhawk": {
   "studio": "Incognito Entertainment",
   "year": "2007"
+ },
+ "ps3__watch-dogs": {
+  "studio": "Ubisoft Montreal",
+  "year": "2014"
  },
  "ps3__white-knight-chronicles": {
   "studio": "Level-5",
@@ -16704,6 +18372,10 @@
   "studio": "CD Projekt RED",
   "year": "2012"
  },
+ "ps3__wizardry-labyrinth-of-lost-souls": {
+  "studio": "Acquire",
+  "year": "2011"
+ },
  "ps3__wolf-among-us": {
   "studio": "Telltale Games",
   "year": "2013"
@@ -16711,6 +18383,10 @@
  "ps3__wolfenstein": {
   "studio": "Raven Software",
   "year": "2009"
+ },
+ "ps3__wolfenstein-the-new-order": {
+  "studio": "MachineGames",
+  "year": "2014"
  },
  "ps3__xcom-enemy-unknown": {
   "studio": "Firaxis Games",
@@ -16732,6 +18408,10 @@
   "studio": "Sega",
   "year": "2011"
  },
+ "ps4__alan-wake-remastered": {
+  "studio": "Remedy Entertainment",
+  "year": "2021"
+ },
  "ps4__alien-isolation": {
   "studio": "Creative Assembly",
   "year": "2014"
@@ -16752,6 +18432,10 @@
   "studio": "SIE Japan Studio (Team Asobi)",
   "year": "2018"
  },
+ "ps4__atomic-heart": {
+  "studio": "Mundfish",
+  "year": "2023"
+ },
  "ps4__batman-arkham-knight": {
   "studio": "Rocksteady Studios",
   "year": "2015"
@@ -16771,6 +18455,14 @@
  "ps4__beyond-two-souls": {
   "studio": "Quantic Dream",
   "year": "2015"
+ },
+ "ps4__black-desert": {
+  "studio": "Pearl Abyss",
+  "year": "2019"
+ },
+ "ps4__blasphemous-2": {
+  "studio": "The Game Kitchen",
+  "year": "2023"
  },
  "ps4__bloodborne": {
   "studio": "FromSoftware",
@@ -16864,8 +18556,16 @@
   "studio": "FromSoftware",
   "year": "2016"
  },
+ "ps4__day-of-the-tentacle-remastered": {
+  "studio": "Double Fine Productions",
+  "year": "2016"
+ },
  "ps4__days-gone": {
   "studio": "Bend Studio",
+  "year": "2019"
+ },
+ "ps4__dayz": {
+  "studio": "Bohemia Interactive",
   "year": "2019"
  },
  "ps4__dead-cells": {
@@ -16875,6 +18575,10 @@
  "ps4__dead-or-alive-6": {
   "studio": "Team Ninja",
   "year": "2019"
+ },
+ "ps4__dead-or-alive-xtreme-3": {
+  "studio": "Team Ninja / Koei Tecmo",
+  "year": "2016"
  },
  "ps4__dead-rising-4-frank-s-big-package": {
   "studio": "Capcom Vancouver",
@@ -16892,9 +18596,29 @@
   "studio": "Quantic Dream",
   "year": "2018"
  },
+ "ps4__devil-may-cry-3-dante-s-awakening-special-edition": {
+  "studio": "Capcom",
+  "year": "2020"
+ },
  "ps4__devil-may-cry-5": {
   "studio": "Capcom",
   "year": "2019"
+ },
+ "ps4__diablo-ii-resurrected": {
+  "studio": "Blizzard Entertainment / Vicarious Visions",
+  "year": "2021"
+ },
+ "ps4__diablo-iv": {
+  "studio": "Blizzard Entertainment",
+  "year": "2023"
+ },
+ "ps4__digimon-story-cyber-sleuth": {
+  "studio": "Media.Vision",
+  "year": "2016"
+ },
+ "ps4__dirt-5": {
+  "studio": "Codemasters",
+  "year": "2020"
  },
  "ps4__dirt-rally": {
   "studio": "Codemasters",
@@ -16936,6 +18660,18 @@
   "studio": "BioWare",
   "year": "2014"
  },
+ "ps4__dragon-quest-builders-2": {
+  "studio": "Square Enix",
+  "year": "2018"
+ },
+ "ps4__dragon-quest-heroes-ii": {
+  "studio": "Omega Force / Koei Tecmo",
+  "year": "2016"
+ },
+ "ps4__dragon-quest-heroes-the-world-tree-s-woe-and-the-blight-below": {
+  "studio": "Omega Force / Koei Tecmo",
+  "year": "2015"
+ },
  "ps4__dragon-quest-xi-echoes-of-elusive-age": {
   "studio": "Square Enix",
   "year": "2018"
@@ -16956,6 +18692,14 @@
   "studio": "Techland",
   "year": "2015"
  },
+ "ps4__ea-sports-fc-24": {
+  "studio": "EA Vancouver",
+  "year": "2023"
+ },
+ "ps4__ea-sports-fc-25": {
+  "studio": "EA Vancouver",
+  "year": "2024"
+ },
  "ps4__elden-ring": {
   "studio": "FromSoftware",
   "year": "2022"
@@ -16972,6 +18716,10 @@
   "studio": "Dodge Roll",
   "year": "2016"
  },
+ "ps4__escape-plan-ultimate": {
+  "studio": "Fun Bits Interactive",
+  "year": "2014"
+ },
  "ps4__evil-within-2": {
   "studio": "Tango Gameworks",
   "year": "2017"
@@ -16987,6 +18735,26 @@
  "ps4__far-cry-4": {
   "studio": "Ubisoft Montreal",
   "year": "2014"
+ },
+ "ps4__fifa-15": {
+  "studio": "EA Canada",
+  "year": "2014"
+ },
+ "ps4__fifa-16": {
+  "studio": "EA Canada",
+  "year": "2015"
+ },
+ "ps4__fifa-18": {
+  "studio": "EA Canada",
+  "year": "2017"
+ },
+ "ps4__fifa-19": {
+  "studio": "EA Vancouver",
+  "year": "2018"
+ },
+ "ps4__fifa-20": {
+  "studio": "EA Vancouver",
+  "year": "2019"
  },
  "ps4__fifa-21": {
   "studio": "EA Vancouver",
@@ -17016,9 +18784,21 @@
   "studio": "Epic Games",
   "year": "2017"
  },
+ "ps4__frostpunk": {
+  "studio": "11 bit studios",
+  "year": "2019"
+ },
  "ps4__ghost-of-tsushima": {
   "studio": "Sucker Punch Productions",
   "year": "2020"
+ },
+ "ps4__ghost-of-tsushima-director-s-cut": {
+  "studio": "Sucker Punch Productions",
+  "year": "2021"
+ },
+ "ps4__god-eater-2-rage-burst": {
+  "studio": "Shift",
+  "year": "2016"
  },
  "ps4__god-of-war": {
   "studio": "Santa Monica Studio",
@@ -17031,6 +18811,10 @@
  "ps4__gran-turismo-sport": {
   "studio": "Polyphony Digital",
   "year": "2017"
+ },
+ "ps4__granblue-fantasy-relink": {
+  "studio": "Cygames",
+  "year": "2024"
  },
  "ps4__grand-theft-auto-v": {
   "studio": "Rockstar North",
@@ -17060,6 +18844,18 @@
   "studio": "Quantic Dream",
   "year": "2016"
  },
+ "ps4__hitman": {
+  "studio": "IO Interactive",
+  "year": "2016"
+ },
+ "ps4__hitman-3": {
+  "studio": "IO Interactive",
+  "year": "2021"
+ },
+ "ps4__hogwarts-legacy": {
+  "studio": "Avalanche Software",
+  "year": "2023"
+ },
  "ps4__hollow-knight": {
   "studio": "Team Cherry",
   "year": "2017"
@@ -17084,9 +18880,17 @@
   "studio": "Sucker Punch Productions",
   "year": "2014"
  },
+ "ps4__injustice-gods-among-us-ultimate-edition": {
+  "studio": "NetherRealm Studios",
+  "year": "2013"
+ },
  "ps4__inside": {
   "studio": "Playdead",
   "year": "2016"
+ },
+ "ps4__it-takes-two": {
+  "studio": "Hazelight Studios",
+  "year": "2021"
  },
  "ps4__journey": {
   "studio": "thatgamecompany",
@@ -17144,6 +18948,10 @@
   "studio": "Naughty Dog",
   "year": "2020"
  },
+ "ps4__lies-of-p": {
+  "studio": "Round8 Studio",
+  "year": "2023"
+ },
  "ps4__life-is-strange": {
   "studio": "Dontnod Entertainment",
   "year": "2015"
@@ -17171,6 +18979,10 @@
  "ps4__mad-max": {
   "studio": "Avalanche Studios",
   "year": "2015"
+ },
+ "ps4__madden-nfl-24": {
+  "studio": "EA Tiburon",
+  "year": "2023"
  },
  "ps4__mafia-iii": {
   "studio": "Hangar 13",
@@ -17208,6 +19020,10 @@
   "studio": "Konami",
   "year": "2018"
  },
+ "ps4__metaphor-refantazio": {
+  "studio": "Studio Zero (Atlus)",
+  "year": "2024"
+ },
  "ps4__metro-2033-redux": {
   "studio": "4A Games",
   "year": "2014"
@@ -17220,6 +19036,10 @@
   "studio": "4A Games",
   "year": "2014"
  },
+ "ps4__minecraft-playstation-4-edition": {
+  "studio": "4J Studios",
+  "year": "2014"
+ },
  "ps4__monster-hunter-world": {
   "studio": "Capcom",
   "year": "2018"
@@ -17228,6 +19048,38 @@
   "studio": "NetherRealm Studios",
   "year": "2019"
  },
+ "ps4__motogp-15": {
+  "studio": "Milestone",
+  "year": "2015"
+ },
+ "ps4__motogp-17": {
+  "studio": "Milestone",
+  "year": "2017"
+ },
+ "ps4__motogp-18": {
+  "studio": "Milestone",
+  "year": "2018"
+ },
+ "ps4__motogp-19": {
+  "studio": "Milestone",
+  "year": "2019"
+ },
+ "ps4__motogp-20": {
+  "studio": "Milestone",
+  "year": "2020"
+ },
+ "ps4__motogp-21": {
+  "studio": "Milestone",
+  "year": "2021"
+ },
+ "ps4__motogp-22": {
+  "studio": "Milestone",
+  "year": "2022"
+ },
+ "ps4__nba-2k14": {
+  "studio": "Visual Concepts",
+  "year": "2013"
+ },
  "ps4__nba-2k21": {
   "studio": "Visual Concepts",
   "year": "2020"
@@ -17235,6 +19087,10 @@
  "ps4__need-for-speed-heat": {
   "studio": "Ghost Games",
   "year": "2019"
+ },
+ "ps4__nhl-24": {
+  "studio": "EA Vancouver",
+  "year": "2023"
  },
  "ps4__ni-no-kuni-ii-revenant-kingdom": {
   "studio": "Level-5",
@@ -17267,6 +19123,10 @@
  "ps4__olliolli-world": {
   "studio": "Roll7",
   "year": "2022"
+ },
+ "ps4__onimusha-warlords": {
+  "studio": "Capcom",
+  "year": "2019"
  },
  "ps4__order-1886": {
   "studio": "Ready at Dawn",
@@ -17368,9 +19228,17 @@
   "studio": "Capcom",
   "year": "2021"
  },
+ "ps4__resogun": {
+  "studio": "Housemarque",
+  "year": "2013"
+ },
  "ps4__return-of-obra-dinn": {
   "studio": "3909",
   "year": "2020"
+ },
+ "ps4__rimworld-console-edition": {
+  "studio": "Ludeon Studios, konzolový port Double Eleven",
+  "year": "2022"
  },
  "ps4__rocket-league": {
   "studio": "Psyonix",
@@ -17400,9 +19268,25 @@
   "studio": "Yacht Club Games",
   "year": "2015"
  },
+ "ps4__sifu": {
+  "studio": "Sloclap",
+  "year": "2022"
+ },
+ "ps4__skylanders-trap-team": {
+  "studio": "Toys for Bob",
+  "year": "2014"
+ },
  "ps4__sniper-elite-4": {
   "studio": "Rebellion",
   "year": "2017"
+ },
+ "ps4__sniper-elite-5": {
+  "studio": "Rebellion",
+  "year": "2022"
+ },
+ "ps4__snowrunner": {
+  "studio": "Saber Interactive",
+  "year": "2020"
  },
  "ps4__soma": {
   "studio": "Frictional Games",
@@ -17440,6 +19324,18 @@
   "studio": "Ubisoft Annecy",
   "year": "2016"
  },
+ "ps4__stellaris-console-edition": {
+  "studio": "Tantalus Media (původní hra Paradox Development Studio)",
+  "year": "2019"
+ },
+ "ps4__stray": {
+  "studio": "BlueTwelve Studio",
+  "year": "2022"
+ },
+ "ps4__street-fighter-6": {
+  "studio": "Capcom",
+  "year": "2023"
+ },
  "ps4__street-fighter-v": {
   "studio": "Capcom",
   "year": "2016"
@@ -17467,6 +19363,18 @@
  "ps4__teenage-mutant-ninja-turtles-mutants-in-manhattan": {
   "studio": "PlatinumGames",
   "year": "2016"
+ },
+ "ps4__the-callisto-protocol": {
+  "studio": "Striking Distance Studios",
+  "year": "2022"
+ },
+ "ps4__the-crew-motorfest": {
+  "studio": "Ubisoft Ivory Tower",
+  "year": "2023"
+ },
+ "ps4__the-elder-scrolls-online-tamriel-unlimited": {
+  "studio": "ZeniMax Online Studios",
+  "year": "2015"
  },
  "ps4__the-walking-dead-michonne": {
   "studio": "Telltale Games",
@@ -17498,6 +19406,10 @@
  },
  "ps4__tony-hawk-s-pro-skater-5": {
   "studio": "Robomodo",
+  "year": "2015"
+ },
+ "ps4__toukiden-kiwami": {
+  "studio": "Omega Force (Koei Tecmo)",
   "year": "2015"
  },
  "ps4__trine-4-nightmare-prince": {
@@ -17544,6 +19456,10 @@
   "studio": "Telltale Games",
   "year": "2016"
  },
+ "ps4__war-thunder": {
+  "studio": "Gaijin Entertainment",
+  "year": "2016"
+ },
  "ps4__what-remains-of-edith-finch": {
   "studio": "Giant Sparrow",
   "year": "2017"
@@ -17560,6 +19476,10 @@
   "studio": "Thekla, Inc.",
   "year": "2016"
  },
+ "ps4__wo-long-fallen-dynasty": {
+  "studio": "Team Ninja",
+  "year": "2023"
+ },
  "ps4__wolfenstein-ii-new-colossus": {
   "studio": "MachineGames",
   "year": "2017"
@@ -17567,6 +19487,10 @@
  "ps4__wolfenstein-new-order": {
   "studio": "MachineGames",
   "year": "2014"
+ },
+ "ps4__world-of-final-fantasy": {
+  "studio": "Square Enix",
+  "year": "2016"
  },
  "ps4__worms-battlegrounds": {
   "studio": "Team17",
@@ -17712,6 +19636,10 @@
   "studio": "Square Enix",
   "year": "2022"
  },
+ "ps5__crusader-kings-iii": {
+  "studio": "Paradox Development Studio",
+  "year": "2022"
+ },
  "ps5__cult-of-lamb": {
   "studio": "Massive Monster",
   "year": "2022"
@@ -17832,6 +19760,10 @@
   "studio": "Codemasters",
   "year": "2024"
  },
+ "ps5__fifa-22": {
+  "studio": "EA Vancouver",
+  "year": "2021"
+ },
  "ps5__fifa-23": {
   "studio": "EA Vancouver",
   "year": "2022"
@@ -17906,6 +19838,10 @@
  },
  "ps5__helldivers-2": {
   "studio": "Arrowhead Game Studios",
+  "year": "2024"
+ },
+ "ps5__hi-fi-rush": {
+  "studio": "Tango Gameworks",
   "year": "2024"
  },
  "ps5__hitman-3": {
@@ -18004,6 +19940,10 @@
   "studio": "Insomniac Games",
   "year": "2020"
  },
+ "ps5__marvel-s-spider-man-remastered": {
+  "studio": "Insomniac Games",
+  "year": "2020"
+ },
  "ps5__metal-gear-solid-delta-snake-eater": {
   "studio": "Konami",
   "year": "2025"
@@ -18031,6 +19971,10 @@
  "ps5__motogp-24": {
   "studio": "Milestone",
   "year": "2024"
+ },
+ "ps5__nba-2k21": {
+  "studio": "Visual Concepts",
+  "year": "2020"
  },
  "ps5__nba-2k24": {
   "studio": "Visual Concepts",
@@ -18220,6 +20164,10 @@
   "studio": "Shift Up",
   "year": "2024"
  },
+ "ps5__stranger-of-paradise-final-fantasy-origin": {
+  "studio": "Team Ninja",
+  "year": "2022"
+ },
  "ps5__stray": {
   "studio": "BlueTwelve Studio",
   "year": "2022"
@@ -18252,6 +20200,10 @@
   "studio": "IguanaBee",
   "year": "2023"
  },
+ "ps5__the-witcher-3-wild-hunt-complete-edition": {
+  "studio": "CD Projekt Red",
+  "year": "2022"
+ },
  "ps5__tomb-raider-i-iii-remastered": {
   "studio": "Aspyr",
   "year": "2024"
@@ -18278,6 +20230,10 @@
  },
  "ps5__until-dawn": {
   "studio": "Ballistic Moon",
+  "year": "2024"
+ },
+ "ps5__valorant": {
+  "studio": "Riot Games",
   "year": "2024"
  },
  "ps5__vampire-survivors": {
@@ -18316,6 +20272,10 @@
   "studio": "Griptonite Games",
   "year": "2009"
  },
+ "psp__breath-of-fire-iii": {
+  "studio": "Capcom",
+  "year": "2005"
+ },
  "psp__burnout-dominator": {
   "studio": "Criterion Games",
   "year": "2007"
@@ -18326,6 +20286,26 @@
  },
  "psp__call-of-duty-roads-to-victory": {
   "studio": "Amaze Entertainment",
+  "year": "2007"
+ },
+ "psp__colin-mcrae-dirt-2": {
+  "studio": "Sumo Digital",
+  "year": "2009"
+ },
+ "psp__danganronpa-2-goodbye-despair": {
+  "studio": "Spike Chunsoft",
+  "year": "2012"
+ },
+ "psp__danganronpa-trigger-happy-havoc": {
+  "studio": "Spike Chunsoft",
+  "year": "2010"
+ },
+ "psp__dead-or-alive-paradise": {
+  "studio": "Team Ninja",
+  "year": "2010"
+ },
+ "psp__disgaea-afternoon-of-darkness": {
+  "studio": "Nippon Ichi Software",
   "year": "2007"
  },
  "psp__dissidia-final-fantasy": {
@@ -18347,6 +20327,10 @@
  "psp__echochrome": {
   "studio": "SCE Japan Studio",
   "year": "2008"
+ },
+ "psp__fat-princess-fistful-of-cake": {
+  "studio": "Titan Studios",
+  "year": "2010"
  },
  "psp__field-commander": {
   "year": "2006"
@@ -18381,6 +20365,10 @@
  },
  "psp__gran-turismo": {
   "studio": "Polyphony Digital",
+  "year": "2009"
+ },
+ "psp__grand-theft-auto-chinatown-wars": {
+  "studio": "Rockstar Leeds",
   "year": "2009"
  },
  "psp__grand-theft-auto-liberty-city-stories": {
@@ -18475,6 +20463,10 @@
   "studio": "CyberConnect2",
   "year": "2011"
  },
+ "psp__need-for-speed-carbon-own-the-city": {
+  "studio": "EA Canada",
+  "year": "2006"
+ },
  "psp__patapon": {
   "studio": "Pyramid",
   "year": "2007"
@@ -18502,6 +20494,18 @@
  "psp__phantasy-star-portable-2-infinity": {
   "studio": "Alfa System",
   "year": "2011"
+ },
+ "psp__prinny-2-dawn-of-operation-panties-dood": {
+  "studio": "Nippon Ichi Software",
+  "year": "2011"
+ },
+ "psp__prinny-can-i-really-be-the-hero": {
+  "studio": "Nippon Ichi Software",
+  "year": "2009"
+ },
+ "psp__pro-evolution-soccer-2008": {
+  "studio": "Konami",
+  "year": "2007"
  },
  "psp__pro-evolution-soccer-2011": {
   "studio": "Konami",
@@ -18609,6 +20613,14 @@
  "psp__syphon-filter-dark-mirror": {
   "studio": "Sony Bend",
   "year": "2006"
+ },
+ "psp__tales-of-phantasia-full-voice-edition": {
+  "studio": "Namco Bandai Games",
+  "year": "2006"
+ },
+ "psp__test-drive-unlimited": {
+  "studio": "Melbourne House",
+  "year": "2007"
  },
  "psp__tom-clancy-s-ghost-recon-predator": {
   "studio": "Ubisoft Bucharest",
@@ -19104,6 +21116,10 @@
   "studio": "Westwood Studios",
   "year": "1996"
  },
+ "saturn__command-and-conquer-red-alert": {
+  "studio": "Westwood Studios",
+  "year": "1998"
+ },
  "saturn__cotton-2-boomerang": {
   "studio": "Success"
  },
@@ -19166,6 +21182,10 @@
   "studio": "Konami",
   "year": "1996"
  },
+ "saturn__grandia": {
+  "studio": "Game Arts",
+  "year": "1997"
+ },
  "saturn__guardian-force": {
   "studio": "Armadillo",
   "year": "1998"
@@ -19173,6 +21193,10 @@
  "saturn__gungriffon": {
   "studio": "Game Arts",
   "year": "1996"
+ },
+ "saturn__hexen": {
+  "studio": "Atod",
+  "year": "1997"
  },
  "saturn__layer-section-rayforce": {
   "studio": "Taito",
@@ -19216,6 +21240,10 @@
  "saturn__powerslave": {
   "studio": "Lobotomy Software",
   "year": "1996"
+ },
+ "saturn__quake": {
+  "studio": "Lobotomy Software",
+  "year": "1997"
  },
  "saturn__rayman": {
   "studio": "Ubisoft",
@@ -19479,6 +21507,10 @@
  "snes__civilization": {
   "year": "1994"
  },
+ "snes__clock-tower": {
+  "studio": "Human Entertainment",
+  "year": "1995"
+ },
  "snes__contra-iii-alien-wars": {},
  "snes__cool-spot": {
   "studio": "Virgin Games",
@@ -19490,6 +21522,10 @@
   "year": "1992"
  },
  "snes__demon-s-crest": {},
+ "snes__disney-s-aladdin": {
+  "studio": "Capcom",
+  "year": "1993"
+ },
  "snes__donkey-kong-country": {
   "studio": "Rare Ltd.",
   "year": "1994"
@@ -19518,12 +21554,20 @@
   "studio": "Electronic Arts",
   "year": "1993"
  },
+ "snes__final-fantasy-iv": {
+  "studio": "Square",
+  "year": "1991"
+ },
  "snes__final-fantasy-iv-v": {},
  "snes__final-fantasy-v": {
   "studio": "Square",
   "year": "1992"
  },
  "snes__final-fantasy-vi": {},
+ "snes__flashback-the-quest-for-identity": {
+  "studio": "Tiertex Limited",
+  "year": "1993"
+ },
  "snes__front-mission-gun-hazard": {},
  "snes__goof-troop": {
   "studio": "Capcom",
@@ -19553,6 +21597,10 @@
  "snes__killer-instinct": {
   "studio": "Rare",
   "year": "1995"
+ },
+ "snes__king-s-quest-v-absence-makes-the-heart-go-yonder": {
+  "studio": "Sierra On-Line",
+  "year": "1993"
  },
  "snes__kirby-s-avalanche": {
   "studio": "Compile",
@@ -19605,6 +21653,10 @@
  "snes__micro-machines": {
   "studio": "Codemasters",
   "year": "1994"
+ },
+ "snes__mortal-kombat": {
+  "studio": "Sculptured Software",
+  "year": "1993"
  },
  "snes__mortal-kombat-ii": {
   "studio": "Sculptured Software",
@@ -19689,9 +21741,17 @@
   "studio": "Atlus",
   "year": "1994"
  },
+ "snes__sid-meier-s-civilization": {
+  "studio": "Koei",
+  "year": "1994"
+ },
  "snes__simcity": {
   "studio": "Nintendo",
   "year": "1991"
+ },
+ "snes__simcity-2000": {
+  "studio": "Maxis",
+  "year": "1996"
  },
  "snes__soul-blazer": {
   "studio": "Quintet",
@@ -19783,6 +21843,14 @@
   "studio": "Tose",
   "year": "1985"
  },
+ "snes__syndicate": {
+  "studio": "Bullfrog Productions",
+  "year": "1995"
+ },
+ "snes__tactics-ogre-let-us-cling-together": {
+  "studio": "Quest",
+  "year": "1995"
+ },
  "snes__tales-of-phantasia": {
   "studio": "Namco / Wolf Team",
   "year": "1995"
@@ -19804,6 +21872,10 @@
   "studio": "Intelligent Systems",
   "year": "1995"
  },
+ "snes__the-adventures-of-batman-and-robin": {
+  "studio": "Konami",
+  "year": "1994"
+ },
  "snes__tiny-toon-adventures-buster-busts-loose": {
   "studio": "Konami",
   "year": "1992"
@@ -19820,6 +21892,14 @@
   "studio": "Capcom",
   "year": "1990"
  },
+ "snes__ultima-vi-the-false-prophet": {
+  "studio": "FCI / Origin Systems",
+  "year": "1994"
+ },
+ "snes__ultima-vii-the-black-gate": {
+  "studio": "FCI / Origin Systems",
+  "year": "1994"
+ },
  "snes__uncharted-waters-new-horizons": {
   "studio": "Koei",
   "year": "1994"
@@ -19833,8 +21913,20 @@
   "studio": "Natsume",
   "year": "1994"
  },
+ "snes__wing-commander": {
+  "studio": "Mindscape / Origin Systems",
+  "year": "1992"
+ },
+ "snes__wolfenstein-3d": {
+  "studio": "Imagineer",
+  "year": "1994"
+ },
  "snes__yeah-yeah-beebiss-ii": {
   "year": "1995"
+ },
+ "snes__ys-iv-mask-of-the-sun-a-new-theory": {
+  "studio": "Tonkin House",
+  "year": "1993"
  },
  "snes__ys-v-lost-kefin-kingdom-of-sand": {
   "studio": "Nihon Falcom",
@@ -19964,6 +22056,10 @@
   "studio": "Nintendo EPD",
   "year": "2020"
  },
+ "switch__apex-legends": {
+  "studio": "Respawn Entertainment",
+  "year": "2021"
+ },
  "switch__arms": {
   "studio": "Nintendo EPD",
   "year": "2017"
@@ -19971,6 +22067,10 @@
  "switch__astral-chain": {
   "studio": "PlatinumGames",
   "year": "2019"
+ },
+ "switch__astroneer": {
+  "studio": "System Era Softworks",
+  "year": "2020"
  },
  "switch__axiom-verge": {
   "studio": "Thomas Happ Games",
@@ -19983,6 +22083,14 @@
  "switch__balatro": {
   "studio": "LocalThunk",
   "year": "2024"
+ },
+ "switch__bastion": {
+  "studio": "Supergiant Games",
+  "year": "2018"
+ },
+ "switch__bayonetta": {
+  "studio": "PlatinumGames",
+  "year": "2018"
  },
  "switch__bayonetta-2": {
   "studio": "PlatinumGames",
@@ -20040,9 +22148,29 @@
   "studio": "Maddy Makes Games",
   "year": "2018"
  },
+ "switch__chuchel": {
+  "studio": "Amanita Design",
+  "year": "2019"
+ },
+ "switch__cities-skylines": {
+  "studio": "Colossal Order (port: Tantalus Media)",
+  "year": "2018"
+ },
+ "switch__crash-bandicoot-4-it-s-about-time": {
+  "studio": "Toys for Bob",
+  "year": "2021"
+ },
+ "switch__crash-bandicoot-n-sane-trilogy": {
+  "studio": "Vicarious Visions",
+  "year": "2018"
+ },
  "switch__crash-team-racing-nitro-fueled": {
   "studio": "Beenox",
   "year": "2019"
+ },
+ "switch__cricket-24": {
+  "studio": "Big Ant Studios",
+  "year": "2024"
  },
  "switch__cult-of-lamb": {
   "studio": "Massive Monster",
@@ -20052,9 +22180,29 @@
   "studio": "StudioMDHR",
   "year": "2019"
  },
+ "switch__darkest-dungeon": {
+  "studio": "Red Hook Studios",
+  "year": "2019"
+ },
+ "switch__dead-by-daylight": {
+  "studio": "Behaviour Interactive",
+  "year": "2019"
+ },
  "switch__dead-cells": {
   "studio": "Motion Twin",
   "year": "2018"
+ },
+ "switch__death-s-door": {
+  "studio": "Acid Nerve",
+  "year": "2021"
+ },
+ "switch__devil-may-cry-3-dante-s-awakening-special-edition": {
+  "studio": "Capcom",
+  "year": "2020"
+ },
+ "switch__diablo-ii-resurrected": {
+  "studio": "Blizzard Entertainment / Vicarious Visions",
+  "year": "2021"
  },
  "switch__diablo-iii-eternal-collection": {
   "studio": "Blizzard Entertainment",
@@ -20092,9 +22240,29 @@
   "studio": "id Software / Panic Button",
   "year": "2020"
  },
+ "switch__dragon-quest-builders": {
+  "studio": "Square Enix",
+  "year": "2018"
+ },
+ "switch__dragon-quest-treasures": {
+  "studio": "Square Enix",
+  "year": "2022"
+ },
  "switch__dragon-quest-xi-s-echoes-of-elusive-age-definitive-edition": {
   "studio": "Square Enix",
   "year": "2019"
+ },
+ "switch__dragon-s-dogma-dark-arisen": {
+  "studio": "Capcom",
+  "year": "2019"
+ },
+ "switch__ea-sports-fc-24": {
+  "studio": "EA Vancouver",
+  "year": "2023"
+ },
+ "switch__ea-sports-fc-25": {
+  "studio": "EA Vancouver",
+  "year": "2024"
  },
  "switch__elder-scrolls-v-skyrim": {
   "studio": "Bethesda Game Studios",
@@ -20103,6 +22271,22 @@
  "switch__fast-rmx": {
   "studio": "Shin'en Multimedia",
   "year": "2017"
+ },
+ "switch__fifa-20-legacy-edition": {
+  "studio": "EA Sports",
+  "year": "2019"
+ },
+ "switch__fifa-21-legacy-edition": {
+  "studio": "EA Vancouver",
+  "year": "2020"
+ },
+ "switch__fifa-22-legacy-edition": {
+  "studio": "EA Sports",
+  "year": "2021"
+ },
+ "switch__fifa-23-legacy-edition": {
+  "studio": "EA Vancouver",
+  "year": "2022"
  },
  "switch__final-fantasy-crystal-chronicles-remastered-edition": {
   "studio": "Square Enix / Arika",
@@ -20115,6 +22299,10 @@
  "switch__fire-emblem-three-houses": {
   "studio": "Intelligent Systems",
   "year": "2019"
+ },
+ "switch__firewatch": {
+  "studio": "Campo Santo",
+  "year": "2018"
  },
  "switch__front-mission-1st-remake": {
   "studio": "Forever Entertainment",
@@ -20140,6 +22328,10 @@
   "studio": "Gears for Breakfast",
   "year": "2019"
  },
+ "switch__hogwarts-legacy": {
+  "studio": "Avalanche Software",
+  "year": "2023"
+ },
  "switch__hollow-knight": {
   "studio": "Team Cherry",
   "year": "2017"
@@ -20163,6 +22355,10 @@
  "switch__inscryption": {
   "studio": "Daniel Mullins Games",
   "year": "2022"
+ },
+ "switch__inside": {
+  "studio": "Playdead",
+  "year": "2018"
  },
  "switch__into-breach": {
   "studio": "Subset Games",
@@ -20215,6 +22411,10 @@
  "switch__legend-of-zelda-tears-of-kingdom": {
   "studio": "Nintendo EPD",
   "year": "2023"
+ },
+ "switch__lego-star-wars-the-skywalker-saga": {
+  "studio": "Traveller's Tales",
+  "year": "2022"
  },
  "switch__live-live": {
   "studio": "Square (remake: Square Enix)",
@@ -20280,6 +22480,14 @@
   "studio": "Shiny Shoe",
   "year": "2021"
  },
+ "switch__mortal-kombat-1": {
+  "studio": "Saber Interactive",
+  "year": "2023"
+ },
+ "switch__neon-white": {
+  "studio": "Angel Matrix",
+  "year": "2022"
+ },
  "switch__new-pok-mon-snap": {
   "studio": "Bandai Namco Studios",
   "year": "2021"
@@ -20292,8 +22500,16 @@
   "studio": "Nintendo EAD",
   "year": "2012"
  },
+ "switch__nier-automata-the-end-of-yorha-edition": {
+  "studio": "PlatinumGames",
+  "year": "2022"
+ },
  "switch__nintendo-switch-sports": {
   "studio": "Nintendo EPD",
+  "year": "2022"
+ },
+ "switch__no-man-s-sky": {
+  "studio": "Hello Games",
   "year": "2022"
  },
  "switch__octopath-traveler": {
@@ -20312,6 +22528,10 @@
   "studio": "Ghost Town Games",
   "year": "2018"
  },
+ "switch__overwatch-legendary-edition": {
+  "studio": "Blizzard Entertainment",
+  "year": "2019"
+ },
  "switch__owlboy": {
   "studio": "D-Pad Studio",
   "year": "2018"
@@ -20327,6 +22547,14 @@
  "switch__persona-5-royal": {
   "studio": "Atlus",
   "year": "2019"
+ },
+ "switch__pikmin": {
+  "studio": "Nintendo",
+  "year": "2023"
+ },
+ "switch__pikmin-2": {
+  "studio": "Nintendo",
+  "year": "2023"
  },
  "switch__pikmin-3-deluxe": {
   "studio": "Nintendo EAD",
@@ -20364,6 +22592,10 @@
   "studio": "Ubisoft Montpellier",
   "year": "2017"
  },
+ "switch__red-dead-redemption": {
+  "studio": "Rockstar Games",
+  "year": "2023"
+ },
  "switch__return-of-obra-dinn": {
   "studio": "Lucas Pope",
   "year": "2023"
@@ -20380,6 +22612,10 @@
   "studio": "Sabotage Studio",
   "year": "2023"
  },
+ "switch__sega-ages-virtua-racing": {
+  "studio": "M2",
+  "year": "2019"
+ },
  "switch__shin-megami-tensei-v": {
   "studio": "Atlus",
   "year": "2021"
@@ -20392,6 +22628,10 @@
   "studio": "Yacht Club Games",
   "year": "2017"
  },
+ "switch__sid-meier-s-civilization-vi": {
+  "studio": "Firaxis Games",
+  "year": "2018"
+ },
  "switch__slay-spire": {
   "studio": "MegaCrit",
   "year": "2020"
@@ -20399,6 +22639,10 @@
  "switch__sonic-forces": {
   "studio": "Sonic Team (Sega)",
   "year": "2017"
+ },
+ "switch__sonic-frontiers": {
+  "studio": "Sonic Team",
+  "year": "2022"
  },
  "switch__sonic-mania": {
   "studio": "Christian Whitehead, Headcannon, PagodaWest Games",
@@ -20496,9 +22740,17 @@
   "studio": "MegaPixel Studio",
   "year": "2022"
  },
+ "switch__the-outer-worlds": {
+  "studio": "Virtuos (původní hra Obsidian Entertainment)",
+  "year": "2020"
+ },
  "switch__trials-of-mana": {
   "studio": "Square Enix",
   "year": "2020"
+ },
+ "switch__trials-rising": {
+  "studio": "RedLynx",
+  "year": "2019"
  },
  "switch__triangle-strategy": {
   "studio": "Artdink",
@@ -20523,6 +22775,14 @@
  "switch__vampire-survivors": {
   "studio": "poncle",
   "year": "2022"
+ },
+ "switch__vampyr": {
+  "studio": "Dontnod Entertainment",
+  "year": "2019"
+ },
+ "switch__warframe": {
+  "studio": "Digital Extremes",
+  "year": "2018"
  },
  "switch__warioware-get-it-together": {
   "studio": "Intelligent Systems",
@@ -21239,6 +23499,10 @@
   "studio": "Nintendo / nd cube",
   "year": "2015"
  },
+ "wii-u__assassin-s-creed-iii": {
+  "studio": "Ubisoft",
+  "year": "2013"
+ },
  "wii-u__assassin-s-creed-iv-black-flag": {
   "studio": "Ubisoft Montreal",
   "year": "2013"
@@ -21375,6 +23639,10 @@
   "studio": "Camelot Software Planning",
   "year": "2015"
  },
+ "wii-u__mario-vs-donkey-kong-tipping-stars": {
+  "studio": "Nintendo Software Technology",
+  "year": "2015"
+ },
  "wii-u__mass-effect-3-special-edition": {
   "studio": "BioWare",
   "year": "2012"
@@ -21394,6 +23662,10 @@
  "wii-u__mighty-switch-force-hyper-drive-edition": {
   "studio": "WayForward Technologies",
   "year": "2013"
+ },
+ "wii-u__minecraft-wii-u-edition": {
+  "studio": "4J Studios",
+  "year": "2015"
  },
  "wii-u__monster-hunter-3-ultimate": {
   "studio": "Capcom",
@@ -21587,6 +23859,10 @@
   "studio": "Harmonix",
   "year": "2009"
  },
+ "wii__big-brain-academy-wii-degree": {
+  "studio": "Nintendo",
+  "year": "2007"
+ },
  "wii__bit-trip-beat": {
   "studio": "Gaijin Games",
   "year": "2009"
@@ -21627,6 +23903,10 @@
   "studio": "Studio Pixel / Nicalis",
   "year": "2010"
  },
+ "wii__colin-mcrae-dirt-2": {
+  "studio": "Sumo Digital",
+  "year": "2009"
+ },
  "wii__conduit": {
   "studio": "High Voltage Software",
   "year": "2009"
@@ -21663,6 +23943,10 @@
   "studio": "Monolith Soft",
   "year": "2008"
  },
+ "wii__donkey-kong-barrel-blast": {
+  "studio": "Paon",
+  "year": "2007"
+ },
  "wii__donkey-kong-country-returns": {
   "studio": "Retro Studios",
   "year": "2010"
@@ -21674,6 +23958,10 @@
  "wii__dragon-quest-swords-masked-queen-and-tower-of-mirrors": {
   "studio": "Genius Sonority",
   "year": "2007"
+ },
+ "wii__dragon-quest-x": {
+  "studio": "Square Enix",
+  "year": "2012"
  },
  "wii__driver-parallel-lines": {
   "studio": "Reflections",
@@ -21690,6 +23978,10 @@
  "wii__excite-truck": {
   "studio": "Monster Games",
   "year": "2006"
+ },
+ "wii__fifa-13": {
+  "studio": "EA Canada",
+  "year": "2012"
  },
  "wii__final-fantasy-crystal-chronicles-crystal-bearers": {
   "studio": "Square Enix",
@@ -21793,6 +24085,10 @@
   "studio": "Sega",
   "year": "2007"
  },
+ "wii__mario-and-sonic-at-the-olympic-winter-games": {
+  "studio": "Sega Sports Japan",
+  "year": "2009"
+ },
  "wii__mario-kart-wii": {
   "studio": "Nintendo EAD",
   "year": "2008"
@@ -21845,6 +24141,30 @@
   "studio": "Electronic Arts",
   "year": "2006"
  },
+ "wii__need-for-speed-hot-pursuit": {
+  "studio": "Exient",
+  "year": "2010"
+ },
+ "wii__need-for-speed-nitro": {
+  "studio": "Electronic Arts",
+  "year": "2009"
+ },
+ "wii__new-play-control-donkey-kong-jungle-beat": {
+  "studio": "Nintendo EAD Tokyo",
+  "year": "2008"
+ },
+ "wii__new-play-control-mario-power-tennis": {
+  "studio": "Camelot Software Planning",
+  "year": "2009"
+ },
+ "wii__new-play-control-pikmin": {
+  "studio": "Nintendo EAD",
+  "year": "2008"
+ },
+ "wii__new-play-control-pikmin-2": {
+  "studio": "Nintendo EAD",
+  "year": "2009"
+ },
  "wii__new-super-mario-bros-wii": {
   "studio": "Nintendo EAD",
   "year": "2009"
@@ -21869,9 +24189,17 @@
   "studio": "Ubisoft Montreal",
   "year": "2008"
  },
+ "wii__pro-evolution-soccer-2008": {
+  "studio": "Konami",
+  "year": "2007"
+ },
  "wii__punch-out": {
   "studio": "Next Level Games",
   "year": "2009"
+ },
+ "wii__rayman-origins": {
+  "studio": "Ubisoft",
+  "year": "2011"
  },
  "wii__rayman-raving-rabbids": {
   "studio": "Ubisoft Montpellier",
@@ -21905,9 +24233,21 @@
   "studio": "Nintendo",
   "year": "2011"
  },
+ "wii__rock-band-3": {
+  "studio": "Harmonix",
+  "year": "2010"
+ },
  "wii__rune-factory-frontier": {
   "studio": "Neverland",
   "year": "2009"
+ },
+ "wii__samba-de-amigo": {
+  "studio": "Gearbox Software",
+  "year": "2008"
+ },
+ "wii__sega-bass-fishing": {
+  "studio": "Sega",
+  "year": "2008"
  },
  "wii__silent-hill-shattered-memories": {
   "studio": "Climax Studios",
@@ -21993,6 +24333,10 @@
   "studio": "Sora Ltd.",
   "year": "2008"
  },
+ "wii__tales-of-graces": {
+  "studio": "Namco Tales Studio",
+  "year": "2009"
+ },
  "wii__tales-of-symphonia-dawn-of-new-world": {
   "studio": "Namco Tales Studio",
   "year": "2008"
@@ -22033,6 +24377,14 @@
   "studio": "Buzz Monkey",
   "year": "2010"
  },
+ "wii__top-spin-4": {
+  "studio": "Indie Built",
+  "year": "2011"
+ },
+ "wii__virtua-tennis-4": {
+  "studio": "Sega",
+  "year": "2011"
+ },
  "wii__wario-land-shake-it": {
   "studio": "Good-Feel",
   "year": "2008"
@@ -22056,6 +24408,14 @@
  "wii__world-of-goo": {
   "studio": "2D Boy",
   "year": "2008"
+ },
+ "wii__worms-a-space-oddity": {
+  "studio": "Team17",
+  "year": "2008"
+ },
+ "wii__worms-battle-islands": {
+  "studio": "Team17",
+  "year": "2010"
  },
  "wii__xenoblade-chronicles": {
   "studio": "Monolith Soft",
@@ -22289,6 +24649,10 @@
   "studio": "Remedy Entertainment",
   "year": "2012"
  },
+ "xbox-360__alien-isolation": {
+  "studio": "Creative Assembly",
+  "year": "2014"
+ },
  "xbox-360__alpha-protocol": {
   "studio": "Obsidian Entertainment",
   "year": "2010"
@@ -22336,6 +24700,10 @@
  "xbox-360__battlefield-3": {
   "studio": "DICE",
   "year": "2011"
+ },
+ "xbox-360__battlefield-4": {
+  "studio": "DICE",
+  "year": "2013"
  },
  "xbox-360__battlefield-bad-company": {
   "studio": "DICE",
@@ -22465,6 +24833,10 @@
   "studio": "Monolith Productions",
   "year": "2005"
  },
+ "xbox-360__counter-strike-global-offensive": {
+  "studio": "Valve, Hidden Path Entertainment",
+  "year": "2012"
+ },
  "xbox-360__crackdown": {
   "studio": "Realtime Worlds",
   "year": "2007"
@@ -22472,6 +24844,14 @@
  "xbox-360__crackdown-2": {
   "studio": "Ruffian Games",
   "year": "2010"
+ },
+ "xbox-360__crash-mind-over-mutant": {
+  "studio": "Radical Entertainment",
+  "year": "2008"
+ },
+ "xbox-360__crash-of-the-titans": {
+  "studio": "Radical Entertainment",
+  "year": "2007"
  },
  "xbox-360__crysis-2": {
   "studio": "Crytek",
@@ -22492,6 +24872,14 @@
  "xbox-360__dead-island": {
   "studio": "Techland",
   "year": "2011"
+ },
+ "xbox-360__dead-or-alive-4": {
+  "studio": "Team Ninja",
+  "year": "2005"
+ },
+ "xbox-360__dead-or-alive-xtreme-2": {
+  "studio": "Team Ninja",
+  "year": "2006"
  },
  "xbox-360__dead-rising": {
   "studio": "Capcom",
@@ -22529,6 +24917,10 @@
   "studio": "Access Games",
   "year": "2010"
  },
+ "xbox-360__destiny": {
+  "studio": "Bungie",
+  "year": "2014"
+ },
  "xbox-360__deus-ex-human-revolution": {
   "studio": "Eidos Montreal",
   "year": "2011"
@@ -22540,6 +24932,10 @@
  "xbox-360__diablo-iii": {
   "studio": "Blizzard Entertainment",
   "year": "2013"
+ },
+ "xbox-360__diablo-iii-ultimate-evil-edition": {
+  "studio": "Blizzard Entertainment",
+  "year": "2014"
  },
  "xbox-360__dirt-2": {
   "studio": "Codemasters",
@@ -22553,6 +24949,14 @@
   "studio": "Arkane Studios",
   "year": "2012"
  },
+ "xbox-360__dragon-age-ii": {
+  "studio": "BioWare",
+  "year": "2011"
+ },
+ "xbox-360__dragon-age-inquisition": {
+  "studio": "BioWare",
+  "year": "2014"
+ },
  "xbox-360__dragon-age-origins": {
   "studio": "BioWare",
   "year": "2009"
@@ -22560,6 +24964,10 @@
  "xbox-360__dragon-s-dogma": {
   "studio": "Capcom",
   "year": "2012"
+ },
+ "xbox-360__dragon-s-dogma-dark-arisen": {
+  "studio": "Capcom",
+  "year": "2013"
  },
  "xbox-360__dust-elysian-tail": {
   "studio": "Humble Hearts",
@@ -22637,6 +25045,10 @@
   "studio": "Polytron Corporation",
   "year": "2012"
  },
+ "xbox-360__fifa-street-3": {
+  "studio": "EA Canada",
+  "year": "2008"
+ },
  "xbox-360__fight-night-round-3": {
   "studio": "EA Chicago",
   "year": "2006"
@@ -22656,6 +25068,10 @@
  "xbox-360__forza-horizon": {
   "studio": "Playground Games",
   "year": "2012"
+ },
+ "xbox-360__forza-horizon-2": {
+  "studio": "Sumo Digital",
+  "year": "2014"
  },
  "xbox-360__forza-motorsport-2": {
   "studio": "Turn 10 Studios",
@@ -22744,6 +25160,10 @@
  "xbox-360__hydro-thunder-hurricane": {
   "studio": "Vector Unit",
   "year": "2010"
+ },
+ "xbox-360__ikaruga": {
+  "studio": "Treasure",
+  "year": "2008"
  },
  "xbox-360__ilomilo": {
   "studio": "Southend Interactive",
@@ -22861,6 +25281,10 @@
   "studio": "4A Games",
   "year": "2013"
  },
+ "xbox-360__middle-earth-shadow-of-mordor": {
+  "studio": "Behaviour Interactive",
+  "year": "2014"
+ },
  "xbox-360__midnight-club-los-angeles": {
   "studio": "Rockstar San Diego",
   "year": "2008"
@@ -22868,6 +25292,18 @@
  "xbox-360__minecraft-xbox-360-edition": {
   "studio": "4J Studios",
   "year": "2012"
+ },
+ "xbox-360__motogp-07": {
+  "studio": "Climax Racing",
+  "year": "2007"
+ },
+ "xbox-360__motogp-08": {
+  "studio": "Climax Racing",
+  "year": "2008"
+ },
+ "xbox-360__motogp-10-11": {
+  "studio": "Monumental Games",
+  "year": "2011"
  },
  "xbox-360__need-for-speed-carbon": {
   "studio": "Electronic Arts",
@@ -22957,6 +25393,10 @@
   "studio": "Codemasters",
   "year": "2008"
  },
+ "xbox-360__radiant-silvergun": {
+  "studio": "Treasure",
+  "year": "2011"
+ },
  "xbox-360__rayman-origins": {
   "studio": "Ubisoft Montpellier",
   "year": "2011"
@@ -22985,6 +25425,10 @@
   "studio": "Namco",
   "year": "2005"
  },
+ "xbox-360__rise-of-the-tomb-raider": {
+  "studio": "Crystal Dynamics",
+  "year": "2015"
+ },
  "xbox-360__risen": {
   "studio": "Piranha Bytes",
   "year": "2010"
@@ -22999,6 +25443,10 @@
  },
  "xbox-360__saints-row-2": {
   "studio": "Volition",
+  "year": "2008"
+ },
+ "xbox-360__sega-superstars-tennis": {
+  "studio": "Sumo Digital",
   "year": "2008"
  },
  "xbox-360__shadow-complex": {
@@ -23057,6 +25505,10 @@
   "studio": "Yager Development",
   "year": "2012"
  },
+ "xbox-360__spelunky-hd": {
+  "studio": "Mossmouth",
+  "year": "2012"
+ },
  "xbox-360__spider-man-edge-of-time": {
   "studio": "Beenox",
   "year": "2011"
@@ -23084,6 +25536,14 @@
  "xbox-360__star-trek-legacy": {
   "studio": "Mad Doc Software",
   "year": "2006"
+ },
+ "xbox-360__star-wars-the-force-unleashed": {
+  "studio": "LucasArts",
+  "year": "2008"
+ },
+ "xbox-360__street-fighter-x-tekken": {
+  "studio": "Capcom",
+  "year": "2012"
  },
  "xbox-360__super-meat-boy": {
   "studio": "Team Meat",
@@ -23113,6 +25573,10 @@
   "studio": "Konami",
   "year": "2009"
  },
+ "xbox-360__terraria": {
+  "studio": "Re-Logic",
+  "year": "2013"
+ },
  "xbox-360__test-drive-unlimited": {
   "studio": "Eden Games",
   "year": "2006"
@@ -23125,6 +25589,10 @@
   "studio": "Beenox",
   "year": "2014"
  },
+ "xbox-360__the-evil-within": {
+  "studio": "Tango Gameworks",
+  "year": "2014"
+ },
  "xbox-360__the-legend-of-spyro-dawn-of-the-dragon": {
   "studio": "Amaze Entertainment",
   "year": "2008"
@@ -23132,6 +25600,10 @@
  "xbox-360__the-lord-of-the-rings-conquest": {
   "studio": "Pandemic Studios",
   "year": "2009"
+ },
+ "xbox-360__titanfall": {
+  "studio": "Bluepoint Games",
+  "year": "2014"
  },
  "xbox-360__tom-clancy-s-ghost-recon-advanced-warfighter-2": {
   "studio": "Ubisoft Paris",
@@ -23152,6 +25624,10 @@
  "xbox-360__tom-clancy-s-splinter-cell-conviction": {
   "studio": "Ubisoft Montreal",
   "year": "2010"
+ },
+ "xbox-360__tom-clancy-s-splinter-cell-double-agent": {
+  "studio": "Ubisoft Montreal",
+  "year": "2006"
  },
  "xbox-360__tomb-raider-anniversary": {
   "studio": "Crystal Dynamics",
@@ -23188,6 +25664,10 @@
  "xbox-360__trials-evolution": {
   "studio": "RedLynx",
   "year": "2012"
+ },
+ "xbox-360__trials-fusion": {
+  "studio": "RedLynx",
+  "year": "2014"
  },
  "xbox-360__trials-hd": {
   "studio": "RedLynx",
@@ -23229,6 +25709,14 @@
   "studio": "Raven Software",
   "year": "2009"
  },
+ "xbox-360__worms-ultimate-mayhem": {
+  "studio": "Team17",
+  "year": "2011"
+ },
+ "xbox-one__alan-wake-remastered": {
+  "studio": "Remedy Entertainment",
+  "year": "2021"
+ },
  "xbox-one__alien-isolation": {
   "studio": "Creative Assembly",
   "year": "2014"
@@ -23269,6 +25757,10 @@
   "studio": "Kunos Simulazioni",
   "year": "2018"
  },
+ "xbox-one__atomic-heart": {
+  "studio": "Mundfish",
+  "year": "2023"
+ },
  "xbox-one__batman-arkham-knight": {
   "studio": "Rocksteady Studios",
   "year": "2015"
@@ -23284,6 +25776,14 @@
  "xbox-one__battletoads": {
   "studio": "Dlala Studios",
   "year": "2020"
+ },
+ "xbox-one__black-desert": {
+  "studio": "Pearl Abyss",
+  "year": "2019"
+ },
+ "xbox-one__blasphemous-2": {
+  "studio": "The Game Kitchen",
+  "year": "2023"
  },
  "xbox-one__borderlands-3": {
   "studio": "Gearbox Software",
@@ -23409,13 +25909,25 @@
   "studio": "Eidos Montreal",
   "year": "2016"
  },
+ "xbox-one__devil-may-cry-3-dante-s-awakening-special-edition": {
+  "studio": "Capcom",
+  "year": "2020"
+ },
  "xbox-one__devil-may-cry-5": {
   "studio": "Capcom",
   "year": "2019"
  },
+ "xbox-one__diablo-ii-resurrected": {
+  "studio": "Blizzard Entertainment / Vicarious Visions",
+  "year": "2021"
+ },
  "xbox-one__diablo-iii-ultimate-evil-edition": {
   "studio": "Blizzard Entertainment",
   "year": "2014"
+ },
+ "xbox-one__diablo-iv": {
+  "studio": "Blizzard Entertainment",
+  "year": "2023"
  },
  "xbox-one__dirt-4": {
   "studio": "Codemasters",
@@ -23464,6 +25976,14 @@
  "xbox-one__dying-light": {
   "studio": "Techland",
   "year": "2015"
+ },
+ "xbox-one__ea-sports-fc-24": {
+  "studio": "EA Vancouver",
+  "year": "2023"
+ },
+ "xbox-one__ea-sports-fc-25": {
+  "studio": "EA Vancouver",
+  "year": "2024"
  },
  "xbox-one__elden-ring": {
   "studio": "FromSoftware",
@@ -23609,6 +26129,14 @@
   "studio": "Creative Assembly",
   "year": "2017"
  },
+ "xbox-one__hitman-3": {
+  "studio": "IO Interactive",
+  "year": "2021"
+ },
+ "xbox-one__hogwarts-legacy": {
+  "studio": "Avalanche Software",
+  "year": "2023"
+ },
  "xbox-one__hollow-knight": {
   "studio": "Team Cherry",
   "year": "2017"
@@ -23621,6 +26149,10 @@
   "studio": "Playdead",
   "year": "2016"
  },
+ "xbox-one__it-takes-two": {
+  "studio": "Hazelight Studios",
+  "year": "2021"
+ },
  "xbox-one__just-cause-3": {
   "studio": "Avalanche Studios",
   "year": "2015"
@@ -23632,6 +26164,10 @@
  "xbox-one__kingdom-come-deliverance": {
   "studio": "Warhorse Studios",
   "year": "2018"
+ },
+ "xbox-one__lies-of-p": {
+  "studio": "Round8 Studio",
+  "year": "2023"
  },
  "xbox-one__life-is-strange": {
   "studio": "Dontnod Entertainment",
@@ -24121,6 +26657,10 @@
   "studio": "Big Ant Studios",
   "year": "2024"
  },
+ "xbox-series__crusader-kings-iii": {
+  "studio": "Paradox Development Studio",
+  "year": "2022"
+ },
  "xbox-series__cult-of-lamb": {
   "studio": "Massive Monster",
   "year": "2022"
@@ -24140,6 +26680,10 @@
  "xbox-series__deathloop": {
   "studio": "Arkane Lyon",
   "year": "2022"
+ },
+ "xbox-series__devil-may-cry-5-special-edition": {
+  "studio": "Capcom",
+  "year": "2020"
  },
  "xbox-series__diablo-ii-resurrected": {
   "studio": "Vicarious Visions / Blizzard Entertainment",
@@ -24268,6 +26812,10 @@
  "xbox-series__grand-theft-auto-trilogy-definitive-edition": {
   "studio": "Grove Street Games",
   "year": "2021"
+ },
+ "xbox-series__grand-theft-auto-v": {
+  "studio": "Rockstar North",
+  "year": "2022"
  },
  "xbox-series__grid-legends": {
   "studio": "Codemasters",
@@ -24857,6 +27405,10 @@
   "studio": "Ubisoft Montreal",
   "year": "2006"
  },
+ "xbox__fatal-frame-ii-crimson-butterfly": {
+  "studio": "Tecmo",
+  "year": "2004"
+ },
  "xbox__forza-motorsport": {
   "studio": "Turn 10 Studios",
   "year": "2005"
@@ -25144,6 +27696,10 @@
  "xbox__robotech-battlecry": {
   "studio": "Vicious Cycle Software",
   "year": "2002"
+ },
+ "xbox__rollercoaster-tycoon": {
+  "studio": "Frontier Developments",
+  "year": "2003"
  },
  "xbox__second-sight": {
   "studio": "Free Radical Design",
@@ -25533,6 +28089,10 @@
  },
  "zx-spectrum__nether-earth": {
   "studio": "Really Software",
+  "year": "1987"
+ },
+ "zx-spectrum__out-run": {
+  "studio": "U.S. Gold",
   "year": "1987"
  },
  "zx-spectrum__pawn": {
