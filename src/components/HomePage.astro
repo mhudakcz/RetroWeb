@@ -11,6 +11,11 @@ const { locale = DEFAULT_LOCALE } = Astro.props as { locale?: Locale };
 const lp = (p: string) => navHref(locale, p);
 const groups = platformsByType();
 const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6);
+
+// Oddelovac radu po ceskem zvyku, ale vlastni misto toLocaleString: skript
+// u pocitadel musi cisla formatovat uplne stejne, jinak by se pri rozjezdu
+// animace zapis skokem zmenil. Nedelitelna mezera, aby cislo neslo zlomit.
+const cislo = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 ---
 
 <section class="hero scanlines hero-wide">
@@ -27,9 +32,9 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
       <a class="btn" href={lp('/hry')}>{t(locale, 'home.ctaGames')}</a>
     </div>
     <ul class="stats">
-      <li><span class="num pixel pocitadlo" data-cil={stats.platforms}>{stats.platforms}</span><span class="lbl">{t(locale, 'platforms.count')}</span></li>
-      <li><span class="num pixel pocitadlo" data-cil={stats.games}>{stats.games}</span><span class="lbl">{t(locale, 'games.count')}</span></li>
-      <li><span class="num pixel pocitadlo" data-cil={stats.gameImages}>{stats.gameImages}</span><span class="lbl">{t(locale, 'home.images')}</span></li>
+      <li><span class="num pixel pocitadlo" data-cil={stats.platforms}>{cislo(stats.platforms)}</span><span class="lbl">{t(locale, 'platforms.count')}</span></li>
+      <li><span class="num pixel pocitadlo" data-cil={stats.games}>{cislo(stats.games)}</span><span class="lbl">{t(locale, 'games.count')}</span></li>
+      <li><span class="num pixel pocitadlo" data-cil={stats.gameImages}>{cislo(stats.gameImages)}</span><span class="lbl">{t(locale, 'home.images')}</span></li>
     </ul>
   </div>
 </section>
@@ -168,6 +173,13 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
     var prvky = [].slice.call(document.querySelectorAll('.pocitadlo'));
     if (!prvky.length) return;
 
+    // Stejny zapis cisla jako v HTML (viz `cislo` nahore). toLocaleString sem
+    // nepatri — podle verze prohlizece vraci jednou nedelitelnou a jindy uzkou
+    // mezeru, takze by se zapis pri rozjezdu animace skokem zmenil.
+    function zapis(n) {
+      return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    }
+
     // Pri vypnutych animacich se necha hodnota, ktera uz v HTML je.
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
@@ -183,7 +195,7 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
         var p = Math.min(1, (t - zacatek) / doba);
         // zpomaleni na konci, at cislo "dosedne" misto aby seklo
         var e2 = 1 - Math.pow(1 - p, 3);
-        e.textContent = Math.round(cil * e2).toLocaleString('cs-CZ');
+        e.textContent = zapis(Math.round(cil * e2));
         if (p < 1) requestAnimationFrame(krok);
       }
       requestAnimationFrame(krok);
@@ -207,7 +219,7 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
     setTimeout(function () {
       prvky.forEach(function (e) {
         if (e.textContent === '0') {
-          e.textContent = Number(e.getAttribute('data-cil') || 0).toLocaleString('cs-CZ');
+          e.textContent = zapis(Number(e.getAttribute('data-cil') || 0));
         }
       });
     }, 2000);
@@ -445,6 +457,10 @@ const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6
   .num {
     text-shadow: 0 0 18px color-mix(in srgb, var(--accent-3) 55%, transparent);
     font-variant-numeric: tabular-nums;
+    /* Pixelovy font ma mezeru sirokou jako cislici, takze "7 499" se cetlo
+       jako dve cisla. Oddelovac radu ma byt asi tretina znaku — znat je, ale
+       cislo drzi pohromade. 1em = sirka cislice, mezera tedy 1em -> 0.3em. */
+    word-spacing: -0.7em;
   }
 
   /* Vyrazna scanline pres hero. Predchozi byla na hranici viditelnosti;
