@@ -11100,6 +11100,46 @@
               "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__goodboy-galaxy-ish-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": "https://www.goodboygalaxy.com/",
@@ -13455,11 +13495,6 @@
               "kind": "box"
             },
             {
-              "src": "/images/games/game-boy-advance/game-boy-advance__prince-of-persia-sands-of-time-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
               "src": "/images/games/game-boy-advance/game-boy-advance__prince-of-persia-sands-of-time-title.webp",
               "label": "Titulní obrazovka",
               "kind": "title"
@@ -14806,6 +14841,21 @@
               "src": "/images/games/game-boy-advance/game-boy-advance__bejeweled.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__bejeweled-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__bejeweled-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/game-boy-advance/game-boy-advance__bejeweled-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -15349,16 +15399,6 @@
               "src": "/images/games/game-boy-advance/game-boy-advance__need-for-speed-most-wanted.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/game-boy-advance/game-boy-advance__need-for-speed-most-wanted-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/game-boy-advance/game-boy-advance__need-for-speed-most-wanted-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -15794,26 +15834,6 @@
               "src": "/images/games/game-boy-advance/game-boy-advance__tom-clancy-s-splinter-cell.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/game-boy-advance/game-boy-advance__tom-clancy-s-splinter-cell-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/game-boy-advance/game-boy-advance__tom-clancy-s-splinter-cell-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/game-boy-advance/game-boy-advance__tom-clancy-s-splinter-cell-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/game-boy-advance/game-boy-advance__tom-clancy-s-splinter-cell-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -19449,6 +19469,41 @@
               "kind": "snap"
             },
             {
+              "src": "/images/games/nds/nds__dementium-ii-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__dementium-ii-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__dementium-ii-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__dementium-ii-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__dementium-ii-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__dementium-ii-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__dementium-ii-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
               "src": "/images/games/nds/nds__dementium-ii-title.webp",
               "label": "Titulní obrazovka",
               "kind": "title"
@@ -20168,6 +20223,46 @@
               "src": "/images/games/nds/nds__call-of-duty-black-ops.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-black-ops-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -20225,6 +20320,41 @@
             },
             {
               "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-world-at-war-snap8.jpg",
               "label": "Ze hry",
               "kind": "snap"
             }
@@ -21459,6 +21589,16 @@
               "label": "Ze hry",
               "kind": "snap",
               "full": "/images/games/nds/nds__rayman-raving-rabbids-snap4@big.webp"
+            },
+            {
+              "src": "/images/games/nds/nds__rayman-raving-rabbids-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__rayman-raving-rabbids-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -21557,6 +21697,46 @@
               "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/nds/nds__call-of-duty-modern-warfare-2-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -23817,6 +23997,31 @@
               "src": "/images/games/3ds/3ds__gunman-clive.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/3ds/3ds__gunman-clive-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__gunman-clive-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__gunman-clive-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__gunman-clive-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__gunman-clive-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -25027,6 +25232,31 @@
               "src": "/images/games/3ds/3ds__mighty-gunvolt.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/3ds/3ds__mighty-gunvolt-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__mighty-gunvolt-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__mighty-gunvolt-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__mighty-gunvolt-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__mighty-gunvolt-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -25708,6 +25938,31 @@
               "src": "/images/games/3ds/3ds__batman-arkham-origins-blackgate.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/3ds/3ds__batman-arkham-origins-blackgate-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__batman-arkham-origins-blackgate-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__batman-arkham-origins-blackgate-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__batman-arkham-origins-blackgate-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__batman-arkham-origins-blackgate-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -25735,6 +25990,36 @@
               "src": "/images/games/3ds/3ds__blaster-master-zero.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/3ds/3ds__blaster-master-zero-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__blaster-master-zero-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__blaster-master-zero-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__blaster-master-zero-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__blaster-master-zero-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__blaster-master-zero-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -26443,6 +26728,16 @@
               "label": "Ze hry",
               "kind": "snap",
               "full": "/images/games/3ds/3ds__rayman-origins-snap4@big.webp"
+            },
+            {
+              "src": "/images/games/3ds/3ds__rayman-origins-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/3ds/3ds__rayman-origins-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -61691,6 +61986,36 @@
               "src": "/images/games/psp/psp__tomb-raider-anniversary.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/psp/psp__tomb-raider-anniversary-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/psp/psp__tomb-raider-anniversary-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/psp/psp__tomb-raider-anniversary-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/psp/psp__tomb-raider-anniversary-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/psp/psp__tomb-raider-anniversary-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/psp/psp__tomb-raider-anniversary-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -68025,30 +68350,6 @@
               "src": "/images/games/ps-vita/ps-vita__flower.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps-vita/ps-vita__flower-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps-vita/ps-vita__flower-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps-vita/ps-vita__flower-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps-vita/ps-vita__flower-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/ps-vita/ps-vita__flower-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps-vita/ps-vita__flower-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/ps-vita/ps-vita__flower-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps-vita/ps-vita__flower-snap4@big.webp"
             }
           ],
           "link": null,
@@ -93302,6 +93603,11 @@
               "kind": "snap"
             },
             {
+              "src": "/images/games/ps2/ps2__hitman-blood-money-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
               "src": "/images/games/ps2/ps2__hitman-blood-money-snap5.webp",
               "label": "Ze hry",
               "kind": "snap"
@@ -93439,6 +93745,11 @@
             },
             {
               "src": "/images/games/ps2/ps2__just-cause-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__just-cause-snap3.jpg",
               "label": "Ze hry",
               "kind": "snap"
             },
@@ -95517,6 +95828,41 @@
               "src": "/images/games/ps2/ps2__tomb-raider-legend-snap.webp",
               "label": "Ze hry",
               "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__tomb-raider-legend-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -95986,6 +96332,26 @@
               "label": "Ze hry",
               "kind": "snap",
               "full": "/images/games/ps2/ps2__half-life-snap4@big.webp"
+            },
+            {
+              "src": "/images/games/ps2/ps2__half-life-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__half-life-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__half-life-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/ps2/ps2__half-life-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -96046,17 +96412,6 @@
               "src": "/images/games/ps2/ps2__mafia.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps2/ps2__mafia-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps2/ps2__mafia-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps2/ps2__mafia-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -96111,17 +96466,6 @@
               "src": "/images/games/ps2/ps2__star-wars-battlefront-ii.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps2/ps2__star-wars-battlefront-ii-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps2/ps2__star-wars-battlefront-ii-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps2/ps2__star-wars-battlefront-ii-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -96240,22 +96584,6 @@
               "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -96283,26 +96611,6 @@
               "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-chaos-theory.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-chaos-theory-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-chaos-theory-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-chaos-theory-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/ps2/ps2__tom-clancy-s-splinter-cell-chaos-theory-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -99809,11 +100117,6 @@
               "src": "/images/games/gamecube/gamecube__resident-evil-2.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/gamecube/gamecube__resident-evil-2-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             },
             {
               "src": "/images/games/gamecube/gamecube__resident-evil-2-title.webp",
@@ -104604,6 +104907,46 @@
               "src": "/images/games/wii/wii__call-of-duty-black-ops.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-black-ops-snap8.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -104650,6 +104993,26 @@
             },
             {
               "src": "/images/games/wii/wii__call-of-duty-world-at-war-snap4.webp",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-world-at-war-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-world-at-war-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-world-at-war-snap7.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__call-of-duty-world-at-war-snap8.jpg",
               "label": "Ze hry",
               "kind": "snap"
             }
@@ -104796,6 +105159,21 @@
               "label": "Ze hry",
               "kind": "snap",
               "full": "/images/games/wii/wii__driver-parallel-lines-snap2@big.webp"
+            },
+            {
+              "src": "/images/games/wii/wii__driver-parallel-lines-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__driver-parallel-lines-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__driver-parallel-lines-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -105311,6 +105689,36 @@
               "src": "/images/games/wii/wii__tomb-raider-anniversary.webp",
               "label": "Obal",
               "kind": "box"
+            },
+            {
+              "src": "/images/games/wii/wii__tomb-raider-anniversary-snap.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__tomb-raider-anniversary-snap2.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__tomb-raider-anniversary-snap3.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__tomb-raider-anniversary-snap4.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__tomb-raider-anniversary-snap5.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
+            },
+            {
+              "src": "/images/games/wii/wii__tomb-raider-anniversary-snap6.jpg",
+              "label": "Ze hry",
+              "kind": "snap"
             }
           ],
           "link": null,
@@ -105715,11 +106123,6 @@
               "src": "/images/games/wii/wii__need-for-speed-hot-pursuit.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/wii/wii__need-for-speed-hot-pursuit-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -110192,30 +110595,6 @@
               "src": "/images/games/wii-u/wii-u__assassin-s-creed-iii.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap@big.webp"
-            },
-            {
-              "src": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/wii-u/wii-u__assassin-s-creed-iii-snap4@big.webp"
             }
           ],
           "link": null,
@@ -118579,21 +118958,6 @@
               "src": "/images/games/xbox/xbox__rollercoaster-tycoon.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/xbox/xbox__rollercoaster-tycoon-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/xbox/xbox__rollercoaster-tycoon-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
-            },
-            {
-              "src": "/images/games/xbox/xbox__rollercoaster-tycoon-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -131783,60 +132147,6 @@
               "src": "/images/games/xbox-360/xbox-360__ikaruga.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__ikaruga-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__ikaruga-snap9@big.webp"
             }
           ],
           "link": null,
@@ -131891,60 +132201,6 @@
               "src": "/images/games/xbox-360/xbox-360__radiant-silvergun.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__radiant-silvergun-snap9@big.webp"
             }
           ],
           "link": null,
@@ -131972,54 +132228,6 @@
               "src": "/images/games/xbox-360/xbox-360__battlefield-4.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__battlefield-4-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__battlefield-4-snap8@big.webp"
             }
           ],
           "link": null,
@@ -132709,11 +132917,6 @@
               "src": "/images/games/xbox-360/xbox-360__dragon-age-ii.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__dragon-age-ii-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -132741,12 +132944,6 @@
               "src": "/images/games/xbox-360/xbox-360__dragon-age-inquisition.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/xbox-360/xbox-360__dragon-age-inquisition-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/xbox-360/xbox-360__dragon-age-inquisition-snap@big.webp"
             }
           ],
           "link": null,
@@ -144805,30 +145002,6 @@
               "src": "/images/games/ps3/ps3__battlefield-4.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps3/ps3__battlefield-4-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__battlefield-4-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__battlefield-4-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__battlefield-4-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__battlefield-4-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__battlefield-4-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__battlefield-4-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__battlefield-4-snap4@big.webp"
             }
           ],
           "link": null,
@@ -145027,30 +145200,6 @@
               "src": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__ultimate-marvel-vs-capcom-3-snap4@big.webp"
             }
           ],
           "link": null,
@@ -145237,30 +145386,6 @@
               "src": "/images/games/ps3/ps3__dragon-age-ii.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-ii-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-ii-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-ii-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-ii-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-ii-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-ii-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-ii-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-ii-snap4@big.webp"
             }
           ],
           "link": null,
@@ -145288,30 +145413,6 @@
               "src": "/images/games/ps3/ps3__dragon-age-inquisition.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-inquisition-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-inquisition-snap@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-inquisition-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-inquisition-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-inquisition-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-inquisition-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/ps3/ps3__dragon-age-inquisition-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/ps3/ps3__dragon-age-inquisition-snap4@big.webp"
             }
           ],
           "link": null,
@@ -188105,30 +188206,6 @@
               "src": "/images/games/switch/switch__diablo-ii-resurrected.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/switch/switch__diablo-ii-resurrected-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__diablo-ii-resurrected-snap@big.webp"
-            },
-            {
-              "src": "/images/games/switch/switch__diablo-ii-resurrected-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__diablo-ii-resurrected-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/switch/switch__diablo-ii-resurrected-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__diablo-ii-resurrected-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/switch/switch__diablo-ii-resurrected-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__diablo-ii-resurrected-snap4@big.webp"
             }
           ],
           "link": null,
@@ -188156,30 +188233,6 @@
               "src": "/images/games/switch/switch__dragon-quest-builders.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/switch/switch__dragon-quest-builders-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__dragon-quest-builders-snap@big.webp"
-            },
-            {
-              "src": "/images/games/switch/switch__dragon-quest-builders-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__dragon-quest-builders-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/switch/switch__dragon-quest-builders-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__dragon-quest-builders-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/switch/switch__dragon-quest-builders-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/switch/switch__dragon-quest-builders-snap4@big.webp"
             }
           ],
           "link": null,
@@ -281007,60 +281060,6 @@
               "src": "/images/games/pc-modern/pc-modern__arx-fatalis.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__arx-fatalis-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__arx-fatalis-snap9@big.webp"
             }
           ],
           "link": null,
@@ -281403,60 +281402,6 @@
               "src": "/images/games/pc-modern/pc-modern__metro-2033.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__metro-2033-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__metro-2033-snap9@big.webp"
             }
           ],
           "link": null,
@@ -281994,30 +281939,6 @@
               "src": "/images/games/pc-modern/pc-modern__overwatch.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__overwatch-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__overwatch-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__overwatch-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__overwatch-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__overwatch-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__overwatch-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__overwatch-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__overwatch-snap4@big.webp"
             }
           ],
           "link": null,
@@ -282439,60 +282360,6 @@
               "src": "/images/games/pc-modern/pc-modern__resident-evil-4.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__resident-evil-4-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__resident-evil-4-snap9@big.webp"
             }
           ],
           "link": null,
@@ -283258,60 +283125,6 @@
               "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-snap9@big.webp"
             }
           ],
           "link": null,
@@ -283339,60 +283152,6 @@
               "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-battlefront-ii-snap9@big.webp"
             }
           ],
           "link": null,
@@ -283420,60 +283179,6 @@
               "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__star-wars-jedi-knight-ii-jedi-outcast-snap9@big.webp"
             }
           ],
           "link": null,
@@ -284872,60 +284577,6 @@
               "src": "/images/games/pc-modern/pc-modern__yakuza-0.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap2@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap3.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap3@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap4.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap4@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap5.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap5@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap6.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap6@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap7.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap7@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap8.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap8@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__yakuza-0-snap9.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__yakuza-0-snap9@big.webp"
             }
           ],
           "link": null,
@@ -285028,17 +284679,6 @@
               "src": "/images/games/pc-modern/pc-modern__cave-story.webp",
               "label": "Obal",
               "kind": "box"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__cave-story-snap.webp",
-              "label": "Ze hry",
-              "kind": "snap",
-              "full": "/images/games/pc-modern/pc-modern__cave-story-snap@big.webp"
-            },
-            {
-              "src": "/images/games/pc-modern/pc-modern__cave-story-snap2.webp",
-              "label": "Ze hry",
-              "kind": "snap"
             }
           ],
           "link": null,
@@ -319501,8 +319141,14 @@
           "teaser": "Dva displeje Nintenda DS musely na dotykový telefon do jednoho okna.",
           "detail": null,
           "article": "Ghost Trick: Phantom Detective z roku 2010 postavil Capcom na dvou displejích Nintenda DS: na spodním dotykovém hráč jako duch přesouval předměty a měnil běh událostí, zatímco horní obrazovka ukazovala scénu jako celek a telefonáty, které příběh posouvaly dál. Tahle práce se dvěma obrazovkami zároveň byla jedním z důvodů, proč hra na DS působila tak originálně – hráč sledoval dvě roviny dění naráz, aniž by musel mezi nimi cokoliv přepínat ručně.\n\nV roce 2012 vyšla hra i na iOS, kam ji Capcom musel přenést na telefon s jediným dotykovým displejem. Řešení dvou obrazovek DS nahradilo přepínání mezi pohledem na scénu a detailem telefonátu přímo na jedné ploše, ovládané prstem místo stylusu – hráč si musel zvyknout na jiný rytmus přepínání kontextu, než jaký nabízela dvouobrazovková konzole. Grafika dostala vyšší rozlišení pro displeje tehdejších telefonů a ovládací prvky byly zvětšeny a upraveny pro dotyk prstem, protože přesnost stylusu, jaký měl DS, telefon nenabízel. Výsledkem je verze, která zachovává stejný příběh i hádanky, ale hraje se s jiným rytmem přepínání mezi pohledy, než jaký znají hráči duálního displeje DS.\n\nDrobné jsou i úpravy interpunkce a rozvržení textu tak, aby se vešel na menší, ale ostřejší obrazovky telefonů oproti staršímu displeji Nintenda DS.\n\n**Proč hrát:** Mobilní verze je vhodná pro hráče, kteří chtějí Ghost Trick vyzkoušet na telefonu, jaký už mají po ruce, a zajímavá i pro ty, koho zajímá, jak se dvouobrazovkový design DS dá přepracovat na jediný dotykový displej beze ztráty čitelnosti hádanek.\n\nOvládání dotykem prstu navíc znamenalo přepracovat i drobné animace přesouvání předmětů, aby zůstaly čitelné i bez přesnosti, jakou nabízel stylus na menším displeji Nintenda DS. Capcom si dal záležet i na tom, aby texty zůstaly dobře čitelné na menších telefonních displejích tehdejší generace, což si vyžádalo úpravy velikosti písma i rozestupů.",
-          "image": null,
-          "gallery": [],
+          "image": "/images/games/mobil/mobil__ghost-trick-phantom-detective.jpg",
+          "gallery": [
+            {
+              "src": "/images/games/mobil/mobil__ghost-trick-phantom-detective.jpg",
+              "label": "Obal",
+              "kind": "box"
+            }
+          ],
           "link": null,
           "playUrl": null,
           "czUrl": null,
@@ -320248,8 +319894,14 @@
           "teaser": "Stavby z lepkavých kuliček, které se na dotykovém displeji prostě hrají samy.",
           "detail": null,
           "article": "World of Goo je fyzikální logická hra, ve které z lepkavých kuliček stavíte mosty a věže, aby se zbylé kuličky dostaly do trubky, která je nasaje. Každý level je malá inženýrská úloha: konstrukce se kymácí, ohýbá a hroutí podle věrohodné fyziky, a právě proto je radost sledovat, jak něco, co vypadá nestabilně, nakonec drží. Hru vytvořili dva lidé pod značkou 2D Boy a díky temnému humoru, ručně kreslené grafice a hudbě se stala jednou z nejuznávanějších nezávislých her své doby. Postupně se prosadila na řadě platforem, ale právě telefon a tablet jí dávají nový rozměr.\n\nMobilní verze přišla v roce 2010 a hlavní rozdíl je v ovládání. Na počítači se kuličky přenášejí kurzorem myši a Wii používá ukazování ovladačem, kdežto na dotykovém displeji je kuličku možné chytit prstem a položit přesně tam, kam chcete. Ovládání je intuitivní a pro hru, která je celá o manipulaci s předměty, vlastně jako stvořené. Prst má zároveň svou daň, protože zakrývá část obrazovky právě v místě, kde stavíte, takže nejpřesnější umisťování je občas těžší než s kurzorem.\n\nDruhá změna je styl hraní. Úrovně jsou krátké a uzavřené, takže se skvěle zvládají v tramvaji, v čekárně nebo před spaním, a nevadí, že hra vyžaduje přemýšlení, protože ji kdykoli odložíte a vrátíte se k ní. Menší obrazovka telefonu znamená menší kuličky i konstrukce, na tabletu je to příjemnější, ale i telefon hru unese. Zkušenost je tak osobnější a méně pohlcující než u domácích verzí, kde lépe vynikne zpracování výtvarné stránky a hudby, zato je vždy po ruce a nic nepotřebuje, než pár minut klidu. Dotek navíc hře dodává pocit hravého kutění, jako když stavíte z kostek.\n\n**Proč hrát:** Hodí se těm, kdo chtějí chytrou hru do kapsy a nechtějí zápolit s virtuálním ovladačem, protože tady se vše dělá jednoduše prstem. Je to také nejsnazší způsob, jak World of Goo vyzkoušet, aniž byste potřebovali počítač nebo konzoli.",
-          "image": null,
-          "gallery": [],
+          "image": "/images/games/mobil/mobil__world-of-goo.jpg",
+          "gallery": [
+            {
+              "src": "/images/games/mobil/mobil__world-of-goo.jpg",
+              "label": "Obal",
+              "kind": "box"
+            }
+          ],
           "link": null,
           "playUrl": null,
           "czUrl": null,
@@ -321751,6 +321403,6 @@
     "withTeaser": 7499,
     "withArticle": 7401,
     "platformImages": 77,
-    "gameImages": 7238
+    "gameImages": 7240
   }
 }
