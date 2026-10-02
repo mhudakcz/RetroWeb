@@ -1386,19 +1386,31 @@ def fetch_games_nintendo(only=None):
 
 
 def _steam_screenshots(appid, limit=MAX_SNIMKU):
-    """Vrátí URL prvních N screenshotů dané hry ze Steamu (veřejné appdetails API)."""
-    url = f"https://store.steampowered.com/api/appdetails?appids={appid}&filters=screenshots"
+    """Vrátí (URL prvních N screenshotů, rok vydání na Steamu).
+
+    Rok je potreba kvuli remakum: Steam vede pod stejnym nazvem novou verzi,
+    takze GameCube "Resident Evil 2" dostal snimky z remaku z roku 2019 a PS2
+    "Mafia" z Definitive Edition. Rok vydani je jediny udaj, podle ktereho se
+    to pozna — nazev je totozny. Kdyz ho Steam neuvede, vraci se None a straz
+    se neuplatni."""
+    url = ("https://store.steampowered.com/api/appdetails?appids=" + str(appid) +
+           "&filters=screenshots,release_date")
     try:
         data = json.loads(http_get(url))
-        shots = data[str(appid)]["data"]["screenshots"]
+        blok = data[str(appid)]["data"]
+        shots = blok["screenshots"]
     except Exception:  # noqa
-        return []
+        return [], None
+    rok = None
+    m = P.re.search(r"\d{4}", str((blok.get("release_date") or {}).get("date") or ""))
+    if m:
+        rok = int(m.group())
     out = []
     for sh in shots[:limit]:
         src = sh.get("path_full") or sh.get("path_thumbnail")
         if src:
             out.append(src)
-    return out
+    return out, rok
 
 
 # ---- GOG (bez API klice) ----
@@ -1741,10 +1753,20 @@ def fetch_games_steam_shots(only=None):
                 print(f"  [-] {g['name']}")
                 continue
             appid, title = hit
-            shots = _steam_screenshots(appid)
+            shots, rok_steam = _steam_screenshots(appid)
             if not shots:
                 print(f"  [-] {g['name']} (bez screenshotu)")
                 continue
+            # Remake pod stejnym nazvem: kdyz Steam vydal titul o roky pozdeji
+            # nez vysla nase verze, je to jina hra. GameCube "Resident Evil 2"
+            # (2003) takhle dostal snimky z remaku z roku 2019 a PS2 "Mafia"
+            # (2002) z Definitive Edition (2020). U prubeznych platforem, kde
+            # je nase verze prave ta steamovska, se straz neuplatnuje.
+            if rok_steam and not prubezna:
+                m = P.re.search(r"\d{4}", str(g.get("year") or ""))
+                if m and rok_steam - int(m.group()) > 3:
+                    print(f"  [x] {g['name']}: Steam vede az verzi z {rok_steam}")
+                    continue
             # Steam vraci snimky vzdy od zacatku. Kdyz uz hra ma -snap a -snap2,
             # zacinaji volne pozice u -snap3 a bez tohohle posunu by se tam ulozily
             # TYTEZ dva snimky znovu — dedupe je pak zase smazal, takze cela davka
