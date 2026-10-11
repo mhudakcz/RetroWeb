@@ -1,0 +1,64 @@
+---
+import GameCard from './GameCard.astro';
+import { getZanr } from '../lib/zanry';
+import { mdBlock } from '../lib/data';
+import { t, navHref, DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+
+interface Props { slug: string; locale?: Locale }
+const { slug, locale = DEFAULT_LOCALE } = Astro.props as Props;
+const z = getZanr(slug, locale)!;
+
+// Kolik her se v epose ukaze. Zbytek je dostupny pres vypis her — stranka ma
+// zanr predstavit, ne vysypat vsech 1266 RPG.
+const NA_EPOCHU = 12;
+---
+
+<section class="container head">
+  <p class="eyebrow">{t(locale, 'genres.eyebrow')}</p>
+  <h1>{z.name}</h1>
+  <p class="muted lead">{z.pocet} {t(locale, 'genre.games')}</p>
+  {z.intro && <div class="prose intro" set:html={mdBlock(z.intro)} />}
+
+  <nav class="osa" aria-label={t(locale, 'genre.timeline')}>
+    {z.epochy.map((e) => (
+      <a class="chip" href={`#${e.klic}`}>{t(locale, `genre.era.${e.klic}`)} <span class="muted">({e.hry.length})</span></a>
+    ))}
+  </nav>
+</section>
+
+{z.epochy.map((e) => (
+  <section class="section epocha" id={e.klic}>
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="sec-title">{t(locale, `genre.era.${e.klic}`)}</h2>
+        <span class="muted pocet">{e.hry.length} {t(locale, 'genre.games')}</span>
+      </div>
+      {e.text && <div class="prose komentar" set:html={mdBlock(e.text)} />}
+      <div class="grid grid-games">
+        {e.hry.slice(0, NA_EPOCHU).map((g) => (
+          <GameCard game={g} platform={g.platform} showPlatform locale={locale} />
+        ))}
+      </div>
+    </div>
+  </section>
+))}
+
+<section class="container vic">
+  <a class="btn" href={navHref(locale, '/hry')}>{t(locale, 'genre.more')}</a>
+</section>
+
+<style>
+  .head { padding-block: 48px 0; }
+  .head h1 { font-size: clamp(2rem, 5vw, 3rem); margin-block: 8px 10px; }
+  .lead { font-size: 1.05rem; }
+  .intro { margin-top: 18px; max-width: 70ch; }
+  .osa { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+  .osa .chip { text-decoration: none; font-size: 0.8rem; font-weight: 600; padding: 0.55em 0.85em; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); transition: all 0.15s ease; }
+  .osa .chip:hover { color: var(--text); border-color: var(--accent); }
+  .epocha { padding-top: 34px; scroll-margin-top: 80px; }
+  .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+  .komentar { max-width: 70ch; margin-bottom: 22px; }
+  .pocet { font-size: 0.85rem; white-space: nowrap; }
+  .vic { padding-block: 10px 60px; }
+</style>

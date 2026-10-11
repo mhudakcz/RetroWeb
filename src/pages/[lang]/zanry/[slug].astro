@@ -1,0 +1,19 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ZanrDetail from '../../../components/ZanrDetail.astro';
+import { zanry, getZanr } from '../../../lib/zanry';
+import { BUILD_LOCALES } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  return BUILD_LOCALES.flatMap((lang) =>
+    zanry(lang).map((z) => ({ params: { lang, slug: z.slug } })),
+  );
+}
+const locale = Astro.params.lang as Locale;
+const z = getZanr(Astro.params.slug!, locale)!;
+---
+
+<Base title={z.name} description={`${z.name} — ${z.pocet} games in the RetroWeb catalog, from the first titles to today.`} locale={locale} localized>
+  <ZanrDetail slug={Astro.params.slug!} locale={locale} />
+</Base>

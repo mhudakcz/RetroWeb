@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ZanryIndex from '../../../components/ZanryIndex.astro';
+import { zanry } from '../../../lib/zanry';
+import { BUILD_LOCALES, t } from '../../../lib/i18n';
+import type { Locale } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  return BUILD_LOCALES.map((lang) => ({ params: { lang } }));
+}
+const locale = Astro.params.lang as Locale;
+---
+
+<Base title={t(locale, 'nav.genres')} description={`${zanry(locale).length} genres from the first attempts to today — RPGs, shooters, strategy, simulations, puzzle, racing and sports.`} locale={locale} localized>
+  <ZanryIndex locale={locale} />
+</Base>

@@ -1,0 +1,127 @@
+import zanryRaw from '../data/zanry.json';
+import zanryTextRaw from '../data/zanry_text.json';
+import { localeData, type Game, type Platform } from './data';
+import { DEFAULT_LOCALE } from './i18n';
+import type { Locale } from './i18n';
+
+/**
+ * Zanrove rozcestniky — "co si zahrat" po zanrech, obdoba stranek platforem.
+ *
+ * Zanr se nepocita ze stejnych kategorii jako filtr ve vypisu her (GENRE_CATS).
+ * Ten ma sirsi kose, aby se filtrem dalo projit cely katalog; rozcestnik chce
+ * naopak uzkou definici, aby na strance FPS nebyly 2D shmupy a na strance
+ * simulatoru fotbalove manazery.
+ *
+ * Hry se radi do epoch, aby stranka ukazala vyvoj zanru od prvnich titulu
+ * po dnesek — kvuli tomu rozcestniky vznikly.
+ */
+
+export type EraKlic = 'pocatky' | 'osmibit' | 'trirozmer' | 'hd' | 'dnes';
+
+/** Hranice epoch. Posledni je otevrena. */
+export const ERY: { klic: EraKlic; od: number; do: number }[] = [
+  { klic: 'pocatky', od: 0, do: 1985 },
+  { klic: 'osmibit', od: 1986, do: 1994 },
+  { klic: 'trirozmer', od: 1995, do: 2004 },
+  { klic: 'hd', od: 2005, do: 2014 },
+  { klic: 'dnes', od: 2015, do: 9999 },
+];
+
+type Definice = {
+  slug: string;
+  name: Record<string, string>;
+  kratce?: Record<string, string>;
+  match: string;
+  exclude: string;
+};
+
+const definice = zanryRaw as Definice[];
+const texty = zanryTextRaw as Record<
+  string,
+  { intro?: Record<string, string>; ery?: Record<string, Record<string, string>> }
+>;
+
+export type HraVZanru = Game & { platform: Platform; rok: number | null };
+
+export type Epocha = {
+  klic: EraKlic;
+  /** vsechny hry epochy, serazene od nejstarsi */
+  hry: HraVZanru[];
+  /** komentar k epose v danem jazyce, kdyz uz je napsany */
+  text: string | null;
+};
+
+export type Zanr = {
+  slug: string;
+  name: string;
+  /** kratky nazev do dlazdic a drobeckove navigace (FPS misto celeho nazvu) */
+  kratce: string;
+  intro: string | null;
+  pocet: number;
+  epochy: Epocha[];
+  /** par titulu na dlazdici v rozcestniku */
+  ukazka: HraVZanru[];
+};
+
+const rok = (g: Game): number | null => {
+  const m = /\d{4}/.exec(String(g.year ?? ''));
+  return m ? Number(m[0]) : null;
+};
+
+/** Hra se da na rozcestnik jen kdyz ma obal — dlazdice bez obrazku vypada jako chyba. */
+const maObal = (g: Game) => Boolean(g.image);
+
+const cache = new Map<string, Zanr[]>();
+
+export function zanry(locale: Locale = DEFAULT_LOCALE): Zanr[] {
+  const hotovo = cache.get(locale);
+  if (hotovo) return hotovo;
+
+  const { allGames } = localeData(locale);
+  const out: Zanr[] = definice.map((def) => {
+    const rx = new RegExp(def.match, 'i');
+    const ex = def.exclude ? new RegExp(def.exclude, 'i') : null;
+
+    const sedi = allGames
+      .filter((g) => {
+        const z = g.genre ?? '';
+        return rx.test(z) && !(ex && ex.test(z));
+      })
+      .map((g) => ({ ...g, rok: rok(g) }) as HraVZanru);
+
+    const epochy: Epocha[] = ERY.map(({ klic, od, do: az }) => ({
+      klic,
+      hry: sedi
+        .filter((g) => g.rok !== null && g.rok >= od && g.rok <= az)
+        .sort((a, b) => (a.rok! - b.rok!) || a.name.localeCompare(b.name)),
+      text: texty[def.slug]?.ery?.[klic]?.[locale] ?? null,
+    })).filter((e) => e.hry.length > 0);
+
+    // Na dlazdici jdou tituly s obalem rozprostrene pres epochy, aby uz
+    // z rozcestniku bylo videt, ze zanr nekonci u retra.
+    const ukazka: HraVZanru[] = [];
+    for (const e of epochy) {
+      const s = e.hry.find((g) => maObal(g) && !ukazka.includes(g));
+      if (s) ukazka.push(s);
+    }
+
+    return {
+      slug: def.slug,
+      name: def.name[locale] ?? def.name[DEFAULT_LOCALE],
+      kratce: def.kratce?.[locale] ?? def.name[locale] ?? def.name[DEFAULT_LOCALE],
+      intro: texty[def.slug]?.intro?.[locale] ?? null,
+      pocet: sedi.length,
+      epochy,
+      ukazka: ukazka.slice(0, 4),
+    };
+  });
+
+  cache.set(locale, out);
+  return out;
+}
+
+export function getZanr(slug: string, locale: Locale = DEFAULT_LOCALE): Zanr | undefined {
+  return zanry(locale).find((z) => z.slug === slug);
+}
+
+export const zanrSlugy = definice.map((d) => d.slug);
