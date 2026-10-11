@@ -39,6 +39,11 @@ const cislo = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   </div>
 </section>
 
+<!-- Pozadi pod hero. Lezi pod obsahem cele stranky, ale hero ma vlastni
+     neprusvitne pozadi, takze je videt az od mista, kde hero konci. -->
+<div class="pozadi-mrizka" aria-hidden="true"></div>
+<div class="obzor" aria-hidden="true"></div>
+
 <nav class="jump" aria-label={t(locale, 'home.jump')}>
   <span class="fade fade-l" aria-hidden="true"></span>
   <span class="fade fade-r" aria-hidden="true"></span>
@@ -366,6 +371,58 @@ const cislo = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   .lead { font-size: 1.12rem; max-width: 620px; }
   .lead strong { color: var(--text); }
   .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+  /* --- pozadi pod hero -------------------------------------------------
+     Pod hero byla plocha tmava plocha. Mrizka pripomina rastr na obrazovce
+     a velmi pomalu se posouva o jedno oko, takze stranka zije, ale nic to
+     necte pres ni hur. Je fixed a pod obsahem; hero ji prekryva vlastnim
+     pozadim, takze zacina presne tam, kde hero konci. */
+  .pozadi-mrizka {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      repeating-linear-gradient(90deg,
+        color-mix(in srgb, var(--accent) 22%, transparent) 0 1px, transparent 1px 44px),
+      repeating-linear-gradient(0deg,
+        color-mix(in srgb, var(--accent) 22%, transparent) 0 1px, transparent 1px 44px);
+    opacity: 0.16;
+    /* Nahore a dole se vytraci, aby mrizka nikde nezacinala hranou. */
+    mask-image: radial-gradient(130% 90% at 50% 40%, #000 35%, transparent 100%);
+    -webkit-mask-image: radial-gradient(130% 90% at 50% 40%, #000 35%, transparent 100%);
+    animation: mrizka-plout 26s linear infinite;
+  }
+  :root[data-theme='light'] .pozadi-mrizka { opacity: 0.1; }
+
+  @keyframes mrizka-plout {
+    from { background-position: 0 0, 0 0; }
+    to { background-position: 44px 44px, 44px 44px; }
+  }
+
+  /* Obzor: tenky pruh svetla v miste, kde hero konci. Stena obalu se tim
+     nad obsahem rozplyne misto aby sekla. */
+  .obzor {
+    position: relative;
+    z-index: 1;
+    height: 1px;
+    margin-top: -1px;
+    background: linear-gradient(90deg,
+      transparent 0%,
+      color-mix(in srgb, var(--accent) 45%, transparent) 22%,
+      color-mix(in srgb, var(--accent-3) 55%, transparent) 50%,
+      color-mix(in srgb, var(--accent-2) 45%, transparent) 78%,
+      transparent 100%);
+  }
+  .obzor::after {
+    content: '';
+    position: absolute;
+    inset: -60px 0 auto 0;
+    height: 140px;
+    background: radial-gradient(55% 100% at 50% 0%,
+      color-mix(in srgb, var(--accent-3) 28%, transparent), transparent 72%);
+    pointer-events: none;
+  }
+
   .stats { display: flex; gap: 38px; margin-top: 44px; flex-wrap: wrap; }
   .stats li { display: flex; flex-direction: column; gap: 4px; }
   .num { font-size: 1.5rem; color: var(--accent-3); }
@@ -476,6 +533,20 @@ const cislo = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
     opacity: 0.55;
     animation: scan-hero 6s linear infinite;
   }
+  /* Ve svetlem rezimu kreslí tytez pruhy tmavou na svetlou, takze maji
+     mnohem vetsi kontrast nez na tmave a prouzkuji primo pres text uvodniho
+     odstavce. Jsou proto slabsi a tenci — rastr je porad znat, ale cte se
+     pres nej. */
+  :root[data-theme='light'] .hero.scanlines::after {
+    background-image: repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.16) 0px,
+      rgba(0, 0, 0, 0.16) 1px,
+      transparent 1px,
+      transparent 5px
+    );
+    opacity: 0.3;
+  }
   @keyframes scan-hero {
     from { background-position-y: 0; }
     to   { background-position-y: 4px; }
@@ -520,6 +591,7 @@ const cislo = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
     .eyebrow,
     .hero.scanlines::after,
     .hero::before,
+    .pozadi-mrizka,
     .cta .btn-primary {
       animation: none !important;
     }
@@ -776,6 +848,16 @@ const cislo = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
       transparent 0%, #000 12%, #000 86%, transparent 100%);
     mask-image: linear-gradient(180deg,
       transparent 0%, #000 12%, #000 86%, transparent 100%);
+  }
+  /* Svetly rezim: text je tmavy na svetlem, takze ho prosvitajici obaly rusi
+     vic nez v tmavem. Zavoj proto drzi plnou kryci silu dal doprava. */
+  :root[data-theme='light'] .hero-zavoj {
+    background: linear-gradient(90deg,
+      var(--bg) 0%,
+      var(--bg) 72%,
+      color-mix(in srgb, var(--bg) 92%, transparent) 84%,
+      color-mix(in srgb, var(--bg) 62%, transparent) 93%,
+      transparent 100%);
   }
   /* --- konec hero varianty --- */
 

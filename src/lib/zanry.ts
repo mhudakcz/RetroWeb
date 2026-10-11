@@ -45,7 +45,7 @@ export type HraVZanru = Game & { platform: Platform; rok: number | null };
 
 export type Epocha = {
   klic: EraKlic;
-  /** vsechny hry epochy, serazene od nejstarsi */
+  /** vsechny hry epochy, serazene od nejnovejsi */
   hry: HraVZanru[];
   /** komentar k epose v danem jazyce, kdyz uz je napsany */
   text: string | null;
@@ -68,6 +68,16 @@ const rok = (g: Game): number | null => {
   return m ? Number(m[0]) : null;
 };
 
+/**
+ * Zanr hry se porovnava bez diakritiky.
+ *
+ * Podklady ji nepisou dusledne — vedle "Závodní" je v katalogu "Zavodni"
+ * a vedle "Plošinovka" i "Plosinovka". Dokud se porovnavalo primo, propadalo
+ * tim 106 her, nejvic zavodnich. Vzory v zanry.json jsou proto psane bez
+ * diakritiky a skladaji se obe strany.
+ */
+const slozit = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+
 /** Hra se da na rozcestnik jen kdyz ma obal — dlazdice bez obrazku vypada jako chyba. */
 const maObal = (g: Game) => Boolean(g.image);
 
@@ -84,24 +94,31 @@ export function zanry(locale: Locale = DEFAULT_LOCALE): Zanr[] {
 
     const sedi = allGames
       .filter((g) => {
-        const z = g.genre ?? '';
+        const z = slozit(g.genre ?? '');
         return rx.test(z) && !(ex && ex.test(z));
       })
       .map((g) => ({ ...g, rok: rok(g) }) as HraVZanru);
 
+    // Od nejnovejsi epochy po nejstarsi: ctenar nejcasteji hleda, co si zahrat
+    // ted, a teprve pak se propada do historie zanru.
     const epochy: Epocha[] = ERY.map(({ klic, od, do: az }) => ({
       klic,
       hry: sedi
         .filter((g) => g.rok !== null && g.rok >= od && g.rok <= az)
-        .sort((a, b) => (a.rok! - b.rok!) || a.name.localeCompare(b.name)),
+        .sort((a, b) => (b.rok! - a.rok!) || a.name.localeCompare(b.name)),
       text: texty[def.slug]?.ery?.[klic]?.[locale] ?? null,
-    })).filter((e) => e.hry.length > 0);
+    }))
+      .filter((e) => e.hry.length > 0)
+      .reverse();
 
-    // Na dlazdici jdou tituly s obalem rozprostrene pres epochy, aby uz
-    // z rozcestniku bylo videt, ze zanr nekonci u retra.
+    // Na dlazdici ctyri obaly rozprostrene pres celou casovou osu, ne ctyri
+    // sousedni epochy — jinak by z rozcestniku nebylo videt, ze zanr saha
+    // od retra po dnesek.
     const ukazka: HraVZanru[] = [];
-    for (const e of epochy) {
-      const s = e.hry.find((g) => maObal(g) && !ukazka.includes(g));
+    const kroky = Math.min(4, epochy.length);
+    for (let i = 0; i < kroky; i++) {
+      const e = epochy[Math.round((i * (epochy.length - 1)) / Math.max(1, kroky - 1))];
+      const s = e?.hry.find((g) => maObal(g) && !ukazka.includes(g));
       if (s) ukazka.push(s);
     }
 

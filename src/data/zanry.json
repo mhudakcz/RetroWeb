@@ -6,6 +6,18 @@
   "exclude": ""
  },
  {
+  "slug": "plosinovky",
+  "name": { "cs": "Plošinovky", "en": "Platformers", "de": "Jump’n’Runs", "fr": "Jeux de plateformes" },
+  "match": "platform|plosinov|hopsac|jump ?'?n'? ?run",
+  "exclude": ""
+ },
+ {
+  "slug": "adventury",
+  "name": { "cs": "Adventury", "en": "Adventure games", "de": "Adventures", "fr": "Jeux d'aventure" },
+  "match": "adventur|point[- ]?and[- ]?click|point ?& ?click|textovka|textova hra|vizualni novela|visual novel|interactive fiction",
+  "exclude": "action[- ]adventure|akcni adventura"
+ },
+ {
   "slug": "fps",
   "name": { "cs": "Střílečky z pohledu první osoby", "en": "First-person shooters", "de": "Ego-Shooter", "fr": "Jeux de tir à la première personne" },
   "kratce": { "cs": "FPS", "en": "FPS", "de": "FPS", "fr": "FPS" },
@@ -15,37 +27,73 @@
  {
   "slug": "strilecky",
   "name": { "cs": "Střílečky", "en": "Shooters", "de": "Shooter", "fr": "Jeux de tir" },
-  "match": "shoot|shmup|stříleč|run & gun|run and gun|twin[- ]stick|light gun|rail shooter",
+  "match": "shoot|shmup|strilec|run & gun|run and gun|twin[- ]stick|light gun|rail shooter",
   "exclude": "\\bfps\\b|first[- ]person shooter|ego[- ]shooter|boomer shooter|arena shooter|hero shooter|battle royale"
+ },
+ {
+  "slug": "bojovky",
+  "name": { "cs": "Bojovky", "en": "Fighting games", "de": "Prügelspiele", "fr": "Jeux de combat" },
+  "match": "fighting|bojovk|bojova hra|beat ?'?em ?up|beat em up|versus fighting|mlatick",
+  "exclude": ""
  },
  {
   "slug": "strategie",
   "name": { "cs": "Strategie", "en": "Strategy", "de": "Strategie", "fr": "Stratégie" },
-  "match": "strateg|tactic|taktick|\\brts\\b|\\b4x\\b|tower defense|wargame|budování města|city ?build",
+  "match": "strateg|tactic|taktick|\\brts\\b|\\b4x\\b|tower defense|wargame|budovani mesta|budovatelsk|city ?build",
   "exclude": ""
  },
  {
   "slug": "simulatory",
   "name": { "cs": "Simulátory", "en": "Simulations", "de": "Simulationen", "fr": "Simulations" },
-  "match": "\\bsim\\b|simul|tycoon|management|manažer|business sim|life sim|farmař|farming|letecký simul|flight sim",
-  "exclude": "sportovn[ií] simulac|sports sim|z[áa]vodn[ií] simul|racing\\s*/\\s*sim|fotbal"
+  "match": "\\bsim\\b|simul|tycoon|management|manazer|business sim|life sim|farmar|farming|letecky simul|flight sim",
+  "exclude": "sportovni simulac|sports sim|zavodni simul|racing\\s*/\\s*sim|fotbal"
  },
  {
   "slug": "logicke",
   "name": { "cs": "Logické hry", "en": "Puzzle games", "de": "Puzzlespiele", "fr": "Jeux de réflexion" },
-  "match": "puzzle|logick|sokoban|match[- ]?3|hádank|bludišt|kvíz|quiz",
+  "match": "puzzle|logick|sokoban|match[- ]?3|hadank|bludist|kviz|quiz",
   "exclude": ""
  },
  {
   "slug": "auta",
   "name": { "cs": "Závodní hry", "en": "Racing games", "de": "Rennspiele", "fr": "Jeux de course" },
-  "match": "racing|racer|závod|driving|\\bkart\\b|rally|formule|motokros|arcade racer",
+  "match": "racing|racer|zavod|driving|\\bkart\\b|rally|formule|motokros|arcade racer",
   "exclude": ""
  },
  {
   "slug": "sporty",
   "name": { "cs": "Sportovní hry", "en": "Sports games", "de": "Sportspiele", "fr": "Jeux de sport" },
-  "match": "sport|tennis|tenis|golf|soccer|fotbal|football|basketbal|basketball|hokej|hockey|baseball|skate|snowboard|surf|fishing|rybař|bowling|box(?:ing|erská)|wrestling|atletik|olympi",
+  "match": "sport|tennis|tenis|golf|soccer|fotbal|football|basketbal|basketball|hokej|hockey|baseball|skate|snowboard|surf|fishing|rybar|bowling|box(?:ing|erska)|wrestling|atletik|olympi",
+  "exclude": ""
+ },
+ {
+  "slug": "horor",
+  "name": { "cs": "Survival horory", "en": "Survival horror", "de": "Survival-Horror", "fr": "Survival horror" },
+  "match": "horor|horror",
+  "exclude": ""
+ },
+ {
+  "slug": "stealth",
+  "name": { "cs": "Stealth hry", "en": "Stealth games", "de": "Schleichspiele", "fr": "Jeux d'infiltration" },
+  "match": "stealth|plizen|infiltrac",
+  "exclude": ""
+ },
+ {
+  "slug": "metroidvanie",
+  "name": { "cs": "Metroidvanie", "en": "Metroidvanias", "de": "Metroidvanias", "fr": "Metroidvanias" },
+  "match": "metroidvani",
+  "exclude": ""
+ },
+ {
+  "slug": "rytmicke",
+  "name": { "cs": "Rytmické hry", "en": "Rhythm games", "de": "Rhythmusspiele", "fr": "Jeux de rythme" },
+  "match": "rhythm|rytmick|hudebni hra|music game|\\bdance\\b|karaoke",
+  "exclude": ""
+ },
+ {
+  "slug": "party",
+  "name": { "cs": "Party hry", "en": "Party games", "de": "Partyspiele", "fr": "Jeux de fête" },
+  "match": "\\bparty\\b|minihr|mini[- ]?games?|spolecensk",
   "exclude": ""
  }
 ]

@@ -18,6 +18,7 @@ import io
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,6 +39,13 @@ ERY = [
 UKAZEK = 28
 
 
+def _slozit(s: str) -> str:
+    """Bez diakritiky — podklady ji nepisou dusledne a vzory v zanry.json
+    jsou proto psane bez ni. Musi sedet se `slozit` v src/lib/zanry.ts."""
+    s = unicodedata.normalize("NFKD", s)
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
 def _hry_zanru(data, z):
     rx = re.compile(z["match"], re.I)
     ex = re.compile(z["exclude"], re.I) if z.get("exclude") else None
@@ -45,7 +53,8 @@ def _hry_zanru(data, z):
     for p in data["platforms"]:
         for g in p["games"]:
             gz = g.get("genre") or ""
-            if not rx.search(gz) or (ex and ex.search(gz)):
+            slo = _slozit(gz)
+            if not rx.search(slo) or (ex and ex.search(slo)):
                 continue
             m = re.search(r"\d{4}", str(g.get("year") or ""))
             out.append({

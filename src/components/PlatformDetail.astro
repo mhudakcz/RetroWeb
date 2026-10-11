@@ -36,6 +36,15 @@ const missingTitle = {
 const typeLabel = t(locale, `type.${platform.type}.label`);
 ---
 
+<!-- Zahlavi stranky platformy stavalo na holem --bg, coz byl jen sedy pruh
+     nad fotkou konzole. Nove pod nim lezi zar v barvach te platformy (tytez,
+     jake uz nesou karty a navigace), jemny rastr a dole svetelny obzor, kde
+     zahlavi prechazi do textu. Kazda konzole tim ma vlastni ladeni. -->
+<div class="plat-pozadi" aria-hidden="true" style={`--c1:${platform.color}; --c2:${platform.color2}`}>
+  <span class="plat-rastr"></span>
+  <span class="plat-obzor"></span>
+</div>
+
 <section class="container">
   <nav class="crumbs muted" aria-label="breadcrumb">
     <a href={lp('/platformy')}>{t(locale, 'nav.platforms')}</a> <span>/</span> <span>{platform.name}</span>
@@ -199,6 +208,63 @@ const typeLabel = t(locale, `type.${platform.type}.label`);
           next={next ? lp(`/platformy/${next.slug}`) : null} />
 
 <style>
+  /* --- zahlavi v barvach platformy --------------------------------------
+     Vrstva sedi pod obsahem (z-index -1) a saha jen pres zahlavi; dal dolu
+     se vytraci, takze dlouhy text clanku ji uz nema za zady. */
+  .plat-pozadi {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 560px;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+    background:
+      radial-gradient(70% 90% at 18% 0%,
+        color-mix(in srgb, var(--c1) 26%, transparent), transparent 70%),
+      radial-gradient(60% 80% at 92% 12%,
+        color-mix(in srgb, var(--c2) 22%, transparent), transparent 72%),
+      linear-gradient(180deg,
+        color-mix(in srgb, var(--c1) 7%, var(--bg)) 0%, var(--bg) 100%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%);
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%);
+  }
+  /* Svetly rezim unese mnohem min sytosti, jinak barva prebije text. */
+  :root[data-theme='light'] .plat-pozadi {
+    background:
+      radial-gradient(70% 90% at 18% 0%,
+        color-mix(in srgb, var(--c1) 22%, transparent), transparent 70%),
+      radial-gradient(60% 80% at 92% 12%,
+        color-mix(in srgb, var(--c2) 16%, transparent), transparent 72%),
+      linear-gradient(180deg,
+        color-mix(in srgb, var(--c1) 8%, var(--bg)) 0%, var(--bg) 100%);
+  }
+
+  /* Rastr pripomina obrazovku, na ktere se na te konzoli hralo. */
+  .plat-rastr {
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+      0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 4px);
+    opacity: 0.18;
+    mix-blend-mode: multiply;
+  }
+  :root[data-theme='light'] .plat-rastr { opacity: 0.07; }
+
+  /* Svetelny obzor v miste, kde zahlavi konci. */
+  .plat-obzor {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 38%;
+    height: 1px;
+    background: linear-gradient(90deg,
+      transparent 0%,
+      color-mix(in srgb, var(--c1) 55%, transparent) 30%,
+      color-mix(in srgb, var(--c2) 50%, transparent) 70%,
+      transparent 100%);
+    opacity: 0.6;
+  }
+
   /* Skoky vedou mimo clanek (na vyber her a na seznam), takze se odlisuji
      barvou a nejsou to jen dalsi nadpis v rade. */
   .toc-skok {
