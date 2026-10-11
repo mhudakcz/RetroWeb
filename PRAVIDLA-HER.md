@@ -252,3 +252,23 @@ v katalogu desítky her a kánon je celý, zatímco 3DS jich mělo 42 a chybělo
 **Agent radši vynechá, než vymyslí.** Když u platformy dodá míň her, než bylo
 zadáno, bývá to správně — u PICO-8 nebo okrajových arkád reálný katalog na
 zadaný počet nestačí. Nenutit doplnit počet za každou cenu.
+
+**Žánr a jiné texty z podkladů porovnávat bez diakritiky.** Podklady ji nepíšou
+důsledně: vedle „Závodní" je v katalogu „Zavodni", vedle „Plošinovka" i
+„Plosinovka". Žánrové rozcestníky kvůli tomu míjely 106 her, nejvíc závodních
+(493 místo 563). Vzory se proto píšou bez diakritiky a skládají se **obě**
+strany — `src/lib/zanry.ts` i `tools/zanry_prep.py` mají na to `slozit`
+a obě musí zůstat stejné.
+
+**Stráž, která dosadí náhradu, ji musí i použít.** Podmínka
+`str(g.get("year") or "0").isdigit() and int(g["year"]) >= 2000` vypadá
+bezpečně, ale nulu dosadí jen do testu a `int()` sáhne na původní hodnotu —
+u hry bez roku tedy propustí `None` a shodí celý průchod. Byla na třech
+místech ve `fetch_images.py` a projevila se až po dávce, která přidala hry
+bez roku.
+
+**Steam vede remaky pod stejným názvem.** Párování podle jména na nich tiše
+selže: GameCube „Resident Evil 2" dostal snímky z remaku 2019, PS2 „Mafia"
+z Definitive Edition 2020. Pozná se to jedině podle roku vydání na Steamu,
+který `_steam_screenshots` dotahuje zároveň se snímky. Hra se přeskočí, když
+je steamovské vydání o víc než tři roky novější než naše verze.
