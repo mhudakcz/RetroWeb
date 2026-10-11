@@ -1,14 +1,20 @@
 ---
 import GameCard from './GameCard.astro';
-import { localeData, stats, platformsByTypeLoc, GENRE_CATS, genreCats, alphaLetter } from '../lib/data';
-import { t, DEFAULT_LOCALE } from '../lib/i18n';
+import { localeData, stats, platformsByTypeLoc, GENRE_CATS, genreCats, alphaLetter, FLAG_LABEL } from '../lib/data';
+import { t, navHref, DEFAULT_LOCALE } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
 const { locale = DEFAULT_LOCALE } = Astro.props as { locale?: Locale };
 const { allGames } = localeData(locale);
 const FLAGS = ['homebrew', 'mustplay', 'mature', 'puzzle'] as const;
-const norm = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const platformGroups = platformsByTypeLoc(locale);
+
+// Kolik karet se vykresli rovnou do HTML. Zbytek si stranka dokresluje z
+// /hry-index.json, viz skript nize. Drive tu bylo vsech 7499 karet, coz delalo
+// 9 MB HTML a 75 tisic uzlu DOM — na telefonu nekolik vterin bileho okna.
+const PRVNI = 60;
+const prvniHry = allGames.slice(0, PRVNI);
+
 // Vypis her se filtruje v prohlizeci, takze kotvy jako u serii by nesedely —
 // pismeno je proto dalsi filtr, ne odkaz.
 const letters = [...new Set(allGames.map((g) => alphaLetter(g.name)))].sort((a, b) =>
@@ -17,6 +23,34 @@ const letters = [...new Set(allGames.map((g) => alphaLetter(g.name)))].sort((a, 
 const genreCounts: Record<string, number> = Object.fromEntries(
   GENRE_CATS.map(([k]) => [k, allGames.filter((g) => genreCats(g.genre).includes(k)).length])
 );
+
+// Co skript potrebuje k slozeni karty a co v indexu nema smysl opakovat
+// u kazde hry: barvy a zkratka platformy, popisky priznaku, prefix cesty.
+const platMapa = Object.fromEntries(
+  platformGroups.flatMap((grp) => grp.items).map((p) => [p.slug, [p.short, p.color, p.color2]]),
+);
+const nastaveni = {
+  index: `/hry-index/${locale}.json`,
+  hra: navHref(locale, '/hry'),
+  plat: platMapa,
+  flag: Object.fromEntries(FLAGS.map((f) => [f, FLAG_LABEL[f]])),
+  prvni: PRVNI,
+  slovo: t(locale, 'games.count'),
+  cs: locale === 'cs',
+  boxart: t(locale, 'games.boxart'),
+};
+
+// Vzor pro klonovani: jedna karta se vsemi nepovinnymi kusy. Skript z ni
+// vyrabi dalsi karty, aby markup existoval jen jednou a klonu zustaly
+// scoped tridy, ktere Astro komponente prideluje.
+// Vsechna nepovinna pole musi byt neprazdna, jinak je Astro do vzoru vubec
+// nevykresli a skript by pak sahal na chybejici uzel.
+const vzorHra = {
+  ...allGames[0],
+  name: 'x', teaser: 'x', genre: 'x', length: 'x', article: 'x',
+  flags: ['homebrew'] as string[],
+  image: '/images/games/x.webp',
+};
 ---
 
 <section class="container head">
@@ -55,83 +89,196 @@ const genreCounts: Record<string, number> = Object.fromEntries(
 
 <section class="section grid-sec">
   <div class="container">
-    <div class="grid grid-games" id="grid" data-locale={locale} data-word={t(locale, 'games.count')}>
-      {allGames.map((g) => (
-        <div class="cell"
-          data-name={norm(g.name.replace(/[*_\x60]/g, ''))}
-          data-letter={alphaLetter(g.name)}
-          data-platform={g.platform.slug}
-          data-flags={g.flags.join(' ')}
-          data-genre={genreCats(g.genre).join(' ')}
-          data-multi={g.players && g.players !== '1' ? '1' : '0'}
-          data-detail={g.article || g.detail ? '1' : '0'}>
-          <GameCard game={g} platform={g.platform} showPlatform locale={locale} />
-        </div>
+    <div class="grid grid-games" id="grid">
+      {prvniHry.map((g) => (
+        <div class="cell"><GameCard game={g} platform={g.platform} showPlatform locale={locale} /></div>
       ))}
     </div>
+    <div id="sentinel" aria-hidden="true"></div>
+    <p class="nacitam muted" id="nacitam">{t(locale, 'games.loading')}</p>
     <p class="empty muted" id="empty" hidden>{t(locale, 'games.empty')}</p>
   </div>
 </section>
 
+<template id="vzor">
+  <div class="cell"><GameCard game={vzorHra} platform={allGames[0].platform} showPlatform locale={locale} /></div>
+</template>
+<script type="application/json" id="nastaveni" set:html={JSON.stringify(nastaveni)}></script>
+
 <script>
+  const cfg = JSON.parse(document.getElementById('nastaveni')!.textContent!);
   const q = document.getElementById('q') as HTMLInputElement;
   const platform = document.getElementById('platform') as HTMLSelectElement;
   const genre = document.getElementById('genre') as HTMLSelectElement;
   const grid = document.getElementById('grid')!;
-  const cells = Array.from(grid.querySelectorAll<HTMLElement>('.cell'));
+  const sentinel = document.getElementById('sentinel')!;
   const countEl = document.getElementById('count')!;
   const emptyEl = document.getElementById('empty')!;
+  const nacitamEl = document.getElementById('nacitam')!;
+  const vzor = (document.getElementById('vzor') as HTMLTemplateElement).content.firstElementChild!;
   const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.chip'));
   const platOpts = Array.from(platform.querySelectorAll<HTMLOptionElement>('option[data-label]'));
   const genreOpts = Array.from(genre.querySelectorAll<HTMLOptionElement>('option[data-label]'));
   const platGroups = Array.from(platform.querySelectorAll('optgroup'));
-  const isCs = grid.dataset.locale === 'cs';
-  const word = grid.dataset.word || 'games';
+
+  type Radek = {
+    n: string; f: string; s: string; p: string; g: string; d: string;
+    l: string[]; c: string[]; b: string; i: string; a: string; m: 0 | 1; t: 0 | 1;
+  };
+
+  /** Vsechny hry. Prazdne, dokud nedorazi index — do te doby jsou na strance
+   *  jen karty vykreslene na serveru a filtry cekaji. */
+  let hry: Radek[] = [];
+  let vysledek: Radek[] = [];
+  /** Kolik karet uz v mrizce je. Na zacatku ty ze serveru. */
+  let vykresleno = cfg.prvni;
+  /** Dokud je nahore, mrizka obsahuje prvnich `prvni` her beze zmeny filtru
+   *  a nemusi se prekreslovat. */
+  let netknuta = true;
 
   const activeFlags = new Set<string>();
   let needDetail = false, needMulti = false, letter = '';
-  const norm = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const fold = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
 
-  function matches(cell: HTMLElement, plat: string, gen: string, term: string, ignore?: 'plat' | 'genre') {
-    const name = cell.dataset.name ?? '';
-    const flags = (cell.dataset.flags ?? '').split(' ');
-    if (term && !name.includes(term)) return false;
-    if (ignore !== 'plat' && plat && cell.dataset.platform !== plat) return false;
-    if (ignore !== 'genre' && gen && !(cell.dataset.genre ?? '').split(' ').includes(gen)) return false;
-    if (letter && cell.dataset.letter !== letter) return false;
-    if (needDetail && cell.dataset.detail !== '1') return false;
-    if (needMulti && cell.dataset.multi !== '1') return false;
-    for (const f of activeFlags) if (!flags.includes(f)) return false;
+  // --- skladani karty z radku indexu ---------------------------------------
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  /** Jen kurziva a tucne, stejne jako mdInline na serveru. */
+  const md = (s: string) =>
+    esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+
+  function karta(r: Radek): HTMLElement {
+    const cell = vzor.cloneNode(true) as HTMLElement;
+    const a = cell.querySelector('a')!;
+    const [short, c1, c2] = cfg.plat[r.p] || ['', '#888', '#444'];
+    a.setAttribute('href', cfg.hra + '/' + r.s);
+    a.setAttribute('style', `--c1:${c1}; --c2:${c2}`);
+
+    const thumb = cell.querySelector('.thumb')!;
+    const img = thumb.querySelector('img')!;
+    const odznak = thumb.querySelector('.thumb-platform')!;
+    if (r.i) {
+      img.setAttribute('src', '/images/games/' + r.i);
+      img.setAttribute('alt', r.n.replace(/[*_`]/g, '') + ' – ' + cfg.boxart);
+      odznak.textContent = short;
+    } else {
+      // bez obalu se misto obrazku ukazuje zkratka platformy
+      img.remove();
+      odznak.remove();
+      thumb.classList.add('is-empty');
+      const tag = document.createElement('span');
+      tag.className = 'thumb-tag pixel';
+      tag.textContent = short;
+      thumb.appendChild(tag);
+    }
+
+    cell.querySelector('h3')!.innerHTML = md(r.n);
+    if (!r.t) cell.querySelector('.dot')?.remove();
+
+    const tags = cell.querySelector('.tags')!;
+    const vzorFlag = tags.querySelector('.tag-flag')!;
+    const tagPlat = tags.querySelector('.tag-platform')!;
+    const tagZanr = tags.querySelector('.tag-genre')!;
+    const tagDelka = vzorFlag.previousElementSibling!;
+    tagPlat.textContent = short;
+    if (r.g) tagZanr.textContent = r.g; else tagZanr.remove();
+    if (r.d) tagDelka.textContent = '⏱ ' + r.d; else tagDelka.remove();
+    vzorFlag.remove();
+    for (const f of r.l) {
+      const el = vzorFlag.cloneNode(true) as HTMLElement;
+      el.textContent = cfg.flag[f] || f;
+      tags.appendChild(el);
+    }
+
+    const blurb = cell.querySelector('.blurb')!;
+    if (r.b) blurb.innerHTML = md(r.b); else blurb.remove();
+    return cell;
+  }
+
+  // --- filtrovani ----------------------------------------------------------
+  function sedi(r: Radek, plat: string, gen: string, term: string, ignore?: 'plat' | 'genre') {
+    if (term && !r.f.includes(term)) return false;
+    if (ignore !== 'plat' && plat && r.p !== plat) return false;
+    if (ignore !== 'genre' && gen && !r.c.includes(gen)) return false;
+    if (letter && r.a !== letter) return false;
+    if (needDetail && !r.t) return false;
+    if (needMulti && !r.m) return false;
+    for (const f of activeFlags) if (!r.l.includes(f)) return false;
     return true;
   }
+
   function updateCounts(plat: string, gen: string, term: string) {
     for (const opt of platOpts) {
-      const n = cells.filter((c) => c.dataset.platform === opt.value && matches(c, plat, gen, term, 'plat')).length;
+      const n = hry.filter((r) => r.p === opt.value && sedi(r, plat, gen, term, 'plat')).length;
       opt.textContent = `${opt.dataset.label} (${n})`;
       opt.hidden = n === 0 && opt.value !== plat;
     }
     for (const g of platGroups) g.hidden = Array.from(g.querySelectorAll<HTMLOptionElement>('option')).every((o) => o.hidden);
     for (const opt of genreOpts) {
-      const n = cells.filter((c) => (c.dataset.genre ?? '').split(' ').includes(opt.value) && matches(c, plat, gen, term, 'genre')).length;
+      const n = hry.filter((r) => r.c.includes(opt.value) && sedi(r, plat, gen, term, 'genre')).length;
       opt.textContent = `${opt.dataset.label} (${n})`;
       opt.hidden = n === 0 && opt.value !== gen;
     }
   }
+
   function countLabel(n: number) {
-    if (isCs) return `${n} ${n === 1 ? 'hra' : n >= 2 && n <= 4 ? 'hry' : 'her'}`;
-    return `${n} ${word}`;
+    if (cfg.cs) return `${n} ${n === 1 ? 'hra' : n >= 2 && n <= 4 ? 'hry' : 'her'}`;
+    return `${n} ${cfg.slovo}`;
   }
+
+  /** Prida dalsi davku karet. Dokresluje se po PRVNI kusech, aby se na telefonu
+   *  nestavel cely seznam najednou. */
+  function dokresli() {
+    if (vykresleno >= vysledek.length) {
+      nacitamEl.hidden = true;
+      return;
+    }
+    const kus = vysledek.slice(vykresleno, vykresleno + cfg.prvni);
+    const frag = document.createDocumentFragment();
+    for (const r of kus) frag.appendChild(karta(r));
+    grid.appendChild(frag);
+    vykresleno += kus.length;
+    nacitamEl.hidden = vykresleno >= vysledek.length;
+  }
+
+  /** Dokresluje, dokud je znacka na konci seznamu v dosahu okna.
+   *  Samotny pozorovatel nestaci: vystreli se jednou pri nacteni stranky, kdy
+   *  index jeste neni, a protoze znacka z okna uz nezmizi, druhy signal nikdy
+   *  neprijde a seznam zustane viset na prvnich karetach. */
+  function dopln() {
+    let pojistka = 50;
+    while (
+      pojistka-- > 0 &&
+      vykresleno < vysledek.length &&
+      sentinel.getBoundingClientRect().top < window.innerHeight + 600
+    ) {
+      dokresli();
+    }
+  }
+
   function apply() {
-    const term = norm(q.value.trim()), plat = platform.value, gen = genre.value;
-    let shown = 0;
-    for (const cell of cells) { const ok = matches(cell, plat, gen, term); cell.hidden = !ok; if (ok) shown++; }
-    countEl.textContent = countLabel(shown);
-    emptyEl.hidden = shown !== 0;
+    if (!hry.length) return;              // index jeste nedorazil
+    const term = fold(q.value.trim()), plat = platform.value, gen = genre.value;
+    vysledek = hry.filter((r) => sedi(r, plat, gen, term));
+    countEl.textContent = countLabel(vysledek.length);
+    emptyEl.hidden = vysledek.length !== 0;
+
+    const bezFiltru = !term && !plat && !gen && !letter && !needDetail && !needMulti && !activeFlags.size;
+    if (netknuta && bezFiltru) {
+      // nic se nefiltruje a v mrizce jsou presne prvni karty ze serveru
+      nacitamEl.hidden = vysledek.length <= vykresleno;
+    } else {
+      netknuta = false;
+      grid.replaceChildren();
+      vykresleno = 0;
+      dokresli();
+    }
+    dopln();
     updateCounts(plat, gen, term);
   }
-  q.addEventListener('input', apply);
-  platform.addEventListener('change', apply);
-  genre.addEventListener('change', apply);
+
+  for (const el of [q, platform, genre]) {
+    el.addEventListener(el === q ? 'input' : 'change', apply);
+  }
   for (const chip of chips) {
     chip.addEventListener('click', () => {
       if (chip.dataset.letter !== undefined) {
@@ -147,7 +294,25 @@ const genreCounts: Record<string, number> = Object.fromEntries(
       apply();
     });
   }
-  apply();
+
+  // Dokreslovani pri doscrollovani na konec seznamu.
+  new IntersectionObserver((z) => { if (z[0].isIntersecting) dopln(); }, { rootMargin: '600px' })
+    .observe(sentinel);
+
+  // Index az po vykresleni stranky — prvnich PRVNI karet uz je videt a cteni
+  // muze zacit driv, nez dorazi zbytek.
+  fetch(cfg.index)
+    .then((r) => r.json())
+    .then((data: Radek[]) => {
+      hry = data;
+      apply();
+    })
+    .catch(() => {
+      // Kdyz index nedorazi, zustanou alespon karty ze serveru; filtry by ale
+      // tise nic nedelaly, takze se radeji schovaji.
+      nacitamEl.hidden = true;
+      document.querySelector('.filters')?.setAttribute('hidden', '');
+    });
 </script>
 
 <style>
@@ -155,6 +320,7 @@ const genreCounts: Record<string, number> = Object.fromEntries(
   .head h1 { font-size: clamp(2rem, 5vw, 3rem); margin-block: 8px 10px; }
   .lead { font-size: 1.05rem; }
   .filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 24px; }
+  .filters[hidden] { display: none; }
   #q, #platform, #genre { height: 44px; padding: 0 14px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); color: var(--text); font-size: 0.95rem; font-family: inherit; }
   #q { flex: 1; min-width: 220px; }
   #q:focus, #platform:focus, #genre:focus { border-color: var(--accent); outline: none; }
@@ -168,4 +334,6 @@ const genreCounts: Record<string, number> = Object.fromEntries(
   .grid-sec { padding-top: 18px; }
   .cell[hidden] { display: none; }
   .empty { text-align: center; padding: 40px 0; }
+  .nacitam { text-align: center; padding: 28px 0; font-size: 0.88rem; }
+  .nacitam[hidden] { display: none; }
 </style>

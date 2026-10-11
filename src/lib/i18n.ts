@@ -221,6 +221,8 @@ const UI: Dict = {
   'games.multiplayer': { cs: '👥 Pro více hráčů', en: '👥 Multiplayer', de: '👥 Mehrspieler', fr: '👥 Multijoueur' },
   'games.commented': { cs: '📝 S komentářem', en: '📝 With commentary', de: '📝 Mit Kommentar', fr: '📝 Avec commentaire' },
   'games.empty': { cs: 'Nic nenalezeno — zkus uvolnit filtry.', en: 'Nothing found — try relaxing the filters.', de: 'Nichts gefunden — lockere die Filter.', fr: 'Aucun résultat — essayez d\'assouplir les filtres.' },
+  'games.loading': { cs: 'Načítám další hry…', en: 'Loading more games…', de: 'Weitere Spiele werden geladen…', fr: 'Chargement d\'autres jeux…' },
+  'games.boxart': { cs: 'obal hry', en: 'box art', de: 'Cover', fr: 'jaquette' },
   'games.lead2': { cs: 'Hledej a filtruj.', en: 'Search and filter.', de: 'Suchen und filtern.', fr: 'Recherchez et filtrez.' },
 
   // příznaky her
