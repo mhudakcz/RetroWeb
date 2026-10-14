@@ -1,6 +1,6 @@
 import zanryRaw from '../data/zanry.json';
 import zanryTextRaw from '../data/zanry_text.json';
-import { localeData, type Game, type Platform } from './data';
+import { localeData, normGameName, type Game, type Platform } from './data';
 import { DEFAULT_LOCALE } from './i18n';
 import type { Locale } from './i18n';
 
@@ -41,7 +41,13 @@ const texty = zanryTextRaw as Record<
   { intro?: Record<string, string>; ery?: Record<string, Record<string, string>> }
 >;
 
-export type HraVZanru = Game & { platform: Platform; rok: number | null };
+export type HraVZanru = Game & {
+  /** zastupci (nejstarsimu vydani) patrici platforma */
+  platform: Platform;
+  /** vsechny platformy, na kterych titul vysel — viz naTituly nize */
+  platformy?: Platform[];
+  rok: number | null;
+};
 
 export type Epocha = {
   klic: EraKlic;
@@ -81,6 +87,45 @@ const slozit = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLower
 /** Hra se da na rozcestnik jen kdyz ma obal — dlazdice bez obrazku vypada jako chyba. */
 const maObal = (g: Game) => Boolean(g.image);
 
+/**
+ * Z vydani udela tituly.
+ *
+ * Katalog vede kazde vydani zvlast, takze Prince of Persia je v nem dvanactkrat
+ * a Doom desetkrat. Rozcestnik je ale o zanru, ne o vydanich: bez slouceni
+ * vypadala stranka vytapetovana jednou hrou a dvanact dlazdic jedne epochy
+ * padlo na par titulu. Slucuje se podle normalizovaneho nazvu, stejne jako
+ * u "tehoz titulu jinde" na strance hry.
+ *
+ * Zastupce je NEJSTARSI vydani — to je skutecny debut titulu a podle nej patri
+ * do epochy. Driv se tentyz titul objevil v kazde epose, do ktere spadl nektery
+ * z jeho portu. Obal se bere z nejstarsiho vydani, ktere nejaky ma.
+ */
+function naTituly(vydani: HraVZanru[]): HraVZanru[] {
+  const skupiny = new Map<string, HraVZanru[]>();
+  for (const g of vydani) {
+    const k = normGameName(g.name) || g.slug;
+    const s = skupiny.get(k);
+    if (s) s.push(g);
+    else skupiny.set(k, [g]);
+  }
+
+  const out: HraVZanru[] = [];
+  for (const s of skupiny.values()) {
+    // bez roku az nakonec, at nezastini skutecny debut
+    s.sort((a, b) => (a.rok ?? 9999) - (b.rok ?? 9999));
+    const prvni = s[0];
+    const sObalem = s.find(maObal);
+    const platformy = [...new Map(s.map((g) => [g.platform.slug, g.platform])).values()];
+    out.push({
+      ...prvni,
+      image: prvni.image || sObalem?.image || null,
+      gallery: prvni.image ? prvni.gallery : (sObalem?.gallery ?? prvni.gallery),
+      platformy,
+    });
+  }
+  return out;
+}
+
 const cache = new Map<string, Zanr[]>();
 
 export function zanry(locale: Locale = DEFAULT_LOCALE): Zanr[] {
@@ -92,12 +137,14 @@ export function zanry(locale: Locale = DEFAULT_LOCALE): Zanr[] {
     const rx = new RegExp(def.match, 'i');
     const ex = def.exclude ? new RegExp(def.exclude, 'i') : null;
 
-    const sedi = allGames
+    const vydani = allGames
       .filter((g) => {
         const z = slozit(g.genre ?? '');
         return rx.test(z) && !(ex && ex.test(z));
       })
       .map((g) => ({ ...g, rok: rok(g) }) as HraVZanru);
+
+    const sedi = naTituly(vydani);
 
     // Od nejnovejsi epochy po nejstarsi: ctenar nejcasteji hleda, co si zahrat
     // ted, a teprve pak se propada do historie zanru.

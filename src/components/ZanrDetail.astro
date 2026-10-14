@@ -37,7 +37,8 @@ const NA_EPOCHU = 12;
       {e.text && <div class="prose komentar" set:html={mdBlock(e.text)} />}
       <div class="grid grid-games">
         {e.hry.slice(0, NA_EPOCHU).map((g) => (
-          <GameCard game={g} platform={g.platform} showPlatform locale={locale} />
+          <GameCard game={g} platform={g.platform} platformy={g.platformy}
+                    showPlatform locale={locale} />
         ))}
       </div>
     </div>
