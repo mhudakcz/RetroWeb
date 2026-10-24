@@ -18,7 +18,7 @@ const cislaRoku = magazineIssues.filter((x) => x.rok === v.rok);
 
 <article class="mag">
   <nav class="crumbs muted container" aria-label="breadcrumb">
-    <a href="/magazin">Magazín</a> <span>/</span> <span>{v.rok}</span>
+    <a href="/magazin/">Magazín</a> <span>/</span> <span>{v.rok}</span>
     <span>/</span> <span>číslo {v.cislo}</span>
   </nav>
 
@@ -37,7 +37,7 @@ const cislaRoku = magazineIssues.filter((x) => x.rok === v.rok);
       {cislaRoku.length > 1 && (
         <nav class="ynav" aria-label={`Čísla ročníku ${v.rok}`}>
           {cislaRoku.map((c) => (
-            <a href={`/magazin/${c.id}`} class={c.id === v.id ? 'on' : ''}>{c.cislo}</a>
+            <a href={`/magazin/${c.id}/`} class={c.id === v.id ? 'on' : ''}>{c.cislo}</a>
           ))}
         </nav>
       )}
@@ -55,7 +55,7 @@ const cislaRoku = magazineIssues.filter((x) => x.rok === v.rok);
         <h2 class="rub">Nové stroje</h2>
         <div class="plats">
           {v.platformy.map((p) => (
-            <a class="plat" href={`/platformy/${p.slug}`} style={`--c1:${p.color}; --c2:${p.color2}`}>
+            <a class="plat" href={`/platformy/${p.slug}/`} style={`--c1:${p.color}; --c2:${p.color2}`}>
               {p.image && <img src={p.image} alt={p.name} loading="lazy" decoding="async" />}
               <div>
                 <strong>{p.name}</strong>
@@ -81,7 +81,7 @@ const cislaRoku = magazineIssues.filter((x) => x.rok === v.rok);
         <ol>
           {v.zebricek.map((z) => (
             <li>
-              <a href={`/hry/${z.game.slug}`}>
+              <a href={`/hry/${z.game.slug}/`}>
                 {z.game.image && <img src={z.game.image} alt="" loading="lazy" decoding="async" />}
                 <div>
                   <strong>{z.game.name}</strong>
@@ -100,7 +100,7 @@ const cislaRoku = magazineIssues.filter((x) => x.rok === v.rok);
     <h2 class="rub">V tomto čísle</h2>
     {podlePlatformy.map(([slug, hry]) => (
       <div class="blok">
-        <h3><a href={`/platformy/${slug}`}>{hry[0].platform.name}</a> <span class="muted">({hry.length})</span></h3>
+        <h3><a href={`/platformy/${slug}/`}>{hry[0].platform.name}</a> <span class="muted">({hry.length})</span></h3>
         <div class="grid grid-games">
           {hry.map((g) => <GameCard game={g} platform={g.platform} />)}
         </div>
@@ -118,14 +118,14 @@ const cislaRoku = magazineIssues.filter((x) => x.rok === v.rok);
     <section class="chystame">
       <h2 class="rub">Příště</h2>
       <p>{v.chystame}</p>
-      {next && <a class="next" href={`/magazin/${next.id}`}>Číslo {next.rok}/{next.cislo} →</a>}
+      {next && <a class="next" href={`/magazin/${next.id}/`}>Číslo {next.rok}/{next.cislo} →</a>}
     </section>
 
     <nav class="pager">
       {prev
-        ? <a href={`/magazin/${prev.id}`}>← {prev.rok}/{prev.cislo}</a>
+        ? <a href={`/magazin/${prev.id}/`}>← {prev.rok}/{prev.cislo}</a>
         : <span />}
-      {next && <a class="r" href={`/magazin/${next.id}`}>{next.rok}/{next.cislo} →</a>}
+      {next && <a class="r" href={`/magazin/${next.id}/`}>{next.rok}/{next.cislo} →</a>}
     </nav>
   </div>
 </article>

@@ -150,7 +150,8 @@ const vzorHra = {
     const cell = vzor.cloneNode(true) as HTMLElement;
     const a = cell.querySelector('a')!;
     const [short, c1, c2] = cfg.plat[r.p] || ['', '#888', '#444'];
-    a.setAttribute('href', cfg.hra + '/' + r.s);
+    // cfg.hra uz konci lomitkem (navHref), takze se tu zadne nepridava
+    a.setAttribute('href', cfg.hra + r.s);
     a.setAttribute('style', `--c1:${c1}; --c2:${c2}`);
 
     const thumb = cell.querySelector('.thumb')!;

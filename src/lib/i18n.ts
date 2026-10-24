@@ -43,7 +43,14 @@ export const localePrefix = (l: Locale): string => (l === DEFAULT_LOCALE ? '' : 
 /** Připojí jazykový prefix na absolutní cestu ('/hry' -> '/en/hry'). */
 export function localizePath(l: Locale, path: string): string {
   const p = path.startsWith('/') ? path : `/${path}`;
-  return (localePrefix(l) + p).replace(/\/$/, '') || '/';
+  const plna = localePrefix(l) + p;
+  // Koncové lomítko se dřív naopak ořezávalo. Web se ale staví s
+  // `build.format: 'directory'`, takže kanonická adresa je `/hry/slug/` a na
+  // adresu bez lomítka server odpoví přesměrováním. Na stránce platformy tak
+  // vedlo 167 ze 169 odkazů na 301 a Googlu to podle Search Console žralo
+  // 28 % všech požadavků — na webu, kde měl v říjnu 2026 příděl kolem tří
+  // stránek denně.
+  return plna.endsWith('/') ? plna : `${plna}/`;
 }
 
 /** Sekce webu, které už mají EN/DE varianty. Postupně přibývají (Fáze B).
@@ -59,11 +66,26 @@ function sectionRoot(path: string): string {
   return seg ? `/${seg}` : '/';
 }
 
+/** Koncové lomítko na každý vnitřní odkaz.
+ *
+ *  Web se staví s `build.format: 'directory'`, takže kanonická adresa je
+ *  `/hry/slug/`. Odkaz bez lomítka na ni server odpoví přesměrováním. Na
+ *  stránce platformy takhle vedlo 167 ze 169 odkazů na 301 a Googlu to podle
+ *  Search Console žralo 28 % všech požadavků — na webu, kde měl v říjnu 2026
+ *  příděl kolem tří stránek denně. Doplňuje se proto centrálně tady. */
+function sLomitkem(path: string): string {
+  if (path.endsWith('/')) return path;
+  // kotva a dotaz musí zůstat až za lomítkem
+  const i = path.search(/[?#]/);
+  if (i === -1) return `${path}/`;
+  return `${path.slice(0, i)}/${path.slice(i)}`;
+}
+
 /** Odkaz respektující, zda cílová sekce už má překlad: pokud ano, lokalizuje,
  *  jinak vede na českou verzi (aby nevznikaly 404 před dokončením překladů). */
 export function navHref(l: Locale, path: string): string {
   const root = path === '/' ? '/' : sectionRoot(path);
-  return LOCALIZED_SECTIONS.has(root) ? localizePath(l, path) : path;
+  return sLomitkem(LOCALIZED_SECTIONS.has(root) ? localizePath(l, path) : path);
 }
 
 /** Zjistí jazyk z URL cesty. */

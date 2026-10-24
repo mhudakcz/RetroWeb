@@ -28,7 +28,7 @@ const celkemHer = magazineIssues.reduce((n, v) => n + v.hry.length, 0);
       </div>
       <div class="grid issues">
         {issues.map((v) => (
-          <a class="issue" href={`/magazin/${v.id}`}>
+          <a class="issue" href={`/magazin/${v.id}/`}>
             {v.image && <img class="art" src={v.image} alt="" loading="lazy" decoding="async" />}
             <span class="num">{v.rok}<i>/</i>{v.cislo}</span>
             <strong>{v.titulek || `Číslo ${v.cislo}`}</strong>

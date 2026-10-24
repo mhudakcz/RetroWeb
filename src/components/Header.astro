@@ -138,7 +138,8 @@ const NAV: [string, string][] = [
       var html = '';
       for (var i = 0; i < list.length; i++) {
         var r = list[i];
-        var url = prefix + PATH[r.t] + r.s;
+        // koncove lomitko: bez nej server odpovi presmerovanim
+        var url = prefix + PATH[r.t] + r.s + '/';
         var meta = r.t === 'g' && r.x ? r.x : KIND[r.t];
         html += '<a class="sr-item" role="option" href="' + url + '">' +
                 '<span class="sr-name"></span><span class="sr-meta"></span></a>';
@@ -193,7 +194,7 @@ const NAV: [string, string][] = [
           var dotaz = input.value.trim();
           if (dotaz.length >= 2) {
             e.preventDefault();
-            location.href = prefix + '/hledani?q=' + encodeURIComponent(dotaz);
+            location.href = prefix + '/hledani/?q=' + encodeURIComponent(dotaz);
           }
         }
       }
