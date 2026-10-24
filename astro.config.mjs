@@ -18,7 +18,23 @@ export default defineConfig({
       // Osobni stranky do sitemapy nepatri — pro neprihlaseneho jsou prazdne.
       // Stranka hledani taky ne: bez parametru je prazdna a s parametrem by
       // slo o nekonecne mnoho adres.
-      filter: (stranka) => !/\/(prihlaseni|muj-seznam|admin|hledani)\/?$/.test(stranka),
+      filter: (stranka) => {
+        const cesta = stranka.replace('https://retrowebcz.netlify.app', '') || '/';
+        // Osobni stranky a hledani do sitemapy nepatri (viz vyse).
+        if (/\/(prihlaseni|muj-seznam|admin|hledani)\/?$/.test(cesta)) return false;
+        // Jazykove mutace zatim ne: jsou to tri ctvrtiny vsech adres za tentyz
+        // obsah a Google se k nim stejne nedostane, dokud mu nestaci cestina.
+        // Z webu nemizi a hreflang na strankach zustava. Viz hlavicka
+        // src/pages/sitemap-prioritni.xml.ts.
+        if (/^\/(en|de|fr)\//.test(cesta)) return false;
+        // Kostra webu ma vlastni, malou sitemapu, at jde v Search Console
+        // poznat, jestli se chyta aspon ta. Tady uz se neopakuje.
+        if (cesta === '/') return false;
+        if (/^\/(platformy|zanry|serie|studia|hardware|magazin)(\/|$)/.test(cesta)) return false;
+        if (/^\/(o-projektu|kontakt|podporit|zmeny)\/$/.test(cesta)) return false;
+        if (cesta === '/hry/') return false;
+        return true;
+      },
       // Mensi soubory kvuli prehledu v Search Console: u jedine sitemapy
       // s 28 tisici adresami je videt jen souhrn, ne ktera cast webu vazne.
       entryLimit: 5000,
