@@ -19,9 +19,12 @@ import { zanry } from '../lib/zanry';
  * V Search Console pak jde videt, ktera skupina se chytá, a podle toho se da
  * rozhodovat dal.
  *
- * Jazykove mutace do sitemap zatim nejdou vubec: jsou to tri ctvrtiny vsech
- * adres za tentyz obsah. Z webu nemizi a hreflang na strankach zustava, takze
- * si je Google najde — jen je netlacime do fronty, dokud se nechyta cestina.
+ * Jazyky: puvodne tu byla jen cestina, protoze mutace vypadaly jako reditko
+ * fronty. Export indexovanych stranek k 8. 11. 2026 to vyvratil — z 172
+ * zaindexovanych bylo 85 anglickych, 43 nemeckych, 44 ceskych a 0
+ * francouzskych. Anglictina a nemcina se tedy vratily, francouzstina zustava
+ * venku, dokud neukaze vysledek. Z webu nemizi a hreflang na strankach
+ * zustava, jen za ni neplatime ctvrtinou fronty.
  *
  * Seznam adres drzi PRIORITNI nize a stejny seznam cte i filtr v
  * astro.config.mjs, aby se adresy neopakovaly v obou sitemapach.
@@ -53,7 +56,13 @@ export function prioritniAdresy(): string[] {
 
   for (const s of ['o-projektu', 'kontakt', 'podporit', 'zmeny']) a.push(`/${s}/`);
 
-  return [...new Set(a)];
+  // Tytez adresy anglicky a nemecky. Export indexovanych stranek k 8. 11. 2026
+  // ukazal, ze z 172 zaindexovanych je 85 anglickych a 43 nemeckych, zatimco
+  // francouzskych nula — a kostra webu (vcetne homepage) neni v indexu v
+  // zadnem jazyce. Nema tedy smysl tlacit jen ceskou verzi.
+  const sJazyky = a.flatMap((u) => [u, `/en${u}`, `/de${u}`]);
+
+  return [...new Set(sJazyky)];
 }
 
 export const GET: APIRoute = () => {

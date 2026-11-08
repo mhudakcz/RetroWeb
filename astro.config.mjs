@@ -22,17 +22,22 @@ export default defineConfig({
         const cesta = stranka.replace('https://retrowebcz.netlify.app', '') || '/';
         // Osobni stranky a hledani do sitemapy nepatri (viz vyse).
         if (/\/(prihlaseni|muj-seznam|admin|hledani)\/?$/.test(cesta)) return false;
-        // Jazykove mutace zatim ne: jsou to tri ctvrtiny vsech adres za tentyz
-        // obsah a Google se k nim stejne nedostane, dokud mu nestaci cestina.
-        // Z webu nemizi a hreflang na strankach zustava. Viz hlavicka
-        // src/pages/sitemap-prioritni.xml.ts.
-        if (/^\/(en|de|fr)\//.test(cesta)) return false;
+        // Francouzstina ven. Z exportu indexovanych stranek k 8. 11. 2026:
+        // anglicky 85, nemecky 43, cesky 44, francouzsky 0. Zbyle tri jazyky
+        // tedy v sitemape zustavaji — puvodne tu byly vyrazeny vsechny, ale
+        // ukazalo se, ze tri ctvrtiny vseho, co Google zaindexoval, jsou prave
+        // anglicke a nemecke stranky. Francouzstina zatim neukazala nic, takze
+        // za ni nema smysl platit ctvrtinou fronty. Z webu nemizi a hreflang
+        // na strankach zustava.
+        if (cesta.startsWith('/fr/')) return false;
         // Kostra webu ma vlastni, malou sitemapu, at jde v Search Console
         // poznat, jestli se chyta aspon ta. Tady uz se neopakuje.
-        if (cesta === '/') return false;
-        if (/^\/(platformy|zanry|serie|studia|hardware|magazin)(\/|$)/.test(cesta)) return false;
-        if (/^\/(o-projektu|kontakt|podporit|zmeny)\/$/.test(cesta)) return false;
-        if (cesta === '/hry/') return false;
+        // Plati pro vsechny jazyky, proto ta volitelna predpona.
+        const bezJazyka = cesta.replace(/^\/(en|de)(?=\/)/, '') || '/';
+        if (bezJazyka === '/') return false;
+        if (/^\/(platformy|zanry|serie|studia|hardware|magazin)(\/|$)/.test(bezJazyka)) return false;
+        if (/^\/(o-projektu|kontakt|podporit|zmeny)\/$/.test(bezJazyka)) return false;
+        if (bezJazyka === '/hry/') return false;
         return true;
       },
       // Mensi soubory kvuli prehledu v Search Console: u jedine sitemapy
