@@ -2,9 +2,10 @@ import type { APIRoute } from 'astro';
 import { platforms, series, studios, allGames, magazineIssues } from '../lib/data';
 import { hardware } from '../data/hardware';
 import { zanry } from '../lib/zanry';
+import { JAZYKY_SITEMAP, urlset } from '../lib/sitemap';
 
 /**
- * Prioritni sitemapa — rozcestniky a nejlepsi hry, jen cesky.
+ * Prioritni sitemapa — rozcestniky a nejlepsi hry, cesky, anglicky a nemecky.
  *
  * Proc vubec: Search Console k 24. 10. 2026 hlasila 32 381 adres ve stavu
  * "Objeveno – momentálně neindexováno", tedy adres, ktere Google zna, ale
@@ -30,9 +31,9 @@ import { zanry } from '../lib/zanry';
  * astro.config.mjs, aby se adresy neopakovaly v obou sitemapach.
  */
 
-const WEB = 'https://retrowebcz.netlify.app';
 
-/** Vsechny adresy prioritni sitemapy, vzdy s koncovym lomitkem jako kanonicke. */
+
+/** Vsechny adresy prioritni sitemapy ve vsech jazycich sitemapy. */
 export function prioritniAdresy(): string[] {
   const a: string[] = ['/'];
 
@@ -60,20 +61,7 @@ export function prioritniAdresy(): string[] {
   // ukazal, ze z 172 zaindexovanych je 85 anglickych a 43 nemeckych, zatimco
   // francouzskych nula — a kostra webu (vcetne homepage) neni v indexu v
   // zadnem jazyce. Nema tedy smysl tlacit jen ceskou verzi.
-  const sJazyky = a.flatMap((u) => [u, `/en${u}`, `/de${u}`]);
-
-  return [...new Set(sJazyky)];
+  return [...new Set(a.flatMap((u) => JAZYKY_SITEMAP.map((j) => `${j}${u}`)))];
 }
 
-export const GET: APIRoute = () => {
-  const xml = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...prioritniAdresy().map((u) => `<url><loc>${WEB}${u}</loc></url>`),
-    '</urlset>',
-  ].join('\n');
-
-  return new Response(xml, {
-    headers: { 'Content-Type': 'application/xml; charset=utf-8' },
-  });
-};
+export const GET: APIRoute = () => urlset(prioritniAdresy());
