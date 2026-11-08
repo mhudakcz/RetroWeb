@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import GameDetail from '../../components/GameDetail.astro';
 import { allGames, getGame } from '../../lib/data';
+import { titulekHry } from '../../lib/titulky';
 
 export function getStaticPaths() {
   return allGames.map((g) => ({ params: { slug: g.slug } }));
@@ -12,7 +13,7 @@ const platform = game.platform;
 ---
 
 <Base
-  title={game.name.replace(/[*_\x60]/g, '')}
+  title={titulekHry(game, platform)}
   description={game.teaser ?? (game.detail ? game.detail.replace(/[*_\x60]/g, '').slice(0, 155) : `${game.name} pro ${platform.name}.`)}
   accent={platform.color}
   locale="cs"

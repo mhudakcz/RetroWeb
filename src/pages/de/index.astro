@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { t } from '../../lib/i18n';
 import HomePage from '../../components/HomePage.astro';
 ---
 
-<Base title="RetroWeb" description="Ein Wegweiser durch das Retro-Gaming — die Geschichte legendärer Konsolen und Computer, ihre besten Spiele und Tipps für Handhelds und Batocera." locale="de" localized>
+<Base title={t('de', 'home.title')} description="Ein Wegweiser durch das Retro-Gaming — die Geschichte legendärer Konsolen und Computer, ihre besten Spiele und Tipps für Handhelds und Batocera." locale="de" localized>
   <HomePage locale="de" />
 </Base>

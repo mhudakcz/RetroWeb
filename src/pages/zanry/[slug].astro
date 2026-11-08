@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { titulekZanru } from '../../lib/titulky';
 import ZanrDetail from '../../components/ZanrDetail.astro';
 import { zanry, getZanr } from '../../lib/zanry';
 
@@ -9,6 +10,6 @@ export function getStaticPaths() {
 const z = getZanr(Astro.params.slug!, 'cs')!;
 ---
 
-<Base title={z.name} description={`${z.name} od počátků po dnešek — ${z.pocet} her v katalogu, rozdělených po epochách.`} locale="cs" localized>
+<Base title={titulekZanru(z.name, 'cs')} description={`${z.name} od počátků po dnešek — ${z.pocet} her v katalogu, rozdělených po epochách.`} locale="cs" localized>
   <ZanrDetail slug={Astro.params.slug!} locale="cs" />
 </Base>

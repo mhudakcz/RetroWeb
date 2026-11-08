@@ -98,6 +98,67 @@ export function localeFromPath(pathname: string): Locale {
 type Dict = Record<string, Record<Locale, string>>;
 const UI: Dict = {
   'nav.home': { cs: 'Domů', en: 'Home', de: 'Start', fr: 'Accueil' },
+
+  // Titulek úvodní stránky. Dřív tu bylo holé „RetroWeb", tedy osm znaků,
+  // ze kterých nikdo nepozná, o čem web je — Bing to v listopadu 2026 označil
+  // za příliš krátký název. Titulek je první věc, kterou vyhledávač i člověk
+  // ve výsledcích vidí, takže má říct téma, ne jen značku. Cíl je 50–60 znaků,
+  // nad to si to vyhledávače useknou.
+  'home.title': {
+    cs: 'RetroWeb — retro hry a herní konzole od Atari po dnešek',
+    en: 'RetroWeb — retro games and consoles from Atari to today',
+    de: 'RetroWeb — Retro-Spiele und Konsolen von Atari bis heute',
+    fr: 'RetroWeb — jeux et consoles rétro, d\'Atari à aujourd\'hui',
+  },
+  'games.title': {
+    cs: 'Všechny retro hry — katalog napříč platformami',
+    en: 'All retro games — catalogue across every platform',
+    de: 'Alle Retro-Spiele — Katalog über alle Plattformen',
+    fr: 'Tous les jeux rétro — catalogue toutes plateformes',
+  },
+  'platforms.title': {
+    cs: 'Herní platformy — konzole, handheldy a domácí počítače',
+    en: 'Gaming platforms — consoles, handhelds and home computers',
+    de: 'Spieleplattformen — Konsolen, Handhelds und Heimcomputer',
+    fr: 'Plateformes de jeu — consoles, portables et ordinateurs',
+  },
+  'series.seoTitle': {
+    cs: 'Herní série — Mario, Zelda, Final Fantasy a další',
+    en: 'Game series — Mario, Zelda, Final Fantasy and more',
+    de: 'Spielereihen — Mario, Zelda, Final Fantasy und mehr',
+    fr: 'Séries de jeux — Mario, Zelda, Final Fantasy et plus',
+  },
+  'studios.seoTitle': {
+    cs: 'Herní studia — historie a hry legendárních vývojářů',
+    en: 'Game studios — history and games of legendary developers',
+    de: 'Spielestudios — Geschichte und Spiele legendärer Entwickler',
+    fr: 'Studios de jeux — histoire et jeux des développeurs légendaires',
+  },
+  // Přípony titulků detailních stránek, viz src/lib/titulky.ts.
+  'title.platform': {
+    cs: 'historie a nejlepší hry',
+    en: 'history and best games',
+    de: 'Geschichte und beste Spiele',
+    fr: 'histoire et meilleurs jeux',
+  },
+  'title.series': {
+    cs: 'všechny díly série',
+    en: 'every game in the series',
+    de: 'alle Teile der Reihe',
+    fr: 'tous les jeux de la série',
+  },
+  'title.genre': {
+    cs: 'nejlepší hry žánru od počátků po dnešek',
+    en: 'the best games, from the beginnings to today',
+    de: 'die besten Spiele, von den Anfängen bis heute',
+    fr: 'les meilleurs jeux, des débuts à aujourd’hui',
+  },
+  'genres.title': {
+    cs: 'Herní žánry — co si zahrát od počátků po dnešek',
+    en: 'Game genres — what to play, from the beginnings to today',
+    de: 'Spielegenres — was spielen, von den Anfängen bis heute',
+    fr: 'Genres de jeux — quoi jouer, des débuts à aujourd\'hui',
+  },
   'footer.changelog': { cs: 'Co je nového', en: "What's new", de: 'Was ist neu', fr: 'Quoi de neuf' },
   'nav.platforms': { cs: 'Platformy', en: 'Platforms', de: 'Plattformen', fr: 'Plateformes' },
   'nav.games': { cs: 'Hry', en: 'Games', de: 'Spiele', fr: 'Jeux' },

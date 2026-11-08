@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { t } from '../../lib/i18n';
 import ZanryIndex from '../../components/ZanryIndex.astro';
 import { zanry } from '../../lib/zanry';
 ---
 
-<Base title="Žánry — co si zahrát" description={`Rozcestníky po ${zanry('cs').length} herních žánrech: RPG, střílečky, strategie, simulátory, logické hry, závody i sport — od prvních titulů po dnešek.`} locale="cs" localized>
+<Base title={t('cs', 'genres.title')} description={`Rozcestníky po ${zanry('cs').length} herních žánrech: RPG, střílečky, strategie, simulátory, logické hry, závody i sport — od prvních titulů po dnešek.`} locale="cs" localized>
   <ZanryIndex locale="cs" />
 </Base>

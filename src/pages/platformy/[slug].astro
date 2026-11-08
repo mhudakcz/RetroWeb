@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { titulekPlatformy } from '../../lib/titulky';
 import PlatformDetail from '../../components/PlatformDetail.astro';
 import { platforms, getPlatform } from '../../lib/data';
 
@@ -11,7 +12,7 @@ const platform = getPlatform(slug!)!;
 ---
 
 <Base
-  title={platform.name}
+  title={titulekPlatformy(platform, 'cs')}
   description={`${platform.name} (${platform.maker}, ${platform.year}) — historie platformy a ${platform.gameCount} doporučených her.`}
   accent={platform.color}
   locale="cs"

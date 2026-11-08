@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import StudiosIndex from '../../../components/StudiosIndex.astro';
 import type { Locale } from '../../../lib/i18n';
-import { localePaths } from '../../../lib/i18n';
+import { t, localePaths } from '../../../lib/i18n';
 
 export function getStaticPaths() {
   return localePaths();
@@ -16,6 +16,6 @@ const DESC = {
 const TITLE = { en: 'Game studios', de: 'Spiele-Studios', fr: 'Studios de jeux' }[locale];
 ---
 
-<Base title={TITLE} description={DESC} locale={locale} localized>
+<Base title={t(locale, 'studios.seoTitle')} description={DESC} locale={locale} localized>
   <StudiosIndex locale={locale} />
 </Base>

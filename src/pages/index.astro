@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import { t } from '../lib/i18n';
 import HomePage from '../components/HomePage.astro';
 ---
 
-<Base title="RetroWeb" locale="cs" localized>
+<Base title={t('cs', 'home.title')} locale="cs" localized>
   <HomePage locale="cs" />
 </Base>

@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { t } from '../../lib/i18n';
 import StudiosIndex from '../../components/StudiosIndex.astro';
 import { studios } from '../../lib/data';
 ---
 
-<Base title="Herní studia" description={`Profily ${studios.length} legendárních herních studií — historie, klíčové hry a osobnosti.`} locale="cs" localized>
+<Base title={t('cs', 'studios.seoTitle')} description={`Profily ${studios.length} legendárních herních studií — historie, klíčové hry a osobnosti.`} locale="cs" localized>
   <StudiosIndex locale="cs" />
 </Base>

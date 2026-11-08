@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { t } from '../../lib/i18n';
 import PlatformsIndex from '../../components/PlatformsIndex.astro';
 ---
 
-<Base title="Platformy" description="Přehled retro herních platforem — konzole, handheldy, domácí počítače, arkády a fantasy konzole." locale="cs" localized>
+<Base title={t('cs', 'platforms.title')} description="Přehled retro herních platforem — konzole, handheldy, domácí počítače, arkády a fantasy konzole." locale="cs" localized>
   <PlatformsIndex locale="cs" />
 </Base>

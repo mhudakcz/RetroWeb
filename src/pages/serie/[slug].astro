@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { titulekSerie } from '../../lib/titulky';
 import SeriesDetail from '../../components/SeriesDetail.astro';
 import { series, getSeries } from '../../lib/data';
 
@@ -10,6 +11,6 @@ const { slug } = Astro.params;
 const s = getSeries(slug!)!;
 ---
 
-<Base title={s.name} description={`${s.name} — historie série a všech ${s.gameCount} dílů v katalogu RetroWeb, napříč platformami.`} locale="cs" localized>
+<Base title={titulekSerie(s, 'cs')} description={`${s.name} — historie série a všech ${s.gameCount} dílů v katalogu RetroWeb, napříč platformami.`} locale="cs" localized>
   <SeriesDetail slug={slug!} locale="cs" />
 </Base>

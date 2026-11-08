@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import { titulekSerie } from '../../../lib/titulky';
 import SeriesDetail from '../../../components/SeriesDetail.astro';
 import { localeData } from '../../../lib/data';
 import type { Locale } from '../../../lib/i18n';
@@ -14,6 +15,6 @@ const locale = Astro.params.lang as Locale;
 const s = localeData(locale).getSeries(Astro.params.slug!)!;
 ---
 
-<Base title={s.name} description={`${s.name} — ${s.gameCount} games in the RetroWeb catalog, across platforms.`} locale={locale} localized>
+<Base title={titulekSerie(s, locale)} description={`${s.name} — ${s.gameCount} games in the RetroWeb catalog, across platforms.`} locale={locale} localized>
   <SeriesDetail slug={Astro.params.slug!} locale={locale} />
 </Base>

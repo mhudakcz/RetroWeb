@@ -24,7 +24,10 @@ const {
   localized = false,
   noindex = false,
 } = Astro.props;
-const fullTitle = title === 'RetroWeb' ? title : `${title} · RetroWeb`;
+// Značka se nepřipojuje, když už ji titulek obsahuje — úvodní stránka má
+// nově celou větu začínající „RetroWeb — …", takže by vyšlo „… · RetroWeb"
+// navíc a titulek by se ve výsledcích usekl.
+const fullTitle = title.includes('RetroWeb') ? title : `${title} · RetroWeb`;
 
 // --- SEO: canonical + hreflang alternativy pro jazykové varianty ---
 const site = Astro.site ?? new URL('https://retrowebcz.netlify.app');

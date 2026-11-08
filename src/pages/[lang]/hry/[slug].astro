@@ -4,6 +4,7 @@ import GameDetail from '../../../components/GameDetail.astro';
 import { allGames, localeData } from '../../../lib/data';
 import type { Locale } from '../../../lib/i18n';
 import { BUILD_LOCALES } from '../../../lib/i18n';
+import { titulekHry } from '../../../lib/titulky';
 
 export function getStaticPaths() {
   const langs = BUILD_LOCALES;
@@ -16,7 +17,7 @@ const platform = game.platform;
 ---
 
 <Base
-  title={game.name.replace(/[*_\x60]/g, '')}
+  title={titulekHry(game, platform)}
   description={game.teaser ?? (game.detail ? game.detail.replace(/[*_\x60]/g, '').slice(0, 155) : `${game.name} — ${platform.name}.`)}
   accent={platform.color}
   locale={lang}

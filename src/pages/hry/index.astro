@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { t } from '../../lib/i18n';
 import GamesIndex from '../../components/GamesIndex.astro';
 import { stats } from '../../lib/data';
 ---
 
-<Base title="Hry" description={`Procházejte ${stats.games} her napříč ${stats.platforms} platformami. Filtrujte podle platformy, žánru, homebrew nebo must-play.`} locale="cs" localized>
+<Base title={t('cs', 'games.title')} description={`Procházejte ${stats.games} her napříč ${stats.platforms} platformami. Filtrujte podle platformy, žánru, homebrew nebo must-play.`} locale="cs" localized>
   <GamesIndex locale="cs" />
 </Base>
