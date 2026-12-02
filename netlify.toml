@@ -6,6 +6,24 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# Trvalý přesun ze staré Netlify subdomény na retroweb.eu.
+# Pravidlo platí jen pro hostitele retrowebcz.netlify.app, takže provoz
+# už na https://retroweb.eu se nespáruje a nevznikne smyčka.
+# force = true přebije statické soubory — bez něj by se stará adresa
+# dál servírovala. Query string Netlify u 301 předá sám, proto ho
+# v cíli neuvádíme (jinak by se parametry ztratily).
+[[redirects]]
+  from = "https://retrowebcz.netlify.app/*"
+  to = "https://retroweb.eu/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://retrowebcz.netlify.app/*"
+  to = "https://retroweb.eu/:splat"
+  status = 301
+  force = true
+
 # Bezpečnostní a cache hlavičky
 [[headers]]
   for = "/*"
