@@ -27,7 +27,7 @@ const {
 const fullTitle = title === 'RetroWeb' ? title : `${title} · RetroWeb`;
 
 // --- SEO: canonical + hreflang alternativy pro jazykové varianty ---
-const site = Astro.site ?? new URL('https://retrowebcz.netlify.app');
+const site = Astro.site ?? new URL('https://retroweb.eu');
 const pathname = Astro.url.pathname;
 const parts = pathname.split('/').filter(Boolean);
 const hasLocalePrefix = parts[0] && parts[0] !== DEFAULT_LOCALE && (LOCALES as readonly string[]).includes(parts[0]);

@@ -9,7 +9,7 @@ a hardware jako Anbernic RG35XX&nbsp;Pro, R36S a Batocera.
 
 `77 platforem` · `5520 her` · `100 % článků` · `90 % obrázků` · `🇨🇿 🇬🇧 🇩🇪 🇫🇷` · `Astro` · `static`
 
-**🌐 Produkce (live):** [retrowebcz.netlify.app](https://retrowebcz.netlify.app) &nbsp;·&nbsp; **🧪 Náhled (GitHub Pages, noindex):** [mhudakcz.github.io/RetroWeb](https://mhudakcz.github.io/RetroWeb/)
+**🌐 Produkce (live):** [retroweb.eu](https://retroweb.eu) &nbsp;·&nbsp; **🧪 Náhled (GitHub Pages, noindex):** [mhudakcz.github.io/RetroWeb](https://mhudakcz.github.io/RetroWeb/)
 
 </div>
 

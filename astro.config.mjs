@@ -11,7 +11,7 @@ export default defineConfig({
   vite: {
     define: { __ONLY_CS__: JSON.stringify(ONLY_CS) },
   },
-  site: 'https://retrowebcz.netlify.app',
+  site: 'https://retroweb.eu',
   integrations: [
     sitemap({
       // osobni stranky do sitemap nepatri — pro nepřihlaseneho jsou prazdne
