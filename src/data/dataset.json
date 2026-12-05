@@ -269113,7 +269113,7 @@
           "slug": "web__chien",
           "name": "The Chien",
           "genre": "Simulátor",
-          "length": "XL",
+          "length": null,
           "flags": [],
           "year": "2003",
           "studio": "Antoine de Pérignon",
