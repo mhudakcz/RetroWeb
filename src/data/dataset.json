@@ -265317,7 +265317,7 @@
       "image": "/images/platforms/web.webp",
       "photoBg": "dark",
       "history": "Webové hry jsou zvláštní kapitola v tom, jak nenápadně obrovské byly. Neměly krabici, neprodávaly se, nikdo je nesbíral — a přesto na nich vyrostla celá jedna generace hráčů. Stačil prohlížeč, klik na odkaz a hrálo se. Ve škole, v práci, na cizím počítači. Bez instalace, bez placení, bez ptaní.\n\nZačalo to nesměle. Java applety a Shockwave v druhé polovině devadesátek uměly rozhýbat pár pixelů v okně, ale skutečný zlom přinesl **Flash**. Původně animační nástroj pro webové bannery se v rukou tvůrců proměnil v herní platformu, protože měl tři věci najednou: běžel prakticky všude, uměl zvuk i vektorovou grafiku a naučit se ho zvládl kdokoli. To poslední bylo důležitější, než se zdá — Flash nebyl profesionální nástroj s licencí za desetitisíce, ale něco, s čím si po večerech hrál patnáctiletý kluk.\n\n## Portály, které z toho udělaly scénu\n\nHry samotné by nestačily. Co Flash proměnilo v kulturu, byly stránky, kam se nahrávaly. **Newgrounds** (1995) byl anarchistickým srdcem celé věci — místo, kde vedle sebe stály geniální hry, tupé vtipy a věci, které by na žádné jiné platformě neprošly. **Kongregate** (2007) přidal žebříčky a achievementy napříč hrami, **Armor Games** vydavatelskou ruku a **Miniclip** dosah k milionům lidí, kteří o „indie scéně\" nikdy neslyšeli.\n\nZ téhle líhně vyšla jména, která znáte odjinud. *Meat Boy* byl flashovka, než se z něj stal Super Meat Boy. *Kingdom Rush* začal v prohlížeči, než ovládl mobily. *Canabalt* tady vynalezl nekonečné běhání, ze kterého později vyrostly Temple Run i Subway Surfers. *Crush the Castle* je hra, ze které si Rovio půjčilo nápad pro Angry Birds. A *Alien Hominid* se z Newgrounds dostal až na PlayStation 2.\n\nFlash byl zároveň prostředím, kde se dalo experimentovat bez rizika. Vznikly tu drobné umělecké hry, které by komerčně neobstály — *Don't Look Back*, *Loved*, *Every Day the Same Dream*, *One Chance*. Krátké, nepříjemné, nezapomenutelné. Něco takového se dnes dělá v itch.io, ale první to zkoušel Flash.\n\n## Prohlížeč jako trvalý svět\n\nVedle rychlých her běžela druhá linka: **hry, které se nikdy nevypínaly**. *RuneScape* (2001) v Javě, *Neopets*, *Habbo Hotel*, *Travian*, *OGame*, *Tribal Wars*, *Kingdom of Loathing*. Přihlásíte se, něco zadáte, zavřete okno — a ono to běží dál. Byl to předobraz mobilních free-to-play mechanik o dobrou dekádu dřív, jen bez mikrotransakcí na každém rohu.\n\nSem patří i **idle hry**, které z čekání udělaly žánr. *Cookie Clicker* (2013) vypadá jako vtip a je to jeden z nejchytřejších návrhů své doby; *Candy Box!* a *A Dark Room* zase ukázaly, že textová hra v prohlížeči dokáže překvapit líp než leckterá velká produkce.\n\n## Konec Flashe a co přišlo po něm\n\n**31. prosince 2020 Adobe Flash oficiálně skončil** a prohlížeče ho přestaly spouštět. Ze dne na den zmizelo dvacet let tvorby — desítky tisíc her, které nikdy nikdo neprodával, takže je nebylo kde koupit.\n\nZachránily je dva projekty. **Flashpoint** archivoval přes sto tisíc flashových her a animací a nabízí je ke stažení i k hraní; **Ruffle** je emulátor Flashe napsaný v Rustu, který běží přímo v prohlížeči, takže se řada her dá spustit tak, jak byly. Bez těchhle dvou by celá éra byla dnes nedostupná.\n\nMezitím web pokračoval dál v HTML5 a WebGL. Vlna **`.io` her** — *Agar.io*, *Slither.io*, *Diep.io*, *Krunker* — vrátila prohlížeči multiplayer na jedno kliknutí. *Wordle* v roce 2021 dokázal, že jednoduchá webová stránka bez reklam a bez aplikace pořád umí ovládnout svět. A *GeoGuessr* nebo *Gartic Phone* patří k tomu nejlepšímu, co se dá pustit společnosti u jednoho stolu.\n\n## Jak jsme to tady pojali\n\nVýběr míří na tituly, které měly vliv nebo se dodnes dají hrát. U flashových her stojí za to vědět, že se k nim dostanete přes **Flashpoint** nebo **Ruffle**; moderní webovky běží prostě v prohlížeči.\n\nČást her je v katalogu i na jiných platformách — *2048*, *A Dark Room*, *Slither.io* nebo *Kingdom Rush* začaly na webu a na mobil se dostaly až potom. U takových najdete odkaz v sekci „Také na\", ať je vidět, kde vznikly a kam doputovaly.",
-      "gameCount": 110,
+      "gameCount": 111,
       "games": [
         {
           "slug": "web__neopets",
@@ -269104,6 +269104,45 @@
           "gallery": [],
           "link": null,
           "playUrl": "https://uk-war-game.vercel.app/",
+          "czUrl": null,
+          "players": null,
+          "os": null,
+          "rating": null
+        },
+        {
+          "slug": "web__chien",
+          "name": "The Chien",
+          "genre": "Simulátor",
+          "length": "XL",
+          "flags": [],
+          "year": "2003",
+          "studio": "Antoine de Pérignon",
+          "est": null,
+          "teaser": "Francouzská hra o virtuálním psovi z roku 2003; adoptuj štěně a vychovej ho v prohlížeči.",
+          "detail": null,
+          "article": "**The Chien** je francouzská prohlížečová hra o virtuálním psovi, kterou 1. srpna 2003 spustil její tvůrce Antoine de Pérignon. Hráč si zdarma adoptuje štěně z patnácti plemen, dá mu jméno a stará se o něj: krmí ho, léčí a sleduje, jak roste ze štěněte až ke starému psu. Princip se blíží tamagoči, jenže pes žije online mezi ostatními hráči. Vedle každodenní péče čeká osm dobrodružných úrovní, od výchovy štěňat a cesty kolem světa až po vesmír a Antarktidu, a pes si u toho vydělává herní měnu zvanou doggys.\n\nKaždý den má úroveň tři úkoly, k nim se vracejí drobné úkony po hodinách, minihry a album vzpomínek. Oficiální web uvádí šestnáct řemesel, od zahradníka po astronauta, a každá pracovní směna se odehraje jako krátká scéna. Miniher je třináct — patří mezi ně závody Wouaf Kart, skládačka Doggy Crush a plošinovka Les Îles du Vent; starší hry, které na webu jsou od roku 2003, zůstaly a prošly modernizací. The Chien se pouští přímo v prohlížeči, bez stahování, na počítači i na mobilu. Účet je zdarma a k postupu není potřeba nic kupovat. Součástí světa je chat: psi se potkávají a mohou se utkat v soubojích.\n\nOd spuštění si hráči adoptovali 2 659 079 psů. V roce 2006 vyrazil tvůrce za nimi na turné, deset měst za dvanáct dní, z Bordeaux do Marseille a cestou přes Paříž, Lille, Brusel a Toulouse. V roce 2026 dostala hra novou verzi a dál běží na oficiálních stránkách, ve francouzštině, ve které vznikla.\n\n**Proč hrát:** Komu sedí pomalá péče o virtuálního mazlíčka a nevadí francouzština, najde tu hru, která běží nepřetržitě od léta 2003 a otevře se rovnou v prohlížeči.",
+          "image": "/images/games/web/web__chien.webp",
+          "gallery": [
+            {
+              "src": "/images/games/web/web__chien.webp",
+              "label": "Obal",
+              "kind": "box"
+            },
+            {
+              "src": "/images/games/web/web__chien-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__chien-snap@big.webp"
+            },
+            {
+              "src": "/images/games/web/web__chien-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__chien-snap2@big.webp"
+            }
+          ],
+          "link": null,
+          "playUrl": "https://www.thechien.com/",
           "czUrl": null,
           "players": null,
           "os": null,
@@ -287067,11 +287106,11 @@
   ],
   "stats": {
     "platforms": 77,
-    "games": 6860,
+    "games": 6861,
     "withDetail": 481,
-    "withTeaser": 6860,
-    "withArticle": 6744,
+    "withTeaser": 6861,
+    "withArticle": 6745,
     "platformImages": 77,
-    "gameImages": 5997
+    "gameImages": 5998
   }
 }

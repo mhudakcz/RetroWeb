@@ -157,11 +157,13 @@ homebrew/freeware (🆓). Fotografie konzolí pocházejí z Wikimedia Commons (v
 obaly her z komunitní databáze libretro-thumbnails, z obchodů Steam, Nintendo eShop, App Store
 a GOG, z databáze ZXDB, z itch.io a u zbylých titulů z Wikipedie — práva náleží příslušným
 vydavatelům a slouží zde jen k identifikaci her ve fanouškovském katalogu.
+Oficiální vizuály hry The Chien jsou použity s dovolením autora k redakční prezentaci; kredit: The Chien.
 
 *This site hosts no ROM files. Console photos are from Wikimedia Commons; box art from the
 libretro-thumbnails community database, the Steam / Nintendo eShop / App Store / GOG stores,
 the ZXDB database, itch.io and Wikipedia, used for identification only — rights belong to the
-respective publishers.*
+respective publishers. Official visuals for The Chien are used with the creator's permission
+for an editorial presentation; credit: The Chien.*
 
 ---
 
