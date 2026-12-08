@@ -88,15 +88,114 @@ const jsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     {
       import.meta.env.PROD && (
-        <>
-          <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-P1699EJJD9"></script>
-          <script is:inline>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-P1699EJJD9');
-          </script>
-        </>
+        <script is:inline>
+          /*
+           * Google Analytics jen pro zive navstevy na produkci.
+           *
+           * Tag se do stranky vubec nevklada, dokud to nevypada na cloveka.
+           * Jinak ho stihnou headless hity, ktere stranku zahodi za zlomky
+           * sekundy — od listopadu 2026 takhle vypada skoro vsechna
+           * "navstevnost" (primy vstup, Chrome na Windows, obrazovka
+           * presne 1280x1200).
+           *
+           * Stejny duvod ma kontrola hostitele: produkcni build bezi i na
+           * Netlify nahledech a na localhostu, a tam se GA merit nema.
+           * Souhlas s cookies na webu neni, takze se tady nic dalsiho neresi.
+           */
+          (function () {
+            var ID = 'G-P1699EJJD9';
+            var CEKANI_MS = 1000;
+            var host = (location.hostname || '').toLowerCase();
+            if (host !== 'retroweb.eu' && host !== 'www.retroweb.eu') return;
+
+            function jeAutomat() {
+              if (navigator.webdriver) return true;
+              var ua = navigator.userAgent || '';
+              if (/Headless|PhantomJS|SlimerJS|Puppeteer|Playwright|Selenium/i.test(ua)) return true;
+              if (window.callPhantom || window._phantom || window.__nightmare || window.domAutomation || window.domAutomationController) return true;
+              var koren = document.documentElement;
+              if (koren && (koren.getAttribute('webdriver') || koren.getAttribute('selenium'))) return true;
+              var obrazovka = window.screen;
+              if (obrazovka && obrazovka.width === 1280 && obrazovka.height === 1200) return true;
+              return false;
+            }
+            if (jeAutomat()) return;
+
+            var src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+            var spusteno = false;
+            var casovac = null;
+            var prednacteno = false;
+            var udalosti = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+
+            function jeViditelna() {
+              if (document.prerendering) return false;
+              return document.visibilityState === 'visible';
+            }
+
+            function prednacti() {
+              if (prednacteno) return;
+              prednacteno = true;
+              var link = document.createElement('link');
+              link.rel = 'preload';
+              link.as = 'script';
+              link.href = src;
+              document.head.appendChild(link);
+            }
+
+            function zastav() {
+              if (casovac) clearTimeout(casovac);
+              casovac = null;
+            }
+
+            function uklid() {
+              zastav();
+              udalosti.forEach(function (nazev) {
+                window.removeEventListener(nazev, priInterakci, true);
+              });
+              document.removeEventListener('visibilitychange', naplanuj);
+              window.removeEventListener('pagehide', zastav);
+            }
+
+            function spustit() {
+              if (spusteno || !jeViditelna()) return;
+              spusteno = true;
+              uklid();
+              window.dataLayer = window.dataLayer || [];
+              window.gtag = function () { window.dataLayer.push(arguments); };
+              window.gtag('js', new Date());
+              window.gtag('config', ID, { transport_type: 'beacon' });
+              var s = document.createElement('script');
+              s.async = true;
+              s.src = src;
+              document.head.appendChild(s);
+            }
+
+            function naplanuj() {
+              if (spusteno) return;
+              zastav();
+              if (!jeViditelna()) return;
+              prednacti();
+              casovac = setTimeout(spustit, CEKANI_MS);
+            }
+
+            function priInterakci(e) {
+              if (e && e.isTrusted === false) return;
+              // Nektere prohlizece poslou prazdny scroll hned po nacteni.
+              if (e && e.type === 'scroll' && !window.scrollX && !window.scrollY) return;
+              spustit();
+            }
+
+            udalosti.forEach(function (nazev) {
+              window.addEventListener(nazev, priInterakci, true);
+            });
+            document.addEventListener('visibilitychange', naplanuj);
+            window.addEventListener('pagehide', zastav);
+            window.addEventListener('pageshow', function (e) {
+              if (e.persisted) naplanuj();
+            });
+            naplanuj();
+          })();
+        </script>
       )
     }
   </head>
