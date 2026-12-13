@@ -1,0 +1,4 @@
+# Kdo smi prodavat reklamni prostor na retroweb.eu.
+# Google tenhle soubor cte pri schvalovani i pak pri kazdem nacteni reklam;
+# kdyz tu radek chybi nebo nesedi ID vydavatele, reklamy se neservizuji.
+google.com, pub-2825096419655278, DIRECT, f08c47fec0942fa0

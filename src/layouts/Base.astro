@@ -119,6 +119,17 @@ const jsonLd = {
             gtag('js', new Date());
             gtag('config', 'G-P1699EJJD9');
           </script>
+          {/* AdSense. Musi byt na webu uz pri schvalovani, jinak Google zada-
+              most zamitne s tim, ze web nenasel. Dokud neni ucet schvaleny,
+              nic nevykresli. Nacita se az za blokem souhlasu vyse, takze plati
+              stejny vychozi stav: dokud navstevnik nesouhlasi, ad_storage je
+              'denied' a ads_data_redaction zapnute. */}
+          <script
+            is:inline
+            async
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2825096419655278"
+            crossorigin="anonymous"
+          ></script>
         </>
       )
     }
