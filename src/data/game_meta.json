@@ -10493,9 +10493,25 @@
   "studio": "Ensemble Studios",
   "year": "1999"
  },
+ "pc-9x__age-of-wonders": {
+  "studio": "Triumph Studios",
+  "year": "1999"
+ },
+ "pc-9x__age-of-wonders-ii-the-wizard-s-throne": {
+  "studio": "Triumph Studios",
+  "year": "2002"
+ },
  "pc-9x__aliens-versus-predator": {
   "studio": "Rebellion Developments",
   "year": "1999"
+ },
+ "pc-9x__anachronox": {
+  "studio": "Ion Storm",
+  "year": "2001"
+ },
+ "pc-9x__anno-1602-creation-of-a-new-world": {
+  "studio": "Max Design",
+  "year": "1998"
  },
  "pc-9x__apache-longbow": {
   "studio": "Digital Integration",
@@ -10517,6 +10533,10 @@
   "studio": "BioWare",
   "year": "2000"
  },
+ "pc-9x__battle-realms": {
+  "studio": "Liquid Entertainment",
+  "year": "2001"
+ },
  "pc-9x__belegost": {
   "studio": "malé české studio",
   "year": "1999"
@@ -10528,6 +10548,10 @@
  "pc-9x__blood": {
   "studio": "Monolith Productions",
   "year": "1997"
+ },
+ "pc-9x__blood-ii-the-chosen": {
+  "studio": "Monolith Productions",
+  "year": "1998"
  },
  "pc-9x__brany-skeldalu": {
   "studio": "Napoleon Games",
@@ -10545,9 +10569,21 @@
   "studio": "Revolution Software",
   "year": "1996"
  },
+ "pc-9x__broken-sword-the-sleeping-dragon": {
+  "studio": "Revolution Software",
+  "year": "2003"
+ },
+ "pc-9x__caesar-iii": {
+  "studio": "Impressions Games",
+  "year": "1998"
+ },
  "pc-9x__carmageddon": {
   "studio": "Stainless Games",
   "year": "1997"
+ },
+ "pc-9x__carmageddon-ii-carpocalypse-now": {
+  "studio": "Stainless Software",
+  "year": "1998"
  },
  "pc-9x__championship-manager-3": {
   "studio": "Sports Interactive",
@@ -10560,6 +10596,10 @@
  "pc-9x__civilization-call-to-power-ii": {
   "studio": "Activision",
   "year": "2000"
+ },
+ "pc-9x__clive-barker-s-undying": {
+  "studio": "DreamWorks Interactive",
+  "year": "2001"
  },
  "pc-9x__colin-mcrae-rally": {
   "studio": "Codemasters",
@@ -10605,9 +10645,21 @@
   "studio": "Pyro Studios",
   "year": "1998"
  },
+ "pc-9x__conquest-of-the-new-world": {
+  "studio": "Quicksilver Software",
+  "year": "1996"
+ },
+ "pc-9x__constructor": {
+  "studio": "System 3",
+  "year": "1997"
+ },
  "pc-9x__counter-strike": {
   "studio": "Valve",
   "year": "2000"
+ },
+ "pc-9x__crusader-no-regret": {
+  "studio": "Origin Systems",
+  "year": "1996"
  },
  "pc-9x__curse-of-monkey-island": {
   "studio": "LucasArts",
@@ -10624,6 +10676,14 @@
  "pc-9x__delta-force": {
   "studio": "NovaLogic",
   "year": "1998"
+ },
+ "pc-9x__descent-3": {
+  "studio": "Outrage Entertainment",
+  "year": "1999"
+ },
+ "pc-9x__desperados-wanted-dead-or-alive": {
+  "studio": "Spellbound Entertainment",
+  "year": "2001"
  },
  "pc-9x__destroyer-command": {
   "studio": "Fresh3D",
@@ -10649,6 +10709,10 @@
   "studio": "Blizzard North",
   "year": "2001"
  },
+ "pc-9x__die-by-the-sword": {
+  "studio": "Treyarch",
+  "year": "1998"
+ },
  "pc-9x__die-hard-trilogy": {
   "studio": "Probe Entertainment",
   "year": "1997"
@@ -10660,6 +10724,10 @@
  "pc-9x__dino-crisis-2": {
   "studio": "Capcom",
   "year": "2002"
+ },
+ "pc-9x__disciples-sacred-lands": {
+  "studio": "Strategy First",
+  "year": "1999"
  },
  "pc-9x__divine-divinity": {
   "studio": "Larian Studios",
@@ -10695,6 +10763,10 @@
  },
  "pc-9x__emperor-battle-for-dune": {
   "studio": "Westwood Studios",
+  "year": "2001"
+ },
+ "pc-9x__empire-earth": {
+  "studio": "Stainless Steel Studios",
   "year": "2001"
  },
  "pc-9x__enemy-engaged-comanche-vs-hokum": {
@@ -10793,6 +10865,10 @@
   "studio": "Cryo Interactive",
   "year": "2001"
  },
+ "pc-9x__freespace-2": {
+  "studio": "Volition",
+  "year": "1999"
+ },
  "pc-9x__gabriel-knight-3-blood-of-sacred-blood-of-damned": {
   "studio": "Sierra On-Line",
   "year": "1999"
@@ -10801,9 +10877,17 @@
   "studio": "Sierra On-Line",
   "year": "1995"
  },
+ "pc-9x__ghost-master": {
+  "studio": "Sick Puppies",
+  "year": "2003"
+ },
  "pc-9x__giants-citizen-kabuto": {
   "studio": "Planet Moon Studios",
   "year": "2000"
+ },
+ "pc-9x__gorky-17": {
+  "studio": "Metropolis Software",
+  "year": "1999"
  },
  "pc-9x__grand-prix-2": {
   "studio": "MicroProse",
@@ -10845,6 +10929,18 @@
   "studio": "TalonSoft",
   "year": "1997"
  },
+ "pc-9x__heroes-of-might-and-magic-ii": {
+  "studio": "New World Computing",
+  "year": "1996"
+ },
+ "pc-9x__heroes-of-might-and-magic-iii": {
+  "studio": "New World Computing",
+  "year": "1999"
+ },
+ "pc-9x__heroes-of-might-and-magic-iv": {
+  "studio": "New World Computing",
+  "year": "2002"
+ },
  "pc-9x__hidden-and-dangerous": {
   "studio": "Illusion Softworks",
   "year": "1999"
@@ -10865,6 +10961,10 @@
   "studio": "malé české studio",
   "year": "1997"
  },
+ "pc-9x__hostile-waters-antaeus-rising": {
+  "studio": "Rage Software",
+  "year": "2001"
+ },
  "pc-9x__icewind-dale": {
   "studio": "Black Isle Studios",
   "year": "2000"
@@ -10872,6 +10972,14 @@
  "pc-9x__im1a2-abrams": {
   "studio": "Interactive Magic",
   "year": "1997"
+ },
+ "pc-9x__independence-war": {
+  "studio": "Particle Systems",
+  "year": "1998"
+ },
+ "pc-9x__independence-war-ii-edge-of-chaos": {
+  "studio": "Particle Systems",
+  "year": "2001"
  },
  "pc-9x__interstate-76": {
   "studio": "Activision",
@@ -10925,6 +11033,14 @@
   "studio": "Dynamix",
   "year": "1998"
  },
+ "pc-9x__kingpin-life-of-crime": {
+  "studio": "Xatrix Entertainment",
+  "year": "1999"
+ },
+ "pc-9x__knights-and-merchants-the-shattered-kingdom": {
+  "studio": "Joymania Development",
+  "year": "1998"
+ },
  "pc-9x__last-express": {
   "studio": "Smoking Car Productions",
   "year": "1997"
@@ -10933,17 +11049,41 @@
   "studio": "domácí vývojářský tým",
   "year": "1999"
  },
+ "pc-9x__leisure-suit-larry-love-for-sail": {
+  "studio": "Sierra On-Line",
+  "year": "1996"
+ },
+ "pc-9x__lionheart-legacy-of-the-crusader": {
+  "studio": "Reflexive Entertainment",
+  "year": "2003"
+ },
  "pc-9x__longest-journey": {
   "studio": "Funcom",
   "year": "2000"
+ },
+ "pc-9x__lords-of-magic": {
+  "studio": "Impressions Games",
+  "year": "1998"
  },
  "pc-9x__m1-tank-platoon-ii": {
   "studio": "MicroProse",
   "year": "1998"
  },
+ "pc-9x__majesty-the-fantasy-kingdom-sim": {
+  "studio": "Cyberlore Studios",
+  "year": "2000"
+ },
  "pc-9x__master-of-orion-ii-battle-at-antares": {
   "studio": "Simtex",
   "year": "1996"
+ },
+ "pc-9x__mdk": {
+  "studio": "Shiny Entertainment",
+  "year": "1997"
+ },
+ "pc-9x__mdk-2": {
+  "studio": "BioWare",
+  "year": "2000"
  },
  "pc-9x__medieval-total-war": {
   "studio": "The Creative Assembly",
@@ -11057,6 +11197,22 @@
   "studio": "Wings Simulations",
   "year": "1999"
  },
+ "pc-9x__panzer-general-ii": {
+  "studio": "Strategic Simulations",
+  "year": "1997"
+ },
+ "pc-9x__patrician-iii": {
+  "studio": "Ascaron Entertainment",
+  "year": "2003"
+ },
+ "pc-9x__phantasmagoria-2-a-puzzle-of-flesh": {
+  "studio": "Sierra On-Line",
+  "year": "1996"
+ },
+ "pc-9x__pharaoh": {
+  "studio": "Impressions Games",
+  "year": "1999"
+ },
  "pc-9x__planescape-torment": {
   "studio": "Black Isle Studios",
   "year": "1999"
@@ -11080,6 +11236,14 @@
  "pc-9x__populous-beginning": {
   "studio": "Bullfrog Productions",
   "year": "1998"
+ },
+ "pc-9x__postal": {
+  "studio": "Running With Scissors",
+  "year": "1997"
+ },
+ "pc-9x__postal-2": {
+  "studio": "Running With Scissors",
+  "year": "2003"
  },
  "pc-9x__prince-of-persia-3d": {
   "studio": "Sandstorm Productions",
@@ -11105,9 +11269,17 @@
   "studio": "Acclaim Studios London",
   "year": "1999"
  },
+ "pc-9x__realms-of-the-haunting": {
+  "studio": "Gremlin Interactive",
+  "year": "1996"
+ },
  "pc-9x__riven-sequel-to-myst": {
   "studio": "Cyan",
   "year": "1997"
+ },
+ "pc-9x__robin-hood-the-legend-of-sherwood": {
+  "studio": "Spellbound Entertainment",
+  "year": "2002"
  },
  "pc-9x__rollcage": {
   "studio": "Attention to Detail",
@@ -11116,6 +11288,10 @@
  "pc-9x__rollercoaster-tycoon": {
   "studio": "Chris Sawyer Productions",
   "year": "1999"
+ },
+ "pc-9x__rollercoaster-tycoon-2": {
+  "studio": "Chris Sawyer Productions",
+  "year": "2002"
  },
  "pc-9x__romance-of-the-three-kingdoms-v": {
   "studio": "Koei",
@@ -11154,6 +11330,10 @@
   "studio": "Blue Byte Software",
   "year": "1998"
  },
+ "pc-9x__shogo-mobile-armor-division": {
+  "studio": "Monolith Productions",
+  "year": "1998"
+ },
  "pc-9x__shogun-total-war": {
   "studio": "The Creative Assembly",
   "year": "2000"
@@ -11178,6 +11358,14 @@
   "studio": "Ubisoft",
   "year": "2001"
  },
+ "pc-9x__silent-storm": {
+  "studio": "Nival Interactive",
+  "year": "2003"
+ },
+ "pc-9x__silver": {
+  "studio": "Spiral House",
+  "year": "1999"
+ },
  "pc-9x__simcity-3000": {
   "studio": "Maxis",
   "year": "1999"
@@ -11189,6 +11377,10 @@
  "pc-9x__soldier-of-fortune": {
   "studio": "Raven Software",
   "year": "2000"
+ },
+ "pc-9x__spellforce-the-order-of-dawn": {
+  "studio": "Phenomic",
+  "year": "2003"
  },
  "pc-9x__star-trek-armada": {
   "studio": "Activision",
@@ -11222,6 +11414,10 @@
   "studio": "Big Ape Productions",
   "year": "1999"
  },
+ "pc-9x__star-wars-galactic-battlegrounds": {
+  "studio": "Ensemble Studios",
+  "year": "2001"
+ },
  "pc-9x__star-wars-jedi-knight-dark-forces-ii": {
   "studio": "LucasArts",
   "year": "1997"
@@ -11242,9 +11438,21 @@
   "studio": "Blizzard Entertainment",
   "year": "1998"
  },
+ "pc-9x__startopia": {
+  "studio": "Mucky Foot Productions",
+  "year": "2001"
+ },
  "pc-9x__steel-beasts": {
   "studio": "eSim Games",
   "year": "2000"
+ },
+ "pc-9x__stronghold": {
+  "studio": "FireFly Studios",
+  "year": "2001"
+ },
+ "pc-9x__stronghold-crusader": {
+  "studio": "FireFly Studios",
+  "year": "2002"
  },
  "pc-9x__subspace": {
   "studio": "Virgin Interactive",
@@ -11265,6 +11473,30 @@
  "pc-9x__tajemstvi-osliho-ostrova": {
   "studio": "malé české studio",
   "year": "1997"
+ },
+ "pc-9x__tex-murphy-overseer": {
+  "studio": "Access Software",
+  "year": "1998"
+ },
+ "pc-9x__tex-murphy-the-pandora-directive": {
+  "studio": "Access Software",
+  "year": "1996"
+ },
+ "pc-9x__the-guild": {
+  "studio": "4HEAD Studios",
+  "year": "2002"
+ },
+ "pc-9x__the-settlers-ii": {
+  "studio": "Blue Byte",
+  "year": "1996"
+ },
+ "pc-9x__the-settlers-iv": {
+  "studio": "Blue Byte",
+  "year": "2001"
+ },
+ "pc-9x__the-temple-of-elemental-evil": {
+  "studio": "Troika Games",
+  "year": "2003"
  },
  "pc-9x__theme-hospital": {
   "studio": "Bullfrog Productions",
@@ -11310,6 +11542,10 @@
   "studio": "Core Design",
   "year": "1999"
  },
+ "pc-9x__toonstruck": {
+  "studio": "Burst Studios",
+  "year": "1996"
+ },
  "pc-9x__total-annihilation": {
   "studio": "Cavedog Entertainment",
   "year": "1997"
@@ -11341,6 +11577,14 @@
  "pc-9x__unreal-tournament": {
   "studio": "Epic Games",
   "year": "1999"
+ },
+ "pc-9x__uplink": {
+  "studio": "Introversion Software",
+  "year": "2001"
+ },
+ "pc-9x__uru-ages-beyond-myst": {
+  "studio": "Cyan Worlds",
+  "year": "2003"
  },
  "pc-9x__vampire-masquerade-redemption": {
   "studio": "Nihilistic Software",
@@ -11401,6 +11645,14 @@
  "pc-9x__x-com-interceptor": {
   "studio": "MicroProse",
   "year": "1998"
+ },
+ "pc-9x__xiii": {
+  "studio": "Ubisoft Paris Studios",
+  "year": "2003"
+ },
+ "pc-9x__zeus-master-of-olympus": {
+  "studio": "Impressions Games",
+  "year": "2000"
  },
  "pc-9x__zork-grand-inquisitor": {
   "studio": "Activision",
@@ -11518,6 +11770,10 @@
   "studio": "Apogee Software",
   "year": "1992"
  },
+ "pc-dos__crusader-no-remorse": {
+  "studio": "Origin Systems",
+  "year": "1995"
+ },
  "pc-dos__crystal-caves": {
   "studio": "Apogee Software",
   "year": "1991"
@@ -11564,6 +11820,10 @@
  },
  "pc-dos__doom-ii-hell-on-earth": {
   "studio": "id Software",
+  "year": "1994"
+ },
+ "pc-dos__dragonsphere": {
+  "studio": "MicroProse",
   "year": "1994"
  },
  "pc-dos__duke-nukem-3d": {
@@ -11662,6 +11922,10 @@
   "studio": "Raven Software",
   "year": "1994"
  },
+ "pc-dos__heroes-of-might-and-magic": {
+  "studio": "New World Computing",
+  "year": "1995"
+ },
  "pc-dos__hexen-beyond-heretic": {
   "studio": "Raven Software",
   "year": "1995"
@@ -11669,6 +11933,10 @@
  "pc-dos__hocus-pocus": {
   "studio": "Moonlite Software",
   "year": "1994"
+ },
+ "pc-dos__i-have-no-mouth-and-i-must-scream": {
+  "studio": "The Dreamers Guild",
+  "year": "1995"
  },
  "pc-dos__incredible-machine": {
   "studio": "Dynamix",
@@ -11697,6 +11965,14 @@
  "pc-dos__ishar-legend-of-fortress": {
   "studio": "Silmarils",
   "year": "1992"
+ },
+ "pc-dos__jagged-alliance": {
+  "studio": "Madlab Software",
+  "year": "1994"
+ },
+ "pc-dos__jagged-alliance-deadly-games": {
+  "studio": "Sir-Tech Software",
+  "year": "1995"
  },
  "pc-dos__jazz-jackrabbit": {
   "studio": "Epic MegaGames",
@@ -11849,6 +12125,10 @@
  "pc-dos__panzer-general": {
   "studio": "Strategic Simulations, Inc.",
   "year": "1994"
+ },
+ "pc-dos__phantasmagoria": {
+  "studio": "Sierra On-Line",
+  "year": "1995"
  },
  "pc-dos__pipe-dream": {
   "studio": "The Assembly Line",
@@ -12034,6 +12314,10 @@
   "studio": "Totally Games",
   "year": "1993"
  },
+ "pc-dos__stonekeep": {
+  "studio": "Interplay",
+  "year": "1995"
+ },
  "pc-dos__strife-quest-for-sovereign": {
   "studio": "Rogue Entertainment",
   "year": "1996"
@@ -12066,6 +12350,10 @@
   "studio": "Strategic Simulations, Inc. (SSI)",
   "year": "1992"
  },
+ "pc-dos__teenagent": {
+  "studio": "Metropolis Software",
+  "year": "1994"
+ },
  "pc-dos__terminal-velocity": {
   "studio": "Terminal Reality",
   "year": "1995"
@@ -12078,9 +12366,21 @@
   "studio": "Spectrum HoloByte",
   "year": "1988"
  },
+ "pc-dos__tex-murphy-under-a-killing-moon": {
+  "studio": "Access Software",
+  "year": "1994"
+ },
+ "pc-dos__the-dig": {
+  "studio": "LucasArts",
+  "year": "1995"
+ },
  "pc-dos__the-elder-scrolls-adventures-redguard": {
   "studio": "Bethesda Softworks",
   "year": "1998"
+ },
+ "pc-dos__the-legend-of-kyrandia": {
+  "studio": "Westwood Studios",
+  "year": "1992"
  },
  "pc-dos__their-finest-hour-battle-of-britain": {
   "studio": "Lucasfilm Games",
@@ -12097,6 +12397,10 @@
  "pc-dos__transport-tycoon": {
   "studio": "Chris Sawyer Productions",
   "year": "1994"
+ },
+ "pc-dos__tyrian": {
+  "studio": "Eclipse Productions",
+  "year": "1995"
  },
  "pc-dos__ultima-ii-revenge-of-enchantress": {
   "studio": "Origin Systems",
@@ -12392,6 +12696,10 @@
  "pc-modern__age-of-mythology": {
   "studio": "Ensemble Studios",
   "year": "2002"
+ },
+ "pc-modern__age-of-wonders-shadow-magic": {
+  "studio": "Triumph Studios",
+  "year": "2004"
  },
  "pc-modern__alan-wake": {
   "studio": "Remedy Entertainment",
@@ -13041,6 +13349,10 @@
   "studio": "Bethesda Game Studios",
   "year": "2011"
  },
+ "pc-modern__empire-earth-ii": {
+  "studio": "Mad Doc Software",
+  "year": "2005"
+ },
  "pc-modern__empire-total-war": {
   "studio": "Creative Assembly",
   "year": "2009"
@@ -13080,6 +13392,10 @@
  "pc-modern__eve-online": {
   "studio": "CCP Games",
   "year": "2003"
+ },
+ "pc-modern__evil-genius": {
+  "studio": "Elixir Studios",
+  "year": "2004"
  },
  "pc-modern__f-e-r": {
   "studio": "Monolith Productions",
@@ -13193,6 +13509,10 @@
   "studio": "Altar Interactive",
   "year": "2004"
  },
+ "pc-modern__flatout": {
+  "studio": "Bugbear Entertainment",
+  "year": "2005"
+ },
  "pc-modern__flower": {
   "studio": "thatgamecompany",
   "year": "2019"
@@ -13200,6 +13520,10 @@
  "pc-modern__forza-motorsport-7": {
   "studio": "Turn 10 Studios",
   "year": "2017"
+ },
+ "pc-modern__freedom-force-vs-the-3rd-reich": {
+  "studio": "Irrational Games",
+  "year": "2005"
  },
  "pc-modern__frostpunk": {
   "studio": "11 bit studios",
@@ -13276,6 +13600,10 @@
  "pc-modern__grid-autosport": {
   "studio": "Codemasters",
   "year": "2014"
+ },
+ "pc-modern__ground-control-ii-operation-exodus": {
+  "studio": "Massive Entertainment",
+  "year": "2004"
  },
  "pc-modern__guacamelee": {
   "studio": "DrinkBox Studios",
@@ -13777,6 +14105,10 @@
   "studio": "Amazon Games",
   "year": "2021"
  },
+ "pc-modern__nexus-the-jupiter-incident": {
+  "studio": "Mithis Entertainment",
+  "year": "2004"
+ },
  "pc-modern__nibiru-age-of-secrets": {
   "studio": "Future Games",
   "year": "2005"
@@ -13840,6 +14172,10 @@
  "pc-modern__overwatch-2": {
   "studio": "Blizzard Entertainment",
   "year": "2022"
+ },
+ "pc-modern__painkiller": {
+  "studio": "People Can Fly",
+  "year": "2004"
  },
  "pc-modern__papers-please": {
   "studio": "Lucas Pope",
@@ -14092,6 +14428,10 @@
   "studio": "GSC Game World",
   "year": "2007"
  },
+ "pc-modern__sacred": {
+  "studio": "Ascaron Entertainment",
+  "year": "2004"
+ },
  "pc-modern__saints-row-2": {
   "studio": "Volition",
   "year": "2009"
@@ -14156,6 +14496,10 @@
   "studio": "Firaxis Games",
   "year": "2016"
  },
+ "pc-modern__sid-meier-s-pirates": {
+  "studio": "Firaxis Games",
+  "year": "2004"
+ },
  "pc-modern__silent-hunter-4-wolves-of-pacific": {
   "studio": "Ubisoft Romania",
   "year": "2007"
@@ -14191,6 +14535,10 @@
  "pc-modern__sleeping-dogs": {
   "studio": "United Front Games",
   "year": "2012"
+ },
+ "pc-modern__soldiers-heroes-of-world-war-ii": {
+  "studio": "Best Way",
+  "year": "2004"
  },
  "pc-modern__someday-you-ll-return": {
   "studio": "CBE Software",
@@ -14296,6 +14644,10 @@
   "studio": "Paradox Development Studio",
   "year": "2016"
  },
+ "pc-modern__still-life": {
+  "studio": "Microids",
+  "year": "2005"
+ },
  "pc-modern__strike-fighters-2": {
   "studio": "Third Wire Productions",
   "year": "2008"
@@ -14319,6 +14671,14 @@
  "pc-modern__svoboda-1945-liberation": {
   "studio": "Charles Games",
   "year": "2021"
+ },
+ "pc-modern__swat-4": {
+  "studio": "Irrational Games",
+  "year": "2005"
+ },
+ "pc-modern__syberia-ii": {
+  "studio": "Microids",
+  "year": "2004"
  },
  "pc-modern__tales-of-monkey-island": {
   "studio": "Telltale Games",
@@ -14451,6 +14811,10 @@
  "pc-modern__torment-tides-of-numenera": {
   "studio": "inXile Entertainment",
   "year": "2017"
+ },
+ "pc-modern__total-overdose-a-gunslinger-s-tale-in-mexico": {
+  "studio": "Deadline Games",
+  "year": "2005"
  },
  "pc-modern__total-war-attila": {
   "studio": "Creative Assembly",
@@ -14647,6 +15011,10 @@
  "pc-modern__warhammer-40-000-space-marine": {
   "studio": "Relic Entertainment",
   "year": "2011"
+ },
+ "pc-modern__warlords-battlecry-iii": {
+  "studio": "Infinite Interactive",
+  "year": "2004"
  },
  "pc-modern__wasteland-2": {
   "studio": "inXile Entertainment",

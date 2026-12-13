@@ -16825,6 +16825,432 @@
    "genre": "JRPG",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Heroes of Might and Magic III",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "FreeSpace 2",
+   "genre": "Vesmírná simulace",
+   "length": "M",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Empire Earth",
+   "genre": "Real-time strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Heroes of Might and Magic II",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Postal 2",
+   "genre": "Akční hra",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Heroes of Might and Magic IV",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Settlers II",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Stronghold",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Caesar III",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "The Temple of Elemental Evil",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "MDK",
+   "genre": "Akce",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Pharaoh",
+   "genre": "Budovatelská strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Shogo: Mobile Armor Division",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Clive Barker's Undying",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Stronghold Crusader",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Zeus: Master of Olympus",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Age of Wonders",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "RollerCoaster Tycoon 2",
+   "genre": "Budovatelská simulace",
+   "length": "XL",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Panzer General II",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Anachronox",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Descent 3",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "XIII",
+   "genre": "FPS",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Tex Murphy: The Pandora Directive",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "MDK 2",
+   "genre": "Akce",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "SpellForce: The Order of Dawn",
+   "genre": "RPG / RTS",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Constructor",
+   "genre": "Budovatelská strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Knights and Merchants: The Shattered Kingdom",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Silent Storm",
+   "genre": "Tahová taktika",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Kingpin: Life of Crime",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Desperados: Wanted Dead or Alive",
+   "genre": "Taktická strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Startopia",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Blood II: The Chosen",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Robin Hood: The Legend of Sherwood",
+   "genre": "Taktická strategie v reálném čase",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Broken Sword: The Sleeping Dragon",
+   "genre": "Adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Lionheart: Legacy of the Crusader",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Silver",
+   "genre": "Akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Realms of the Haunting",
+   "genre": "FPS",
+   "length": "L",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Lords of Magic",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ghost Master",
+   "genre": "Strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Battle Realms",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Star Wars: Galactic Battlegrounds",
+   "genre": "Real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Tex Murphy: Overseer",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Gorky 17",
+   "genre": "Taktické RPG",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Patrician III",
+   "genre": "Budovatelská strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "The Guild",
+   "genre": "Ekonomická simulace",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Hostile Waters: Antaeus Rising",
+   "genre": "Strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Conquest of the New World",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Toonstruck",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Majesty: The Fantasy Kingdom Sim",
+   "genre": "Budovatelská strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Anno 1602: Creation of a New World",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Phantasmagoria 2: A Puzzle of Flesh",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Leisure Suit Larry: Love for Sail!",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Age of Wonders II: The Wizard's Throne",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Independence War II: Edge of Chaos",
+   "genre": "Vesmírný simulátor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Settlers IV",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Independence War",
+   "genre": "Vesmírný simulátor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Disciples: Sacred Lands",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Postal",
+   "genre": "Akce",
+   "length": "S",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Uplink",
+   "genre": "Simulátor hackera",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Crusader: No Regret",
+   "genre": "Akční izometrická",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Carmageddon II: Carpocalypse Now",
+   "genre": "Závody a akce",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Die By The Sword",
+   "genre": "Akční fantasy",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Uru: Ages Beyond Myst",
+   "genre": "Adventura",
+   "length": "L",
+   "flags": [
+    "puzzle"
+   ]
   }
  ],
  "pc-dos": [
@@ -18243,6 +18669,92 @@
    "name": "Destruction Derby",
    "genre": "závodní hra / demoliční derby",
    "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Tyrian",
+   "genre": "Vesmírná střílečka",
+   "length": "M",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Tex Murphy: Under a Killing Moon",
+   "genre": "Adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Teenagent",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Jagged Alliance: Deadly Games",
+   "genre": "Taktická tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Heroes of Might and Magic",
+   "genre": "Tahová strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Stonekeep",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Crusader: No Remorse",
+   "genre": "Akce",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Phantasmagoria",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Dragonsphere",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Jagged Alliance",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "I Have No Mouth, and I Must Scream",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "The Dig",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "The Legend of Kyrandia",
+   "genre": "Adventura",
+   "length": "M",
    "flags": []
   }
  ],
@@ -22223,6 +22735,110 @@
   {
    "name": "Forza Motorsport 7",
    "genre": "závodní simulátor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "SWAT 4",
+   "genre": "Taktická FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Painkiller",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Evil Genius",
+   "genre": "Budovatelská strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sacred",
+   "genre": "RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Age of Wonders: Shadow Magic",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Syberia II",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FlatOut",
+   "genre": "Arkádové závody",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Warlords Battlecry III",
+   "genre": "RTS / RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Empire Earth II",
+   "genre": "Realtimová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Still Life",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Total Overdose: A Gunslinger's Tale in Mexico",
+   "genre": "Akce",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Soldiers: Heroes of World War II",
+   "genre": "Taktická strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Ground Control II: Operation Exodus",
+   "genre": "Real-time strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Nexus: The Jupiter Incident",
+   "genre": "Taktická vesmírná strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Freedom Force vs. the 3rd Reich",
+   "genre": "Taktické RPG",
    "length": "L",
    "flags": []
   }
