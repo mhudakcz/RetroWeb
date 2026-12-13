@@ -794,6 +794,26 @@ def build():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(dataset, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    # Zanry bez mapovani. Pole `genre` je volny text, takze kazda nova davka
+    # her muze privest zapis, ktery slovnik nezna — a ten by se na cizojazycne
+    # strance tise vypsal cesky. Radsi o tom vedet hned.
+    mapa_f = ROOT / "src/data/zanry_mapa.json"
+    if mapa_f.exists():
+        mapa = json.loads(mapa_f.read_text("utf-8"))
+        chybi = {}
+        for p in platforms_out:
+            for g in p.get("games", []) or []:
+                z = (g.get("genre") or "").strip()
+                if z and z not in mapa:
+                    chybi[z] = chybi.get(z, 0) + 1
+        if chybi:
+            celkem = sum(chybi.values())
+            print(f"\n[!] zanr bez prekladu: {len(chybi)} zapisu, {celkem} her"
+                  f" — spust tools/zanry_mapa.py --zapsat")
+            for z, n in sorted(chybi.items(), key=lambda x: -x[1])[:10]:
+                print(f"      {n:4d}x {z}")
+            print()
+
     # report
     print(f"Platforem: {len(platforms_out)}")
     print(f"Her celkem: {total_games}")

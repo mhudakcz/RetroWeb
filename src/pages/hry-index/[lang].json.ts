@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { localeData, genreCats, alphaLetter } from '../../lib/data';
+import { zanrNazev } from '../../lib/zanry';
 import { LOCALES, DEFAULT_LOCALE } from '../../lib/i18n';
 import type { Locale } from '../../lib/i18n';
 
@@ -83,7 +84,7 @@ export const GET: APIRoute = ({ params }) => {
       f: fold(holy(g.name)),
       s: g.slug,
       p: g.platform.slug,
-      g: g.genre || '',
+      g: zanrNazev(locale, g.genre) || g.genre || '',
       d: g.length || '',
       l: g.flags || [],
       c: genreCats(g.genre),

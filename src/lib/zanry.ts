@@ -1,5 +1,7 @@
 import zanryRaw from '../data/zanry.json';
 import zanryTextRaw from '../data/zanry_text.json';
+import slovnikRaw from '../data/zanry_slovnik.json';
+import mapaRaw from '../data/zanry_mapa.json';
 import { localeData, normGameName, type Game, type Platform } from './data';
 import { DEFAULT_LOCALE } from './i18n';
 import type { Locale } from './i18n';
@@ -36,6 +38,7 @@ type Definice = {
 };
 
 const definice = zanryRaw as Definice[];
+const slovnik = slovnikRaw as { slug: string; name: Record<string, string> }[];
 const texty = zanryTextRaw as Record<
   string,
   { intro?: Record<string, string>; ery?: Record<string, Record<string, string>> }
@@ -73,6 +76,31 @@ const rok = (g: Game): number | null => {
   const m = /\d{4}/.exec(String(g.year ?? ''));
   return m ? Number(m[0]) : null;
 };
+
+/**
+ * Nazev zanru hry v danem jazyce.
+ *
+ * Pole `genre` u hry je volny text — 1639 ruznych zapisu na 7690 her, z toho
+ * skoro tisic pouzitych jen jednou. Byl navic cesky, takze na anglicke,
+ * nemecke a francouzske strance svitila "Plošinovka".
+ *
+ * Mapa (zanry_mapa.json, vyrobena tools/zanry_mapa.py) prevadi zapis na slug
+ * ze slovniku, ktery ma jmeno ve vsech ctyrech jazycich. Pokryti je 99,9 %;
+ * zbytek SCHVALNE propadne na puvodni retezec, aby dira v mape nikdy
+ * neznamenala prazdny stitek.
+ *
+ * Surovy zapis zustava v datech — meni se jen to, co se zobrazuje. Filtr ve
+ * vypisu her (GENRE_CATS) i rozcestniky na /zanry maji vlastni parovani a
+ * tahle funkce se jich netyka.
+ */
+export function zanrNazev(locale: Locale, genre: string | null | undefined): string {
+  const text = (genre ?? '').trim();
+  if (!text) return '';
+  const slug = (mapaRaw as Record<string, string>)[text];
+  if (!slug) return text;
+  const polozka = slovnik.find((z) => z.slug === slug);
+  return polozka?.name[locale] || polozka?.name[DEFAULT_LOCALE] || text;
+}
 
 /**
  * Zanr hry se porovnava bez diakritiky.

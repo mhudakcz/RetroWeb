@@ -4,6 +4,7 @@ import Lightbox from './Lightbox.astro';
 import SwipeNav from './SwipeNav.astro';
 import ZnackyHry from './ZnackyHry.astro';
 import { t, localizePath, DEFAULT_LOCALE } from '../lib/i18n';
+import { zanrNazev } from '../lib/zanry';
 import type { Locale } from '../lib/i18n';
 
 interface Props { slug: string; locale?: Locale; }
@@ -106,7 +107,7 @@ const posText = {
       </a>
       <h1 set:html={nameHtml} />
       <div class="facts">
-        {game.genre && <span class="tag tag-genre" style={`--c1:${platform.color}`}>{game.genre}</span>}
+        {game.genre && <span class="tag tag-genre" style={`--c1:${platform.color}`}>{zanrNazev(locale, game.genre)}</span>}
         {game.year && <span class="tag">{game.year}</span>}
         {game.os?.map((o) => <span class="tag tag-os">{o}</span>)}
         {game.studio && (studioLink(game.studio)

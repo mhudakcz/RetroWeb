@@ -1,6 +1,7 @@
 ---
 import { FLAG_LABEL, mdInline, type Game, type Platform } from '../lib/data';
 import { navHref, DEFAULT_LOCALE } from '../lib/i18n';
+import { zanrNazev } from '../lib/zanry';
 import type { Locale } from '../lib/i18n';
 
 interface Props {
@@ -46,7 +47,7 @@ const hasInfo = Boolean(game.article || game.detail);
 
   <div class="tags">
     {showPlatform && znacky.map((p) => <span class="tag tag-platform">{p.short}</span>)}
-    {game.genre && <span class="tag tag-genre">{game.genre}</span>}
+    {game.genre && <span class="tag tag-genre">{zanrNazev(locale, game.genre)}</span>}
     {game.length && <span class="tag">⏱ {game.length}</span>}
     {game.flags.map((f) => <span class="tag tag-flag">{FLAG_LABEL[f]}</span>)}
   </div>
