@@ -46,8 +46,37 @@ def platforma(rok):
     return "pc-modern"
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gog_mezery  # noqa: E402  (sousedni skript, kvuli parovani nazvu)
+
+
 def _norm(name):
     return re.sub(r"[^a-z0-9]+", " ", (name or "").lower()).strip()
+
+
+def _tvary_katalogu(data):
+    """
+    Vsechny tvary nazvu her, ktere uz mame.
+
+    Proste _norm nestaci: GOG prodava "Heroes of Might and Magic 3: Complete",
+    my mame "Heroes of Might and Magic III". Pro cloveka tataz hra, pro
+    porovnani po znacich dve ruzne. Proto se pouziva normalizace z
+    gog_mezery.py, ktera rimske cislice prevadi na arabske a odrezava edice.
+    """
+    tvary = set()
+    for p in data["platforms"]:
+        for g in p["games"]:
+            t = gog_mezery.tvary(g["name"])
+            tvary.add(t["cely"])
+            if t["bez"]:
+                tvary.add(t["bez"])
+    tvary.discard("")
+    return tvary
+
+
+def _uz_mame(titul, tvary_kat):
+    t = gog_mezery.tvary(titul)
+    return bool(t["cely"] in tvary_kat or (t["bez"] and t["bez"] in tvary_kat))
 
 
 def _slugify(platform, name):
@@ -67,8 +96,10 @@ def pripravit(work, pocet, davka, od, do):
     data = json.loads((ROOT / "src/data/dataset.json").read_text("utf-8"))
     zname = {(p["slug"], _norm(g["name"]))
              for p in data["platforms"] for g in p["games"]}
+    tvary_kat = _tvary_katalogu(data)
 
     vybrane = []
+    vynechano = 0
     for x in vse:
         r = x.get("rok")
         if not r or (od and r < od) or (do and r > do):
@@ -78,6 +109,11 @@ def pripravit(work, pocet, davka, od, do):
             continue
         titul = cisty_titul(x["titul"])
         if (plat, _norm(titul)) in zname:
+            continue
+        # Seznam chybejicich muze byt starsi nez katalog — hry pridane
+        # minulou davkou v nem jeste jsou. Agentovi je posilat nemusime.
+        if _uz_mame(titul, tvary_kat):
+            vynechano += 1
             continue
         vybrane.append({
             "titul": titul,
@@ -104,7 +140,8 @@ def pripravit(work, pocet, davka, od, do):
         })
 
     (work / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), "utf-8")
-    print(f"her k doplneni: {len(vybrane)}, davek: {len(plan)}")
+    print(f"her k doplneni: {len(vybrane)}, davek: {len(plan)}"
+          f"{f', jiz v katalogu vynechano: {vynechano}' if vynechano else ''}")
     for j in plan:
         prvni = json.loads(Path(j["inp"]).read_text("utf-8"))[0]["titul"]
         print(f"  davka {j['i']:02d}: {j['count']:2d} her, zacina {prvni}")

@@ -17251,6 +17251,466 @@
    "flags": [
     "puzzle"
    ]
+  },
+  {
+   "name": "Moto Racer",
+   "genre": "Závodní arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Fantasy General",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Evil Islands",
+   "genre": "RPG",
+   "length": "L",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Omikron: The Nomad Soul",
+   "genre": "Akční adventura",
+   "length": "L",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "1nsane",
+   "genre": "Závodní arkáda",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Imperialism II: The Age of Exploration",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Rune",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Warlords Battlecry II",
+   "genre": "Strategie v reálném čase s prvky RPG",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Sensible World of Soccer 96/97",
+   "genre": "Fotbalová simulace",
+   "length": "XL",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Hard Truck 2: King of the Road",
+   "genre": "Závodní a manažerský simulátor",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Capitalism Plus",
+   "genre": "Ekonomická simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Capitalism II",
+   "genre": "Ekonomická simulace",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Seven Kingdoms",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Imperialism",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Warlords III: Darklords Rising",
+   "genre": "Tahová strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Pro Pinball: Big Race USA",
+   "genre": "Simulátor",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Pro Pinball: Timeshock!",
+   "genre": "Simulátor",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Tzar: The Burden of the Crown",
+   "genre": "Real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "SiN",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "AquaNox 2: Revelation",
+   "genre": "Akční střílečka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Empires: Dawn of the Modern World",
+   "genre": "Real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "I.G.I.-2: Covert Strike",
+   "genre": "FPS",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Return to Krondor",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Earth 2140",
+   "genre": "Real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Dark Fall: The Journal",
+   "genre": "Adventura",
+   "length": "S",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "KKND: Krush Kill 'n' Destroy",
+   "genre": "Real-time strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Combat Mission: Beyond Overlord",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Indiana Jones and the Emperor's Tomb",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Master of Orion III",
+   "genre": "4X strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "AquaNox",
+   "genre": "Akční střílečka",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Zork Nemesis: The Forbidden Lands",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "puzzle"
+   ]
+  },
+  {
+   "name": "Atlantis: The Lost Tales",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Metal Fatigue",
+   "genre": "Real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Fragile Allegiance",
+   "genre": "Vesmírná ekonomická strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Harvester",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "ANSTOSS 3: Der Fußballmanager",
+   "genre": "Fotbalový manažer",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Port Royale",
+   "genre": "Obchodní strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Praetorians",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Feeble Files",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Soldier of Fortune II: Double Helix",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Project Eden",
+   "genre": "Akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Archimedean Dynasty",
+   "genre": "Simulátor ponorky",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Evolva",
+   "genre": "Akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Conquest: Frontier Wars",
+   "genre": "Realtimová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "The Journeyman Project 3: Legacy of Time",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "puzzle"
+   ]
+  },
+  {
+   "name": "Seven Kingdoms II",
+   "genre": "Realtimová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Railroad Tycoon II",
+   "genre": "Ekonomická simulace",
+   "length": "XL",
+   "flags": [
+    "mustplay"
+   ]
+  },
+  {
+   "name": "Ignition",
+   "genre": "Závodní hra",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Alien Nations",
+   "genre": "Realtimová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Gangsters: Organized Crime",
+   "genre": "Manažerská strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "MissionForce: CyberStorm",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Amerzone: The Explorer's Legacy",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Pro Pinball: Fantastic Journey",
+   "genre": "Simulátor / Pinball",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Time Commando",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Moto Racer 2",
+   "genre": "Závodní arkáda",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "In Cold Blood",
+   "genre": "Špionážní adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Summoner",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Indiana Jones and the Infernal Machine",
+   "genre": "Akční adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Final Liberation: Warhammer Epic 40,000",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Anno 1503 A.D.",
+   "genre": "Budovatelská strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Revenant",
+   "genre": "Akční RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Rage of Mages",
+   "genre": "RPG / strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Celtic Kings: Rage of War",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Krush Kill 'N Destroy 2: Krossfire",
+   "genre": "Strategie v reálném čase",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Sea Dogs",
+   "genre": "RPG / námořní akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Etherlords",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Freedom Force",
+   "genre": "Taktická akce",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Myst III: Exile",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "puzzle"
+   ]
+  },
+  {
+   "name": "Stargunner",
+   "genre": "Arkádová střílečka",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Imperium Galactica",
+   "genre": "Vesmírná strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Terra Nova: Strike Force Centauri",
+   "genre": "Taktická akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Daikatana",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
   }
  ],
  "pc-dos": [
@@ -18756,6 +19216,59 @@
    "genre": "Adventura",
    "length": "M",
    "flags": []
+  },
+  {
+   "name": "Flight of the Amazon Queen",
+   "genre": "Adventura",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "The Journeyman Project 2: Buried in Time",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "puzzle"
+   ]
+  },
+  {
+   "name": "Screamer",
+   "genre": "Arkádové závody",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Torin's Passage",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Anvil of Dawn",
+   "genre": "RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Magic Carpet 2: The Netherworlds",
+   "genre": "Akce",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Sid Meier's Covert Action",
+   "genre": "Špionážní simulátor",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Shivers",
+   "genre": "Hororová adventura",
+   "length": "M",
+   "flags": [
+    "puzzle",
+    "mature"
+   ]
   }
  ],
  "pc-engine": [
@@ -22841,6 +23354,126 @@
    "genre": "Taktické RPG",
    "length": "L",
    "flags": []
+  },
+  {
+   "name": "Earth 2160",
+   "genre": "Real-time strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Port Royale 2",
+   "genre": "Obchodní strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Star Wolves",
+   "genre": "Vesmírná strategie s prvky RPG",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Forgotten Realms: Demon Stone",
+   "genre": "Akční dobrodružství",
+   "length": "S",
+   "flags": []
+  },
+  {
+   "name": "Perimeter",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "OpenTTD",
+   "genre": "Budovatelská strategie",
+   "length": "XL",
+   "flags": [
+    "homebrew"
+   ]
+  },
+  {
+   "name": "Creatures Exodus",
+   "genre": "Simulátor",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Judge Dredd: Dredd vs Death",
+   "genre": "FPS",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Etherlords II",
+   "genre": "Tahová strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Imperial Glory",
+   "genre": "Strategie",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Darwinia",
+   "genre": "Strategie",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "FATE",
+   "genre": "Akční RPG",
+   "length": "M",
+   "flags": []
+  },
+  {
+   "name": "Shadowgrounds",
+   "genre": "Akční střílečka",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "GUN",
+   "genre": "Akční adventura / western",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Cold Fear",
+   "genre": "Survival horror",
+   "length": "M",
+   "flags": [
+    "mature"
+   ]
+  },
+  {
+   "name": "Chris Sawyer's Locomotion",
+   "genre": "Budovatelská strategie",
+   "length": "XL",
+   "flags": []
+  },
+  {
+   "name": "Heritage of Kings: The Settlers",
+   "genre": "Strategie v reálném čase",
+   "length": "L",
+   "flags": []
+  },
+  {
+   "name": "Return to Mysterious Island",
+   "genre": "Adventura",
+   "length": "M",
+   "flags": [
+    "puzzle"
+   ]
   }
  ],
  "pc-vr": [
