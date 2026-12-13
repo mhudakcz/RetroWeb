@@ -57,7 +57,7 @@ export function localizePath(l: Locale, path: string): string {
  *  Root cesta sekce ('/', '/platformy', '/hry', …). */
 export const LOCALIZED_SECTIONS = new Set<string>([
   '/', '/podporit', '/kontakt', '/platformy', '/studia', '/hry', '/hardware', '/o-projektu',
-  '/zmeny', '/serie',
+  '/zmeny', '/serie', '/ochrana-udaju', '/zanry',
 ]);
 
 /** Root sekce z cesty: '/platformy/game-boy' -> '/platformy', '/' -> '/'. */
@@ -165,6 +165,25 @@ const UI: Dict = {
   'nav.studios': { cs: 'Studia', en: 'Studios', de: 'Studios', fr: 'Studios' },
   'nav.series': { cs: 'Série', en: 'Series', de: 'Reihen', fr: 'Séries' },
   'nav.genres': { cs: 'Žánry', en: 'Genres', de: 'Genres', fr: 'Genres' },
+
+  // --- souhlas a ochrana údajů ---
+  'souhlas.nadpis': {
+    cs: 'Měření návštěvnosti',
+    en: 'Analytics',
+    de: 'Besuchsmessung',
+    fr: 'Mesure d’audience',
+  },
+  'souhlas.text': {
+    cs: 'Rád bych věděl, které stránky lidi čtou — pomáhá mi to rozhodnout, co psát dál. Bez souhlasu web funguje úplně stejně a nic se neměří.',
+    en: 'I would like to know which pages people read — it helps me decide what to write next. Without consent the site works exactly the same and nothing is measured.',
+    de: 'Ich wüsste gern, welche Seiten gelesen werden — das hilft mir zu entscheiden, was ich als Nächstes schreibe. Ohne Zustimmung funktioniert die Seite genauso und es wird nichts gemessen.',
+    fr: 'J’aimerais savoir quelles pages sont lues — cela m’aide à décider quoi écrire ensuite. Sans consentement, le site fonctionne exactement pareil et rien n’est mesuré.',
+  },
+  'souhlas.prijmout': { cs: 'Souhlasím', en: 'Accept', de: 'Zustimmen', fr: 'Accepter' },
+  'souhlas.odmitnout': { cs: 'Odmítnout', en: 'Decline', de: 'Ablehnen', fr: 'Refuser' },
+  'souhlas.vice': { cs: 'Co se měří a proč', en: 'What is measured and why', de: 'Was gemessen wird und warum', fr: 'Ce qui est mesuré et pourquoi' },
+  'souhlas.zmenit': { cs: 'Nastavení soukromí', en: 'Privacy settings', de: 'Datenschutz-Einstellungen', fr: 'Paramètres de confidentialité' },
+  'nav.privacy': { cs: 'Ochrana údajů', en: 'Privacy', de: 'Datenschutz', fr: 'Confidentialité' },
 
   // --- zanrove rozcestniky ---
   'genres.eyebrow': { cs: 'CO SI ZAHRÁT', en: 'WHAT TO PLAY', de: 'WAS SPIELEN', fr: 'QUOI JOUER' },

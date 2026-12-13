@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/pohyb.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Souhlas from '../components/Souhlas.astro';
 import type { Locale } from '../lib/i18n';
 import { DEFAULT_LOCALE, LOCALES, localizePath } from '../lib/i18n';
 
@@ -92,10 +93,29 @@ const jsonLd = {
     {
       import.meta.env.PROD && (
         <>
-          <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-P1699EJJD9"></script>
+          {/* Výchozí stav souhlasu. MUSÍ být před gtag.js — jinak měřicí kód
+              stihne zapsat cookie dřív, než se návštěvník vyjádří. Vše je
+              odmítnuté; na „granted" to přepne až lišta (Souhlas.astro).
+              wait_for_update dá jejímu skriptu čas se ozvat, než se odešle
+              první zásah. */}
           <script is:inline>
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            gtag('consent', 'default', {
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied',
+              analytics_storage: 'denied',
+              personalization_storage: 'denied',
+              functionality_storage: 'denied',
+              security_storage: 'granted',
+              wait_for_update: 500
+            });
+            gtag('set', 'ads_data_redaction', true);
+            gtag('set', 'url_passthrough', true);
+          </script>
+          <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-P1699EJJD9"></script>
+          <script is:inline>
             gtag('js', new Date());
             gtag('config', 'G-P1699EJJD9');
           </script>
@@ -111,6 +131,7 @@ const jsonLd = {
       <slot />
     </main>
     <Footer locale={locale} localized={localized} />
+    <Souhlas locale={locale} />
 
     <script is:inline>
       /*

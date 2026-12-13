@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import OchranaUdaju from '../../components/OchranaUdaju.astro';
+import { t, localePaths } from '../../lib/i18n';
+import type { Locale } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return localePaths();
+}
+const locale = Astro.params.lang as Locale;
+const DESC = {
+  en: 'What RetroWeb measures, what it stores and why. Analytics only with consent, sign-in optional, nothing sold on.',
+  de: 'Was RetroWeb misst, was gespeichert wird und warum. Analyse nur mit Zustimmung, Anmeldung freiwillig, nichts wird weitergegeben.',
+  fr: 'Ce que RetroWeb mesure, ce qu’il conserve et pourquoi. Mesure uniquement avec consentement, connexion facultative, rien n’est revendu.',
+}[locale];
+---
+
+<Base title={t(locale, 'nav.privacy')} description={DESC} locale={locale} localized>
+  <OchranaUdaju locale={locale} />
+</Base>

@@ -1,0 +1,217 @@
+---
+import { t, localizePath, DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+
+const { locale = DEFAULT_LOCALE } = Astro.props as { locale?: Locale };
+const lp = (p: string) => localizePath(locale, p);
+
+/**
+ * Zásady ochrany údajů.
+ *
+ * Psané podle toho, co web OPRAVDU dělá, ne podle vzoru staženého z internetu:
+ * GA4 jen v produkci a jen po souhlasu, přihlášení přes Supabase, tři položky
+ * v localStorage a logy hostingu. Když se přidá něco dalšího (reklamy,
+ * affiliate), musí to přibýt i sem — jinak zásady lžou.
+ */
+
+const T = {
+  cs: {
+    h1: 'Ochrana údajů',
+    lead: 'RetroWeb je osobní projekt, ne firma. Sbírám co nejmíň a nic neprodávám dál. Tady je přesně, co se děje.',
+    sekce: [
+      {
+        nad: 'Měření návštěvnosti',
+        p: [
+          'Používám Google Analytics 4, a to <strong>jen po tvém souhlasu</strong>. Dokud nesouhlasíš, měřicí kód neukládá žádné cookies a neposílá o tobě nic — web funguje úplně stejně.',
+          'Zajímá mě jediné: které stránky lidi čtou, odkud přišli a jestli jim web funguje na mobilu. Podle toho se rozhoduju, co psát dál. Nepotřebuju vědět, kdo jsi.',
+          'Rozhodnutí jde kdykoli změnit odkazem <em>Nastavení soukromí</em> v patičce.',
+        ],
+      },
+      {
+        nad: 'Přihlášení a seznam her',
+        p: [
+          'Přihlášení je dobrovolné a slouží jen k tomu, aby sis mohl označovat hry do vlastního seznamu. Přihlašuje se odkazem poslaným na e‑mail, takže tu nejsou žádná hesla.',
+          'Uloží se tvoje e‑mailová adresa a seznam her, které sis označil. Účty běží na službě Supabase. Když účet zrušíš, zmizí obojí.',
+        ],
+      },
+      {
+        nad: 'Co se ukládá v prohlížeči',
+        p: [
+          'Web si do prohlížeče ukládá tři věci, a žádná z nich se nikam neposílá: zvolený světlý nebo tmavý režim, rozečtené číslo magazínu a tvoje rozhodnutí o souhlasu. Po přihlášení k tomu přibude přihlašovací údaj.',
+        ],
+      },
+      {
+        nad: 'Hosting',
+        p: [
+          'Web běží na Netlify, které si jako každý server vede provozní záznamy včetně IP adres. To je technická nutnost provozu, ne něco, k čemu bych se dostal nebo co bych sledoval.',
+        ],
+      },
+      {
+        nad: 'Tvoje práva',
+        p: [
+          'Můžeš chtít vědět, co o tobě mám, nechat si to opravit nebo smazat. Napiš mi přes <a href="__KONTAKT__">kontaktní formulář</a> a vyřídím to. Protože toho ukládám minimum, bývá odpověď krátká.',
+        ],
+      },
+    ],
+    zmena: 'Poslední změna: prosinec 2026.',
+  },
+  en: {
+    h1: 'Privacy',
+    lead: 'RetroWeb is a personal project, not a company. I collect as little as possible and sell nothing on. Here is exactly what happens.',
+    sekce: [
+      {
+        nad: 'Analytics',
+        p: [
+          'I use Google Analytics 4, and <strong>only once you agree</strong>. Until then the measurement code stores no cookies and sends nothing about you — the site works exactly the same.',
+          'One thing interests me: which pages people read, where they came from and whether the site works on their phone. That is how I decide what to write next. I do not need to know who you are.',
+          'You can change your mind any time through <em>Privacy settings</em> in the footer.',
+        ],
+      },
+      {
+        nad: 'Sign-in and your game list',
+        p: [
+          'Signing in is optional and exists only so you can mark games into your own list. You sign in through a link sent to your e‑mail, so there are no passwords here.',
+          'What gets stored is your e‑mail address and the games you marked. Accounts run on Supabase. Delete the account and both are gone.',
+        ],
+      },
+      {
+        nad: 'What is kept in your browser',
+        p: [
+          'The site keeps three things in your browser, none of which go anywhere: light or dark mode, the magazine issue you were reading, and your consent decision. Once signed in, a sign-in token is added.',
+        ],
+      },
+      {
+        nad: 'Hosting',
+        p: [
+          'The site runs on Netlify, which like any server keeps operational logs including IP addresses. That is a technical necessity of running a site, not something I reach into or watch.',
+        ],
+      },
+      {
+        nad: 'Your rights',
+        p: [
+          'You can ask what I hold about you, have it corrected or deleted. Write to me through the <a href="__KONTAKT__">contact form</a> and I will sort it out. Since I store very little, the answer is usually short.',
+        ],
+      },
+    ],
+    zmena: 'Last updated: December 2026.',
+  },
+  de: {
+    h1: 'Datenschutz',
+    lead: 'RetroWeb ist ein persönliches Projekt, keine Firma. Ich sammle so wenig wie möglich und gebe nichts weiter. Hier steht genau, was passiert.',
+    sekce: [
+      {
+        nad: 'Besuchsmessung',
+        p: [
+          'Ich nutze Google Analytics 4, und zwar <strong>erst nach deiner Zustimmung</strong>. Bis dahin speichert der Messcode keine Cookies und sendet nichts über dich — die Seite funktioniert genauso.',
+          'Mich interessiert nur eines: welche Seiten gelesen werden, woher die Leute kommen und ob die Seite auf dem Handy läuft. Danach entscheide ich, was ich als Nächstes schreibe. Wer du bist, muss ich nicht wissen.',
+          'Die Entscheidung lässt sich jederzeit über <em>Datenschutz-Einstellungen</em> in der Fußzeile ändern.',
+        ],
+      },
+      {
+        nad: 'Anmeldung und Spieleliste',
+        p: [
+          'Die Anmeldung ist freiwillig und dient nur dazu, Spiele auf einer eigenen Liste zu markieren. Angemeldet wird über einen Link per E‑Mail, Passwörter gibt es hier also keine.',
+          'Gespeichert werden deine E‑Mail-Adresse und die markierten Spiele. Die Konten laufen bei Supabase. Löschst du das Konto, ist beides weg.',
+        ],
+      },
+      {
+        nad: 'Was im Browser bleibt',
+        p: [
+          'Die Seite legt drei Dinge im Browser ab, von denen nichts irgendwohin geht: heller oder dunkler Modus, die zuletzt geöffnete Magazinausgabe und deine Entscheidung zur Zustimmung. Nach der Anmeldung kommt ein Anmelde-Token dazu.',
+        ],
+      },
+      {
+        nad: 'Hosting',
+        p: [
+          'Die Seite läuft bei Netlify, das wie jeder Server Betriebsprotokolle samt IP-Adressen führt. Das gehört technisch zum Betrieb, ist nichts, worauf ich zugreife oder was ich auswerte.',
+        ],
+      },
+      {
+        nad: 'Deine Rechte',
+        p: [
+          'Du kannst erfahren, was ich über dich habe, es berichtigen oder löschen lassen. Schreib mir über das <a href="__KONTAKT__">Kontaktformular</a>, ich kümmere mich darum. Da ich sehr wenig speichere, fällt die Antwort meist kurz aus.',
+        ],
+      },
+    ],
+    zmena: 'Zuletzt geändert: Dezember 2026.',
+  },
+  fr: {
+    h1: 'Confidentialité',
+    lead: 'RetroWeb est un projet personnel, pas une entreprise. Je collecte le moins possible et ne revends rien. Voici exactement ce qui se passe.',
+    sekce: [
+      {
+        nad: 'Mesure d’audience',
+        p: [
+          'J’utilise Google Analytics 4, et <strong>seulement après votre accord</strong>. Jusque-là, le code de mesure n’enregistre aucun cookie et n’envoie rien vous concernant — le site fonctionne exactement pareil.',
+          'Une seule chose m’intéresse : quelles pages sont lues, d’où viennent les visiteurs et si le site fonctionne sur leur téléphone. C’est ainsi que je décide quoi écrire ensuite. Je n’ai pas besoin de savoir qui vous êtes.',
+          'Vous pouvez changer d’avis à tout moment via <em>Paramètres de confidentialité</em> en pied de page.',
+        ],
+      },
+      {
+        nad: 'Connexion et liste de jeux',
+        p: [
+          'La connexion est facultative et sert uniquement à marquer des jeux dans votre propre liste. On se connecte par un lien envoyé par e‑mail, il n’y a donc aucun mot de passe ici.',
+          'Sont enregistrés votre adresse e‑mail et les jeux marqués. Les comptes tournent chez Supabase. Supprimez le compte et les deux disparaissent.',
+        ],
+      },
+      {
+        nad: 'Ce qui reste dans le navigateur',
+        p: [
+          'Le site conserve trois choses dans votre navigateur, dont aucune ne part ailleurs : le mode clair ou sombre, le numéro du magazine en cours de lecture et votre décision sur le consentement. Une fois connecté, un jeton de connexion s’y ajoute.',
+        ],
+      },
+      {
+        nad: 'Hébergement',
+        p: [
+          'Le site tourne chez Netlify, qui comme tout serveur tient des journaux d’exploitation incluant les adresses IP. C’est une nécessité technique, pas quelque chose que je consulte ou surveille.',
+        ],
+      },
+      {
+        nad: 'Vos droits',
+        p: [
+          'Vous pouvez demander ce que je détiens sur vous, le faire corriger ou supprimer. Écrivez-moi via le <a href="__KONTAKT__">formulaire de contact</a> et je m’en occupe. Comme je stocke très peu, la réponse est en général courte.',
+        ],
+      },
+    ],
+    zmena: 'Dernière mise à jour : décembre 2026.',
+  },
+}[locale];
+
+const kontakt = lp('/kontakt');
+---
+
+<section class="container head">
+  <p class="eyebrow">{t(locale, 'nav.privacy')}</p>
+  <h1>{T.h1}</h1>
+  <p class="muted lead">{T.lead}</p>
+</section>
+
+<section class="container obsah">
+  {T.sekce.map((s) => (
+    <section class="blok">
+      <h2>{s.nad}</h2>
+      {s.p.map((odst) => <p set:html={odst.replace('__KONTAKT__', kontakt)} />)}
+    </section>
+  ))}
+
+  <p class="zmena muted">
+    {T.zmena}
+    <button type="button" class="odkaz" data-souhlas-znovu>{t(locale, 'souhlas.zmenit')}</button>
+  </p>
+</section>
+
+<style>
+  .head { padding-block: 48px 0; }
+  .head h1 { font-size: clamp(2rem, 5vw, 3rem); margin-block: 8px 10px; }
+  .lead { font-size: 1.05rem; max-width: 60ch; }
+  .obsah { padding-block: 10px 60px; max-width: 72ch; }
+  .blok { margin-top: 34px; }
+  .blok h2 { font-size: 1.25rem; margin-bottom: 10px; }
+  .blok p { line-height: 1.7; margin-bottom: 12px; }
+  .blok :global(a) { color: var(--accent); }
+  .zmena { margin-top: 40px; font-size: 0.88rem; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .odkaz {
+    background: none; border: none; padding: 0; cursor: pointer;
+    color: var(--accent); font: inherit; text-decoration: underline;
+  }
+</style>

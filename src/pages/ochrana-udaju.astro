@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import OchranaUdaju from '../components/OchranaUdaju.astro';
+import { t } from '../lib/i18n';
+---
+
+<Base title={t('cs', 'nav.privacy') + ' — co se měří a co se ukládá'} description="Co RetroWeb měří, co ukládá a proč. Analytika jen po souhlasu, přihlášení dobrovolné, nic se neprodává dál." locale="cs" localized>
+  <OchranaUdaju locale="cs" />
+</Base>

@@ -35,6 +35,10 @@ const gamesRounded = Math.floor(stats.games / 100) * 100;
         <ul class="links">
           <li><a href={lp('/kontakt')}>{t(locale, 'nav.contact')}</a></li>
           <li><a href={lp('/podporit')}>{t(locale, 'nav.support')}</a></li>
+          <li><a href={lp('/ochrana-udaju')}>{t(locale, 'nav.privacy')}</a></li>
+          {/* Rozhodnutí o souhlasu musí jít změnit, ne jen jednou udělit —
+              obsluhu má na starost skript v Souhlas.astro. */}
+          <li><button type="button" class="jako-odkaz" data-souhlas-znovu>{t(locale, 'souhlas.zmenit')}</button></li>
         </ul>
         <div class="foot-lang">
           <span class="muted small">{t(locale, 'nav.language')}</span>
@@ -51,6 +55,16 @@ const gamesRounded = Math.floor(stats.games / 100) * 100;
 </footer>
 
 <style>
+  /* Tlacitko, ktere ma v patice vypadat a chovat se jako ostatni odkazy. */
+  .jako-odkaz {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+  }
   .site-footer {
     margin-top: 64px;
     border-top: 1px solid var(--border-soft);

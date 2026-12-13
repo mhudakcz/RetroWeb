@@ -1,0 +1,129 @@
+---
+import { t, localizePath, DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+
+const { locale = DEFAULT_LOCALE } = Astro.props as { locale?: Locale };
+
+/**
+ * Lišta se souhlasem a Google Consent Mode v2.
+ *
+ * Do teď se GA4 načítalo natvrdo, bez jakéhokoli souhlasu. Na doméně .eu
+ * s evropskými návštěvníky je to mezera, a pro AdSense navíc Google souhlas
+ * přes certifikovaný nástroj vyžaduje, takže bez tohohle nemá smysl o reklamy
+ * ani žádat.
+ *
+ * Výchozí stav je VŠE ODMÍTNUTO a nastavuje se v Base.astro ještě před
+ * načtením gtag.js — jinak by měřicí kód stihl zapsat cookie dřív, než se
+ * návštěvník vyjádří. Tahle komponenta jen ukazuje lištu a po rozhodnutí
+ * pošle `consent update`.
+ *
+ * Obě tlačítka mají záměrně stejnou váhu. Odmítnout musí být stejně snadné
+ * jako přijmout; schovat odmítnutí do odkazu je přesně ten trik, kvůli
+ * kterému podobné lišty mají špatnou pověst.
+ */
+---
+
+<div id="souhlas" class="souhlas" role="dialog" aria-live="polite"
+     aria-label={t(locale, 'souhlas.nadpis')} hidden>
+  <div class="s-text">
+    <strong>{t(locale, 'souhlas.nadpis')}</strong>
+    <p>
+      {t(locale, 'souhlas.text')}
+      <a href={localizePath(locale, '/ochrana-udaju')}>{t(locale, 'souhlas.vice')}</a>
+    </p>
+  </div>
+  <div class="s-btn">
+    {/* Obě tlačítka mají stejný vzhled záměrně. Odmítnutí nesmí být těžší
+        ani méně nápadné než souhlas; zvýraznit jen „Souhlasím" je přesně to,
+        co dělá z lišty nátlak. */}
+    <button type="button" id="souhlas-ne" class="btn">{t(locale, 'souhlas.odmitnout')}</button>
+    <button type="button" id="souhlas-ano" class="btn">{t(locale, 'souhlas.prijmout')}</button>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var KLIC = 'retroweb.souhlas';
+    var lista = document.getElementById('souhlas');
+    if (!lista) return;
+
+    function gtag() { (window as any).dataLayer.push(arguments); }
+
+    /** Předá rozhodnutí měřicímu kódu. Volá se i při načtení stránky, aby
+     *  dřívější souhlas platil dál, ne jen v tom jednom sezení. */
+    function predej(ano: boolean) {
+      (window as any).dataLayer = (window as any).dataLayer || [];
+      var stav = ano ? 'granted' : 'denied';
+      gtag('consent', 'update', {
+        ad_storage: stav,
+        ad_user_data: stav,
+        ad_personalization: stav,
+        analytics_storage: stav,
+        personalization_storage: stav,
+        functionality_storage: stav,
+      });
+    }
+
+    function uloz(ano: boolean) {
+      try {
+        localStorage.setItem(KLIC, JSON.stringify({ ano: ano, kdy: Date.now() }));
+      } catch (e) { /* soukromé okno, zakázané úložiště — souhlas pak platí jen teď */ }
+      predej(ano);
+      lista!.hidden = true;
+    }
+
+    var ulozeno = null;
+    try { ulozeno = JSON.parse(localStorage.getItem(KLIC) || 'null'); } catch (e) { /* viz výše */ }
+
+    if (ulozeno && typeof ulozeno.ano === 'boolean') {
+      predej(ulozeno.ano);
+    } else {
+      lista.hidden = false;
+    }
+
+    document.getElementById('souhlas-ano')!.addEventListener('click', function () { uloz(true); });
+    document.getElementById('souhlas-ne')!.addEventListener('click', function () { uloz(false); });
+
+    // Odkaz v patičce, kterým jde rozhodnutí kdykoli změnit.
+    document.addEventListener('click', function (e) {
+      var cil = (e.target as HTMLElement).closest('[data-souhlas-znovu]');
+      if (!cil) return;
+      e.preventDefault();
+      lista!.hidden = false;
+      lista!.scrollIntoView({ block: 'nearest' });
+    });
+  })();
+</script>
+
+<style>
+  .souhlas {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    z-index: 60;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 20px;
+    max-width: 880px;
+    margin-inline: auto;
+    padding: 16px 18px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .souhlas[hidden] { display: none; }
+  .s-text { flex: 1; min-width: 260px; }
+  .s-text strong { display: block; margin-bottom: 4px; }
+  .s-text p { font-size: 0.88rem; color: var(--muted); line-height: 1.5; }
+  .s-text a { color: var(--accent); }
+  .s-btn { display: flex; gap: 10px; flex-wrap: wrap; }
+  .s-btn .btn { padding: 0.55em 1.1em; font-size: 0.88rem; }
+  @media (max-width: 520px) {
+    .s-btn { width: 100%; }
+    .s-btn .btn { flex: 1; }
+  }
+</style>
