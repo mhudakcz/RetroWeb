@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://retrowebcz.netlify.app/sitemap-index.xml
+Sitemap: https://retroweb.eu/sitemap-index.xml

@@ -1,5 +1,26 @@
 [
   {
+    "version": "2026.12.05",
+    "date": "2026-12-05",
+    "title": {
+      "cs": "The Chien v katalogu webových her",
+      "en": "The Chien joins the browser games",
+      "de": "The Chien bei den Browserspielen",
+      "fr": "The Chien rejoint les jeux de navigateur"
+    },
+    "entries": [
+      {
+        "tag": "games",
+        "text": {
+          "cs": "Do prohlížečových her přibyl The Chien, francouzská hra o virtuálním psovi z 1. srpna 2003 od Antoina de Pérignon. Hra pořád běží, takže se dá spustit přímo na jejím webu.",
+          "en": "The Chien has joined the browser games: a French virtual-dog game from 1 August 2003 by Antoine de Pérignon. It is still running, so you can play it on its own site.",
+          "de": "The Chien ist bei den Browserspielen dazugekommen: ein französisches Spiel um einen virtuellen Hund vom 1. August 2003 von Antoine de Pérignon. Es läuft noch, und man spielt es auf seiner eigenen Seite.",
+          "fr": "The Chien rejoint les jeux de navigateur : un jeu français de chien virtuel du 1er août 2003, d'Antoine de Pérignon. Il tourne toujours, et on y joue sur son site."
+        }
+      }
+    ]
+  },
+  {
     "version": "2026.09.26",
     "date": "2026-09-26",
     "title": {

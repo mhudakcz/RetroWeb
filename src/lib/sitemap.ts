@@ -8,7 +8,7 @@
  * kde je na nich videt, co obsahuji, a da se to overit na vyvojovem serveru.
  */
 
-export const WEB = 'https://retrowebcz.netlify.app';
+export const WEB = 'https://retroweb.eu';
 
 /**
  * Jazyky, ktere jdou do sitemap. Francouzstina chybi zamerne: z exportu

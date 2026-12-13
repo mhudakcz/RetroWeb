@@ -10,7 +10,7 @@ export default defineConfig({
   vite: {
     define: { __ONLY_CS__: JSON.stringify(ONLY_CS) },
   },
-  site: 'https://retrowebcz.netlify.app',
+  site: 'https://retroweb.eu',
   // Sitemapy si web generuje sam, viz src/lib/sitemap.ts. @astrojs/sitemap
   // pri zapnutem `i18n` slucoval jazykove varianty po svem a z vystupu mu
   // vypadly anglicke a nemecke adresy, prestoze je filtr propoustel — a
