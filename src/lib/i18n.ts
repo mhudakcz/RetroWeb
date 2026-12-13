@@ -331,6 +331,27 @@ const UI: Dict = {
   'hw.toc': { cs: 'V tomto průvodci', en: 'In this guide', de: 'In diesem Guide', fr: 'Dans ce guide' },
   'hw.options': { cs: 'Rychlé tipy', en: 'Quick tips', de: 'Schnelle Tipps', fr: 'Astuces rapides' },
   'hw.more': { cs: 'Další průvodci', en: 'More guides', de: 'Weitere Guides', fr: 'Plus de guides' },
+
+  // --- kde zarizeni sehnat ---
+  'hw.kdeSehnat': { cs: 'Kde ho sehnat', en: 'Where to get one', de: 'Wo es zu bekommen ist', fr: 'Où le trouver' },
+  'hw.kdeSehnatUvod': {
+    cs: 'Odkazy vedou na vyhledávání, ne na jednu konkrétní nabídku — u těchhle zařízení se nabídky protáčejí každých pár měsíců a napevno zadaná adresa by brzy vedla nikam.',
+    en: 'The links go to a search rather than one specific listing — listings for these devices rotate every few months, and a fixed link would soon lead nowhere.',
+    de: 'Die Links führen zu einer Suche statt zu einem bestimmten Angebot — Angebote für diese Geräte wechseln alle paar Monate, und ein fester Link würde bald ins Leere führen.',
+    fr: 'Les liens mènent à une recherche plutôt qu’à une offre précise — les offres de ces appareils changent tous les quelques mois et un lien fixe ne mènerait bientôt plus nulle part.',
+  },
+  'hw.clo': {
+    cs: 'Při nákupu z Číny počítej s DPH a případným clem — u zásilek nad 150 € se platí obojí a bývá k tomu poplatek dopravce. Někteří prodejci posílají z evropského skladu, což tohle řeší.',
+    en: 'Buying from China means VAT and possibly customs duty — over €150 you pay both, usually plus a carrier handling fee. Some sellers ship from an EU warehouse, which avoids this.',
+    de: 'Beim Kauf aus China kommen Einfuhrumsatzsteuer und eventuell Zoll dazu — ab 150 € beides, meist zuzüglich einer Gebühr des Versanddienstleisters. Manche Händler versenden aus einem EU-Lager, was das umgeht.',
+    fr: 'Acheter en Chine implique la TVA et parfois des droits de douane — au-delà de 150 €, les deux s’appliquent, généralement avec des frais de dossier du transporteur. Certains vendeurs expédient depuis un entrepôt européen, ce qui l’évite.',
+  },
+  'hw.partnerske': {
+    cs: 'Některé odkazy výše jsou partnerské. Když přes ně něco koupíš, obchod mi pošle malou provizi — ty nezaplatíš nic navíc a na to, co tady o zařízení píšu, to nemá vliv.',
+    en: 'Some links above are affiliate links. If you buy through them, the shop sends me a small commission — you pay nothing extra, and it does not change what I write about the device.',
+    de: 'Einige Links oben sind Partnerlinks. Kaufst du darüber, erhalte ich eine kleine Provision — für dich kostet es nichts extra, und auf das, was ich über das Gerät schreibe, hat es keinen Einfluss.',
+    fr: 'Certains liens ci-dessus sont des liens affiliés. Si vous achetez par leur intermédiaire, la boutique me verse une petite commission — cela ne vous coûte rien de plus et ne change rien à ce que j’écris sur l’appareil.',
+  },
   'hwlvl.ok': { cs: 'Plynule', en: 'Smoothly', de: 'Flüssig', fr: 'Sans accroc' },
   'hwlvl.most': { cs: 'Většinou', en: 'Mostly', de: 'Meistens', fr: 'La plupart' },
   'hwlvl.some': { cs: 'Vybrané tituly', en: 'Select titles', de: 'Ausgewählte Titel', fr: 'Titres sélectionnés' },

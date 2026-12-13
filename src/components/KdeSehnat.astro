@@ -1,0 +1,92 @@
+---
+import { t, DEFAULT_LOCALE } from '../lib/i18n';
+import type { Locale } from '../lib/i18n';
+import { kdeSehnat, maPartnerske } from '../data/obchody';
+
+const { slug, name, locale = DEFAULT_LOCALE } = Astro.props as {
+  slug: string;
+  name: string;
+  locale?: Locale;
+};
+
+/**
+ * Blok „kde sehnat" na stránce zařízení.
+ *
+ * Záměrně to není tlačítko Koupit. Web je na čtení a většina lidí sem chodí
+ * zjistit, jestli zařízení stojí za to — ne nakoupit. Proto odkazy sedí až za
+ * článkem, mají věcný popisek a vedle nich je poznámka o clu, která čtenáři
+ * ušetří nepříjemné překvapení.
+ *
+ * Když odkaz nese provizi, musí to být vidět. Vyžadují to pravidla obou
+ * programů i zdravý rozum — čtenář má právo vědět, že mi z toho něco kápne.
+ */
+
+const odkazy = kdeSehnat(slug, name, locale);
+const oznacit = maPartnerske(odkazy);
+---
+
+{odkazy.length > 0 && (
+  <section class="sehnat">
+    <h2>{t(locale, 'hw.kdeSehnat')}</h2>
+    <p class="muted uvod">{t(locale, 'hw.kdeSehnatUvod')}</p>
+
+    <ul class="obchody">
+      {odkazy.map((o) => (
+        <li>
+          <a
+            href={o.url}
+            class="obchod"
+            target="_blank"
+            rel={o.partnersky ? 'sponsored noopener' : 'noopener'}
+          >
+            <span class="jmeno">{o.obchod}</span>
+            <span class="sip" aria-hidden="true">→</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <p class="muted clo">{t(locale, 'hw.clo')}</p>
+    {oznacit && <p class="muted sdeleni">{t(locale, 'hw.partnerske')}</p>}
+  </section>
+)}
+
+<style>
+  .sehnat {
+    margin-top: 48px;
+    padding: 22px 24px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--bg-2);
+  }
+  .sehnat h2 { font-size: 1.2rem; margin-bottom: 8px; }
+  .uvod { font-size: 0.92rem; max-width: 60ch; }
+  .obchody {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 14px;
+    list-style: none;
+    padding: 0;
+  }
+  .obchod {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.6em 1.1em;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    font-size: 0.92rem;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .obchod:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .jmeno { font-weight: 600; }
+  .sip { color: var(--muted); }
+  .clo, .sdeleni { font-size: 0.84rem; line-height: 1.6; max-width: 62ch; }
+  .sdeleni { margin-top: 8px; opacity: 0.8; }
+  @media (max-width: 520px) {
+    .obchody { flex-direction: column; }
+    .obchod { justify-content: space-between; }
+  }
+</style>

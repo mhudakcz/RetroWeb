@@ -1,5 +1,6 @@
 ---
 import HardwareArt from './HardwareArt.astro';
+import KdeSehnat from './KdeSehnat.astro';
 import { hardware, getHardware } from '../data/hardware';
 import hardwareSectionsCs from '../data/hardware_sections.json';
 import { mdInline, hardwareSectionsLoc, hardwareMetaLoc } from '../lib/data';
@@ -109,6 +110,8 @@ const LVL: Record<string, string> = { ok: t(locale, 'hwlvl.ok'), most: t(locale,
       ))}
     </section>
   ))}
+
+  <KdeSehnat slug={slug} name={hw.name} locale={locale} />
 
   {options.length > 0 && (
     <section class="options">
