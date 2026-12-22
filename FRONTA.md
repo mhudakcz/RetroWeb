@@ -1,3 +1,6 @@
+> **Historický zápis z 22. 9. 2026. Čísla v něm už neplatí** — katalog měl
+> tehdy 6 860 her, dnes přes 7 600. Aktuální stav je v [STAV.md](STAV.md).
+
 # Fronta práce — na příští spuštění
 
 Stav k 22. 9. 2026. Postup a pasti jsou v `PRAVIDLA-HER.md`; tady je jen to,

@@ -1,3 +1,6 @@
+> **Historický zápis z 29. 8. 2026. Čísla v něm už neplatí** — katalog měl
+> tehdy 4 915 her, dnes přes 7 600. Aktuální stav je v [STAV.md](STAV.md).
+
 # Kde jsme skončili (29. 8. 2026)
 
 Poznámka pro příští sezení. Co je hotové, co běželo, a co dělat dál.
