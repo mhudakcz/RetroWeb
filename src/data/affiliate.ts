@@ -21,7 +21,7 @@
  */
 
 /** AliExpress Portals `aff_short_key`. Prázdné = dnešní obyčejné hledání. */
-export const ALIEXPRESS_AFF_SHORT_KEY = '';
+export const ALIEXPRESS_AFF_SHORT_KEY = '_c37sKqr0';
 
 /** GOG / Adtraction channel ID. Prázdné = obyčejná stránka produktu na gog.com. */
 export const GOG_CHANNEL_ID = '';
