@@ -303,6 +303,13 @@ const UI: Dict = {
   'game.sameSeries': { cs: 'Ze stejné série', en: 'From the same series', de: 'Aus derselben Reihe', fr: 'De la même série' },
   'game.alsoOn': { cs: 'Tentýž titul jinde', en: 'The same title elsewhere', de: 'Derselbe Titel woanders', fr: 'Le même titre ailleurs' },
   'series.partOf': { cs: 'Součást série', en: 'Part of the series', de: 'Teil der Reihe', fr: 'Fait partie de la série' },
+  'game.dlc': { cs: 'Významná rozšíření', en: 'Major expansions', de: 'Wichtige Erweiterungen', fr: 'Extensions majeures' },
+  'game.dlcUvod': {
+    cs: 'Jen to, co ke hře přidalo podstatný obsah — kosmetiku a balíčky tu nenajdete.',
+    en: 'Only what added substantial content — no cosmetics or bundles here.',
+    de: 'Nur was wirklich Inhalt hinzugefügt hat — keine Kosmetik, keine Bundles.',
+    fr: "Uniquement ce qui a apporté du contenu substantiel — ni cosmétiques ni bundles.",
+  },
 
   // studia
   'studios.title': { cs: 'Herní studia', en: 'Game studios', de: 'Spiele-Studios', fr: 'Studios de jeux' },

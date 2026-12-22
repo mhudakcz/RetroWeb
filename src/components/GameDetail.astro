@@ -188,6 +188,24 @@ const posText = {
     </>
   )}
 
+  {game.dlc && game.dlc.length > 0 && (
+    <section class="dlc">
+      <h2 class="dlc-title">{t(locale, 'game.dlc')} <span class="muted">({game.dlc.length})</span></h2>
+      <p class="dlc-uvod muted">{t(locale, 'game.dlcUvod')}</p>
+      <ul class="dlc-list">
+        {game.dlc.map((d) => (
+          <li class="dlc-item">
+            <h3 class="dlc-name">
+              <span set:html={mdInline(d.name)} />
+              {d.year && <span class="dlc-rok muted">{d.year}</span>}
+            </h3>
+            <p class="dlc-note">{d.note}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
   {elsewhere.length > 0 && (
     <section class="elsewhere">
       <h2 class="els-title">{t(locale, 'game.alsoOn')} <span class="muted">({elsewhere.length})</span></h2>
@@ -337,6 +355,18 @@ const posText = {
   .tag-studio:hover { border-color: var(--accent); }
   .tag-series { color: color-mix(in srgb, var(--accent) 75%, var(--text)); border-color: color-mix(in srgb, var(--accent) 35%, var(--border)); text-decoration: none; }
   .tag-series:hover { border-color: var(--accent); }
+  /* Vyznamna rozsireni. Seznam, ne dlazdice: popis je dve az tri vety a
+     v uzkem sloupci dlazdice by se lamal do nepouzitelne sirky. */
+  .dlc { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-soft); }
+  .dlc-title { font-size: 1.15rem; margin: 0 0 4px; }
+  .dlc-uvod { font-size: .88rem; margin: 0 0 16px; }
+  .dlc-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+  .dlc-item { padding-left: 14px; border-left: 2px solid var(--border); }
+  .dlc-item:hover { border-left-color: var(--accent, var(--border-soft)); }
+  .dlc-name { font-size: 1rem; margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+  .dlc-rok { font-size: .85rem; font-weight: 400; }
+  .dlc-note { margin: 0; font-size: .94rem; line-height: 1.55; }
+
   .elsewhere { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-soft); }
   .els-title { font-size: clamp(1.15rem, 2.6vw, 1.4rem); margin-bottom: 14px; }
   .els-row { display: flex; flex-wrap: wrap; gap: 10px; }

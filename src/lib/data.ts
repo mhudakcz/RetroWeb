@@ -17,6 +17,8 @@ export interface Game {
   flags: GameFlag[];
   year: string | null;
   studio: string | null;
+  /** Vyznamna DLC a datadisky. Chybi u vetsiny her — ta zadna nemaji. */
+  dlc?: { name: string; year: string; note: string }[] | null;
   est: string | null;
   teaser: string | null;
   detail: string | null;
@@ -596,9 +598,12 @@ export function localeData(locale: string): LocaleBundle {
       if (g.teaser && !o?.teaser) fallback.push('teaser');
       if (g.detail && !o?.detail) fallback.push('detail');
       if (g.article && !o?.article) fallback.push('article');
+      // DLC se ceskym originalem nenahrazuje: cesky odstavec pod anglickym
+      // nadpisem vypada jako chyba. Radeji sekci v tom jazyce neukazeme.
+      const dlc = o?.dlc ?? null;
       return o
-        ? { ...g, teaser: o.teaser ?? g.teaser, detail: o.detail ?? g.detail, article: o.article ?? g.article, fallback }
-        : { ...g, fallback };
+        ? { ...g, teaser: o.teaser ?? g.teaser, detail: o.detail ?? g.detail, article: o.article ?? g.article, dlc, fallback }
+        : { ...g, dlc, fallback };
     });
     return { ...p, history: ph?.history ?? p.history, historyFallback: !!p.history && !ph?.history, games };
   });

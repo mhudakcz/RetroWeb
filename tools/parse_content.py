@@ -761,6 +761,9 @@ def build():
                 players=game_players.get(gslug),
                 os=(game_os.get(gslug) or ["iOS", "Android"]) if slug == "mobil" else None,
                 rating=game_ratings.get(gslug),
+                # Vyznamna DLC a datadisky. Jen tam, kde nejake jsou — vetsina
+                # her zadne nema a prazdne pole by jen nafouklo dataset.
+                dlc=(gm.get("dlc") or None),
             ))
             total_games += 1
 

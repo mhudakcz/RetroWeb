@@ -10490,10 +10490,24 @@
   "year": "1998"
  },
  "pc-9x__age-of-empires": {
+  "dlc": [
+   {
+    "name": "The Rise of Rome",
+    "note": "Expanze od Ensemble Studios, která se odehrává kolem vzestupu Říma a přidává čtyři nové civilizace včetně Římanů a Kartaginců. Kromě nové kampaně rozšiřuje i výběr jednotek a budov, takže se mění tempo strategických partií.",
+    "year": "1998"
+   }
+  ],
   "studio": "Ensemble Studios",
   "year": "1997"
  },
  "pc-9x__age-of-empires-ii-age-of-kings": {
+  "dlc": [
+   {
+    "name": "The Conquerors",
+    "note": "Datadisk přidává pět civilizací (Aztékové, Mayové, Španělé, Hunové, Korejci) a čtyři kampaně s Attilou, El Cidem a Montezumou. Zavádí nové jednotky a technologie a upravuje vyvážení, takže se multiplayer dodnes hraje právě s touto verzí.",
+    "year": "2000"
+   }
+  ],
   "studio": "Ensemble Studios",
   "year": "1999"
  },
@@ -10562,14 +10576,35 @@
   "year": "1997"
  },
  "pc-9x__baldur-s-gate": {
+  "dlc": [
+   {
+    "name": "Tales of the Sword Coast",
+    "note": "Datadisk od BioWare rozšiřuje původní hru o nové oblasti, jako je Ulgothova brada (Ulgoth's Beard), a o rozsáhlý dungeon Durlag's Tower. Zvyšuje strop zkušeností postav a přidává nová kouzla i předměty. Dobře se hodí pro hráče, kteří chtějí z kampaně vytěžit víc vedlejšího obsahu.",
+    "year": "1999"
+   }
+  ],
   "studio": "BioWare",
   "year": "1998"
  },
  "pc-9x__baldur-s-gate-ii-shadows-of-amn": {
+  "dlc": [
+   {
+    "name": "Throne of Bhaal",
+    "note": "Epilog příběhu Bhaalova dítěte, který uzavírá celou ságu Baldur's Gate. Zvyšuje strop zkušeností, dává postavám speciální schopnosti a přidává rozsáhlý dungeon Watcher's Keep. Obtížnost je oproti Shadows of Amn znatelně vyšší a hráči často berou obě části jako jeden celek.",
+    "year": "2001"
+   }
+  ],
   "studio": "BioWare",
   "year": "2000"
  },
  "pc-9x__battle-realms": {
+  "dlc": [
+   {
+    "name": "Winter of the Wolf",
+    "note": "Datadisk od Liquid Entertainment, který k původním čtyřem klanům přidává páté: klan Wolf s vlastními jednotkami, budovami a samostatnou kampaní. Příběh navazuje na dění základní hry a doplňuje i nové mapy a mody pro potyčky, takže se mění skladba bitev.",
+    "year": "2002"
+   }
+  ],
   "studio": "Liquid Entertainment",
   "year": "2001"
  },
@@ -10670,14 +10705,40 @@
   "year": "2000"
  },
  "pc-9x__command-and-conquer": {
+  "dlc": [
+   {
+    "name": "The Covert Operations",
+    "note": "Datadisk k původnímu Command & Conquer s novými misemi za GDI i Nod, jejichž obtížnost je podle ohlasů hráčů vyšší než v základní kampani. Doplňuje také další mapy pro více hráčů a několik nových jednotek. Později vyšel společně se základní hrou v edici Gold.",
+    "year": "1996"
+   }
+  ],
   "studio": "Westwood Studios",
   "year": "1995"
  },
  "pc-9x__command-and-conquer-red-alert": {
+  "dlc": [
+   {
+    "name": "Counterstrike",
+    "note": "První datadisk k Red Alertu od Westwood Studios přidává novou sadu misí za obě strany a nové jednotky, například Chrono Tank. Zvláštností jsou tajné mise, ve kterých proti oběma frakcím bojují obří mravenci. Tón se tím posouvá od válečné alternativní historie k béčkovému sci-fi.",
+    "year": "1997"
+   },
+   {
+    "name": "The Aftermath",
+    "note": "Druhá expanze rozšiřuje Red Alert o další kampaňové mise, nové jednotky a nové mapy pro hru více hráčů. Přichází jen krátce po Counterstrike a v té době se stala hlavním důvodem, proč hráči sahali po kompletní edici. Oba datadisky později vyšly i v remasterované sbírce.",
+    "year": "1997"
+   }
+  ],
   "studio": "Westwood Studios",
   "year": "1996"
  },
  "pc-9x__command-and-conquer-red-alert-2": {
+  "dlc": [
+   {
+    "name": "Yuri's Revenge",
+    "note": "Samostatná kampaň za Spojence i Sověty proti psychickému veliteli Yurimu, který ovládá mysl vojáků a staví vlastní frakci. Přidává devátou zemi s unikátní jednotkou na každé straně, nové jednotky a stavby i vylepšené multiplayerové mapy. Mezi fanoušky série se bere jako nejlepší podoba Red Alertu 2.",
+    "year": "2001"
+   }
+  ],
   "studio": "Westwood Studios",
   "year": "2000"
  },
@@ -10690,10 +10751,24 @@
   "year": "1997"
  },
  "pc-9x__command-and-conquer-tiberian-sun": {
+  "dlc": [
+   {
+    "name": "Firestorm",
+    "note": "Datadisk navazuje na konec kampaně základní hry a staví GDI a Nod proti umělé inteligenci CABAL, která se vymkla kontrole. Přináší nové jednotky, mapy a hrozbu ionových bouří, které zasahují bojiště, a posouvá příběh o Tiberiu dál.",
+    "year": "1999"
+   }
+  ],
   "studio": "Westwood Studios",
   "year": "1999"
  },
  "pc-9x__commandos-behind-enemy-lines": {
+  "dlc": [
+   {
+    "name": "Beyond the Call of Duty",
+    "note": "Samostatně spustitelný datadisk od Pyro Studios přidává devět nových misí s původní šestičlennou skupinou komand. Mise jsou obecně těžší než ve hře základní a víc vyžadují přesné plánování. Hodí se hlavně pro ty, kdo první Commandos dohráli a chtějí další výzvu.",
+    "year": "1999"
+   }
+  ],
   "studio": "Pyro Studios",
   "year": "1998"
  },
@@ -10758,6 +10833,13 @@
   "year": "2000"
  },
  "pc-9x__diablo": {
+  "dlc": [
+   {
+    "name": "Hellfire",
+    "note": "Datadisk od Synergistic Software vydaný pod značkou Sierra, nikoli Blizzardu, takže ho dodnes mnozí hráči berou jako neoficiální. Obsahuje třídu Monk, nové dungeony Hive a Crypt, další questy ve městě i nová kouzla. Příběh se nepovažuje za kánon série.",
+    "year": "1997"
+   }
+  ],
   "studio": "Blizzard North",
   "year": "1996"
  },
@@ -10766,6 +10848,13 @@
   "year": "1997"
  },
  "pc-9x__diablo-ii": {
+  "dlc": [
+   {
+    "name": "Lord of Destruction",
+    "note": "Pátý akt zasazený k hoře Arreat přidává dvě nové třídy, Assassina a Druida, a závěr kampaně proti Baalovi. Do hry přišla runová slova, sady předmětů, přepínání dvou sad zbraní a větší úložiště. Dnes se Diablo II hraje prakticky jen s ním.",
+    "year": "2001"
+   }
+  ],
   "studio": "Blizzard North",
   "year": "2000"
  },
@@ -10810,6 +10899,13 @@
   "year": "1999"
  },
  "pc-9x__dungeon-keeper": {
+  "dlc": [
+   {
+    "name": "The Deeper Dungeons",
+    "note": "Datadisk od Bullfrog zařazuje další sadu úrovní, které navazují na obtížnost závěru základní hry. Hráč v nich opět řídí podzemní pevnost a odráží výpravy hrdinů. Kampaň je pro zkušené hráče, kteří chtějí tvrdší výzvu.",
+    "year": "1997"
+   }
+  ],
   "studio": "Bullfrog Productions",
   "year": "1997"
  },
@@ -10834,6 +10930,13 @@
   "year": "2001"
  },
  "pc-9x__empire-earth": {
+  "dlc": [
+   {
+    "name": "The Art of Conquest",
+    "note": "Datadisk od Mad Doc Software, který ke hře přidává nové kampaně a další národy s vlastními jednotkami. Rozšiřuje především obsah pro hráče, kterým se základní Empire Earth nabídlo málo kampaní a málo variant pro potyčky, a vychází z původního systému epoch.",
+    "year": "2002"
+   }
+  ],
   "studio": "Stainless Steel Studios",
   "year": "2001"
  },
@@ -10866,6 +10969,28 @@
   "year": "1998"
  },
  "pc-9x__everquest": {
+  "dlc": [
+   {
+    "name": "The Ruins of Kunark",
+    "note": "První datadisk k EverQuestu otevírá nový kontinent Kunark s ruinami starých říší a hratelnou rasou Iksar. Zvedá strop úrovní z padesátky na šedesátku a posouvá hru k vysokoúrovňovým dungeonům. Mezi hráči se dodnes často uvádí jako nejpovedenější rozšíření série.",
+    "year": "1999"
+   },
+   {
+    "name": "The Scars of Velious",
+    "note": "Ledový kontinent Velious přináší zasněžené oblasti, obří draky a první skutečné skupinové raidy pro desítky hráčů. Žádná nová rasa ani třída nepřibyla, těžiště se přesunulo na dobývání vysoce postavených nepřátel a na vybavení z nich. Tím rozšíření nastavilo vzor, který pak série dlouho opakovala.",
+    "year": "2000"
+   },
+   {
+    "name": "The Shadows of Luclin",
+    "note": "Hra se přesouvá na Měsíc Luclin, kde přibývá rasa Vah Shir a třída Beastlord. Rozšíření také zcela předělalo vzhled postav a nabídlo nové vysoce položené lokace. Technické změny nové modely sice zpomalily slabší počítače, ale dnes jde o jednu z nejznámějších epizod hry.",
+    "year": "2001"
+   },
+   {
+    "name": "The Planes of Power",
+    "note": "Hráči cestují do rovin, které spravují božstva světa Norrath, a čelí jim v dlouhých raidových řetězcích. Rozšíření zavádí centrální uzel Plane of Knowledge pro rychlé cestování a zvyšuje strop na pětašedesátou úroveň. Považuje se za vrchol raidového obsahu klasického EverQuestu.",
+    "year": "2002"
+   }
+  ],
   "studio": "Verant Interactive",
   "year": "1999"
  },
@@ -11002,6 +11127,18 @@
   "year": "2000"
  },
  "pc-9x__grand-theft-auto": {
+  "dlc": [
+   {
+    "name": "Grand Theft Auto: London 1969",
+    "note": "Samostatně spustitelný datadisk od Rockstar Games, který přesouvá hru do Londýna roku 1969 a zachovává pohled shora. Mění prostředí, hudbu i dobový humor a místo amerických velkoměst nabízí britskou verzi městského chaosu s levostranným provozem.",
+    "year": "1999"
+   },
+   {
+    "name": "Grand Theft Auto: London 1961",
+    "note": "Bezplatné rozšíření k datadisku London 1969, které přidává mise z londýnských ulic o osm let dříve. Vyžaduje původní hru a London 1969. Je to kratší dodatek, který doplňuje dobový ráz a více tahů po městě.",
+    "year": "1999"
+   }
+  ],
   "studio": "DMA Design",
   "year": "1997"
  },
@@ -11018,10 +11155,29 @@
   "year": "1998"
  },
  "pc-9x__ground-control": {
+  "dlc": [
+   {
+    "name": "Dark Conspiracy",
+    "note": "Datadisk s novou kampaní, která pokračuje taktické tažení z původní hry a přidává nové jednotky a mise. Zachovává styl bez stavění základen, kde se vše řeší vojáky z úvodního výsadku. Doplňuje základní hru bez zásahu do pravidel, takže je určený hlavně těm, kdo chtějí víc stejných misí.",
+    "year": "2000"
+   }
+  ],
   "studio": "Massive Entertainment",
   "year": "2000"
  },
  "pc-9x__half-life": {
+  "dlc": [
+   {
+    "name": "Opposing Force",
+    "note": "Samostatně hratelná kampaň od Gearbox Software, v níž hrajete za desátníka Adriana Shepharda z jednotky HECU a Black Mesu vidíte z druhé strany. Přináší nové zbraně (pipe wrench, Barnacle Grapple, Displacer) a vojáky i mimozemšťany ze závěru hry. Patří k nejlépe hodnoceným datadiskům své doby.",
+    "year": "1999"
+   },
+   {
+    "name": "Blue Shift",
+    "note": "Kratší kampaň Gearbox Software o ochrance Black Mesy Barneym Calhounovi, který se snaží přežít kaskádu rezonance a utéct z komplexu. Hraje se zhruba tři hodiny a využívá zbraně i nepřátele základní hry, takže jde spíš o další pohled na stejnou událost než o nový typ hratelnosti.",
+    "year": "2001"
+   }
+  ],
   "studio": "Valve",
   "year": "1998"
  },
@@ -11042,18 +11198,56 @@
   "year": "1996"
  },
  "pc-9x__heroes-of-might-and-magic-ii": {
+  "dlc": [
+   {
+    "name": "The Price of Loyalty",
+    "note": "Datadisk od New World Computing přináší čtyři nové kampaně a sadu samostatných scénářů s novými objekty na mapě. Kampaně jsou delší a tvrdší než v základní hře a vyžadují plánování na více cílů najednou. Dodnes patří ke kompletní edici Heroes II, kterou nabízí i GOG.",
+    "year": "1997"
+   }
+  ],
   "studio": "New World Computing",
   "year": "1996"
  },
  "pc-9x__heroes-of-might-and-magic-iii": {
+  "dlc": [
+   {
+    "name": "Armageddon's Blade",
+    "note": "Datadisk zavádí osmou frakci Conflux, postavenou na elementálech, fénixích a čarodějkách, a přidává nové kampaně včetně té s názvem podle samotného rozšíření. Součástí je i vylepšený editor map s novými objekty. Frakce Conflux zůstala mezi hráči oblíbená a později se objevila i v dalších vydáních.",
+    "year": "1999"
+   },
+   {
+    "name": "The Shadow of Death",
+    "note": "Druhý datadisk se zaměřuje na artefakty: poprvé je možné skládat z menších předmětů sestavy jako Angelic Alliance nebo Cloak of the Undead King. Přidává také nové kampaně a scénáře. Mnozí hráči ho berou jako nejlepší podobu hry, protože na skládané artefakty se později spoléhaly i turnaje.",
+    "year": "2000"
+   }
+  ],
   "studio": "New World Computing",
   "year": "1999"
  },
  "pc-9x__heroes-of-might-and-magic-iv": {
+  "dlc": [
+   {
+    "name": "The Gathering Storm",
+    "note": "Datadisk s novými kampaněmi a scénáři, které rozvíjejí příběh světa Axeoth po událostech základní hry. Přibyly nové jednotky, artefakty a mapy pro jednotlivé frakce. Pomáhá vyvážit úskalí čtyřky, jejíž hrdinové bojují po boku armád.",
+    "year": "2002"
+   },
+   {
+    "name": "Winds of War",
+    "note": "Druhý a poslední datadisk uzavírá rozšiřování čtvrtého dílu dalšími kampaněmi a mapami. Přináší nové kreatury i hrdinské schopnosti a řeší část výtek ke hře. Sérii pak převzalo 3DO a New World Computing zanikl, takže jde o poslední větší rozšíření.",
+    "year": "2003"
+   }
+  ],
   "studio": "New World Computing",
   "year": "2002"
  },
  "pc-9x__hidden-and-dangerous": {
+  "dlc": [
+   {
+    "name": "Fight for Freedom",
+    "note": "Datadisk přidává nové mise z období druhé světové války a doplňuje další zbraně, vozidla a mapy. Obtížnost zůstává stejně vysoká jako v základní hře, takže plánování postupu a časté ukládání pozic se vyplatí stejně jako dříve u původních misí.",
+    "year": "1999"
+   }
+  ],
   "studio": "Illusion Softworks",
   "year": "1999"
  },
@@ -11082,6 +11276,13 @@
   "year": "2003"
  },
  "pc-9x__icewind-dale": {
+  "dlc": [
+   {
+    "name": "Heart of Winter",
+    "note": "Navazující kampaň v zasněženém kraji Icewind Dale s vyššími úrovněmi postav a novými předměty. Obtížnost je vyšší než v základní hře a družinu lze převést z původního tažení, nebo začít s novou. Pro hráče, kterým základní hra připadala příliš krátká.",
+    "year": "2001"
+   }
+  ],
   "studio": "Black Isle Studios",
   "year": "2000"
  },
@@ -11130,6 +11331,13 @@
   "year": "1997"
  },
  "pc-9x__jagged-alliance-2": {
+  "dlc": [
+   {
+    "name": "Unfinished Business",
+    "note": "Samostatně spustitelné rozšíření s novou kampaní, v níž tým žoldáků zasahuje na jiném místě než v hlavním příběhu. Nabízí nové zbraně a vylepšení rozhraní. Pro hráče toužící po další dávce taktických soubojů solidní pokračování, ale bez zásadních změn pravidel.",
+    "year": "2000"
+   }
+  ],
   "studio": "Sir-Tech Canada",
   "year": "1999"
  },
@@ -11242,6 +11450,13 @@
   "year": "2000"
  },
  "pc-9x__medieval-total-war": {
+  "dlc": [
+   {
+    "name": "Viking Invasion",
+    "note": "Samostatná kampaň zasazená do Britských ostrovů v 9. století, kde hrajete za Vikingy, Sasy, Skoty, Velšany nebo Iry. Mapa je menší než ve vanilkové hře, takže tempo je rychlejší; přidává vikinské berserky a upravené vojenské jednotky pro raný středověk.",
+    "year": "2002"
+   }
+  ],
   "studio": "The Creative Assembly",
   "year": "2002"
  },
@@ -11390,6 +11605,13 @@
   "year": "1996"
  },
  "pc-9x__pharaoh": {
+  "dlc": [
+   {
+    "name": "Cleopatra: Queen of the Nile",
+    "note": "Datadisk přesouvá budování měst do pozdní doby ptolemaiovského Egypta a spojuje je s příběhem Kleopatry. Přináší nové kampaně a scénáře s důrazem na obchod a vztahy s Římem. Herní principy zůstávají jako v základní hře, takže jde hlavně o další várku map pro stejný styl hraní.",
+    "year": "2000"
+   }
+  ],
   "studio": "Impressions Games",
   "year": "1999"
  },
@@ -11426,6 +11648,13 @@
   "year": "1997"
  },
  "pc-9x__postal-2": {
+  "dlc": [
+   {
+    "name": "Share the Pain",
+    "note": "Multiplayerový doplněk, který hru otevřel hraní po síti a přidal do ní deathmatch a další režimy. Oproti kampani za Postal Dudea jde o čistě kompetitivní hru, kde hráči používají stejné zbraně a absurdní nástroje, například kočku jako tlumič.",
+    "year": "2003"
+   }
+  ],
   "studio": "Running With Scissors",
   "year": "2003"
  },
@@ -11454,14 +11683,45 @@
   "year": "2001"
  },
  "pc-9x__quake": {
+  "dlc": [
+   {
+    "name": "Scourge of Armagon",
+    "note": "První oficiální mission pack od Hipnotic Interactive s vlastním příběhem proti bossovi Armagonovi. Zavádí pohyblivé a rotující kulisy, nové nepřátele a zbraně jako kladivo Mjolnir, laserové dělo a miny. Obtížností i designem úrovní jde o znatelně tvrdší pokračování základní hry.",
+    "year": "1997"
+   },
+   {
+    "name": "Dissolution of Eternity",
+    "note": "Druhý oficiální mission pack vznikl ve studiu Rogue Software a má temnější, mechaničtější styl než původní Quake. Přináší Lava Nailgun, Multi-Rocket Launcher a Plasma Gun, k tomu nové bonusy jako anti-grav pás a ochranné štíty. Kritika ho řadí vedle Scourge of Armagon mezi povedené doplňky.",
+    "year": "1997"
+   }
+  ],
   "studio": "id Software",
   "year": "1996"
  },
  "pc-9x__quake-ii": {
+  "dlc": [
+   {
+    "name": "The Reckoning",
+    "note": "Oficiální datadisk od studia Xatrix, který vysílá hráče do nových misí proti Stroggům a přidává zbraně Ion Ripper, Phalanx Particle Cannon a Trap. Oproti základní hře je kratší a míří na přímočařejší souboje s novými typy nepřátel.",
+    "year": "1998"
+   },
+   {
+    "name": "Ground Zero",
+    "note": "Druhý oficiální datadisk, tentokrát od Rogue Entertainment, staví na tvrdší obtížnosti než původní kampaň. Hráč dostává ETF Rifle, Plasma Beam a Chainfist a čelí chytřejším nepřátelům, třeba Stalkerům a Medic Commanderům.",
+    "year": "1998"
+   }
+  ],
   "studio": "id Software",
   "year": "1997"
  },
  "pc-9x__quake-iii-arena": {
+  "dlc": [
+   {
+    "name": "Team Arena",
+    "note": "Oficiální datadisk od id Software zaměřený na týmové hraní. Přináší režimy 1 Flag CTF, Overload, Harvester a Team Deathmatch, nové zbraně a předměty a vlastní postavy. Samostatná kampaň chybí, těžiště leží v multiplayeru a soubojích s boty.",
+    "year": "2000"
+   }
+  ],
   "studio": "id Software",
   "year": "1999"
  },
@@ -11470,6 +11730,13 @@
   "year": "1998"
  },
  "pc-9x__railroad-tycoon-ii": {
+  "dlc": [
+   {
+    "name": "The Second Century",
+    "note": "Datadisk od PopTop Software rozšiřuje Railroad Tycoon II o nové scénáře, další mapy a dobové lokomotivy. Věnuje se zejména pozdějším obdobím železnice a prohlubuje ekonomickou stránku hry. Později bylo rozšíření součástí vydání Platinum Edition.",
+    "year": "1999"
+   }
+  ],
   "studio": "PopTop Software",
   "year": "1998"
  },
@@ -11506,10 +11773,34 @@
   "year": "1999"
  },
  "pc-9x__rollercoaster-tycoon": {
+  "dlc": [
+   {
+    "name": "Corkscrew Follies",
+    "note": "První datadisk přidává nové typy horských drah, atrakcí a řadu nových scénářů. Zaměřuje se hlavně na nové konstrukce tratí a prvky, které umožňují stavět složitější a rychlejší jízdy než v základní hře, a prodloužil tak životnost hry.",
+    "year": "1999"
+   },
+   {
+    "name": "Loopy Landscapes",
+    "note": "Druhý datadisk nabízí množství nových scénářů a dalších témat parků, včetně nových krajin a kulis. Pro hráče, kteří už dohráli základní hru i Corkscrew Follies, přináší hlavně další výzvy s jinými podmínkami pro splnění cílů.",
+    "year": "2000"
+   }
+  ],
   "studio": "Chris Sawyer Productions",
   "year": "1999"
  },
  "pc-9x__rollercoaster-tycoon-2": {
+  "dlc": [
+   {
+    "name": "Wacky Worlds",
+    "note": "Do parku se dostávají tematické světy podle kontinentů, mimo jiné Afrika, Asie nebo Evropa, s vlastními scénáři a stavebními prvky. Hráč tak může stavět atrakce v pestřejším prostředí než v základní hře. Scénáře jsou zaměřené na dekorace i na ekonomiku parku.",
+    "year": "2003"
+   },
+   {
+    "name": "Time Twister",
+    "note": "Tematické období od pravěku po vzdálenou budoucnost, každé s vlastními atrakcemi, kulisami a scénáři. Dinosauři, středověk i sci-fi se dají kombinovat v jednom parku. Spolu s Wacky Worlds jde o dva oficiální datadisky ke hře.",
+    "year": "2003"
+   }
+  ],
   "studio": "Chris Sawyer Productions",
   "year": "2002"
  },
@@ -11535,6 +11826,13 @@
   "studio": "Koei"
  },
  "pc-9x__rune": {
+  "dlc": [
+   {
+    "name": "Halls of Valhalla",
+    "note": "Doplněk zaměřený hlavně na multiplayer, který přidává nové mapy, zbraně a herní režimy pro souboje ve stylu vikingských bitev. Rozšiřuje možnosti základní hry, která stavěla na boji na blízko s mečem a sekerou. Pro hráče, kteří se v Rune zajímají hlavně o online souboje.",
+    "year": "2000"
+   }
+  ],
   "studio": "Human Head Studios",
   "year": "2000"
  },
@@ -11563,6 +11861,13 @@
   "year": "1998"
  },
  "pc-9x__seven-kingdoms": {
+  "dlc": [
+   {
+    "name": "Seven Kingdoms: Ancient Adversaries",
+    "note": "Datadisk od Enlight Software přidává frakci Fryhtanů, tedy mytických bytostí, které se hrají jinak než lidské národy. Obsahuje nové scénáře a víc možností hry proti počítači. Rozšiřuje strategii především o asymetrickou frakci s vlastními pravidly.",
+    "year": "1998"
+   }
+  ],
   "studio": "Enlight Software",
   "year": "1997"
  },
@@ -11575,14 +11880,40 @@
   "year": "1998"
  },
  "pc-9x__shogun-total-war": {
+  "dlc": [
+   {
+    "name": "Mongol Invasion",
+    "note": "Samostatný scénář, ve kterém se do Japonska vyloďují Mongolové vedení Kublajchánem a hráč musí zastavit invazi. Místo dobývání celé země jde o obranu proti cizí armádě s jinými jednotkami a větším tlakem na taktiku. Kampaň je kratší než základní hra, ale podstatně svižnější.",
+    "year": "2001"
+   }
+  ],
   "studio": "The Creative Assembly",
   "year": "2000"
  },
  "pc-9x__sid-meier-s-alpha-centauri": {
+  "dlc": [
+   {
+    "name": "Alien Crossfire",
+    "note": "Expanze přidává sedm frakcí, z toho dvě mimozemské, a nový příběh o střetu lidí s vetřelci z jiné planety. Mění diplomacii a prvky technologického stromu, takže partie vypadají jinak než v základní hře. Mezi fanoušky je považována za podstatnou součást zážitku.",
+    "year": "1999"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "1999"
  },
  "pc-9x__sid-meier-s-civilization-ii": {
+  "dlc": [
+   {
+    "name": "Civilization II: Fantastic Worlds",
+    "note": "Datadisk obsahuje desítky nových scénářů a editor, kterým si hráč vytváří vlastní pravidla, jednotky i vítězné podmínky. Od základní hry se liší tím, že nenabízí jedinou dějinnou kampaň, ale sbírku fantastických a sci-fi světů, takže hra z velké části přešla do rukou komunity.",
+    "year": "1997"
+   },
+   {
+    "name": "Civilization II: Conflicts in Civilization",
+    "note": "Datadisk se sadou historických scénářů, které hráče staví do konkrétních válečných i politických situací,. Místo budování od nuly dostanete předem danou mapu a cíl, takže je rychlejší a taktičtější než běžná partie.",
+    "year": "1996"
+   }
+  ],
   "studio": "MicroProse",
   "year": "1996"
  },
@@ -11599,6 +11930,13 @@
   "year": "2001"
  },
  "pc-9x__silent-storm": {
+  "dlc": [
+   {
+    "name": "Sentinels",
+    "note": "Samostatný datadisk k taktickému tahovému bojovému systému s ničitelným prostředím. Nabízí novou kampaň s odlišným příběhem, nové mapy, zbraně a vybavení a přidává další možnosti tvorby a vedení vlastního týmu vojáků.",
+    "year": "2004"
+   }
+  ],
   "studio": "Nival Interactive",
   "year": "2003"
  },
@@ -11611,10 +11949,49 @@
   "year": "1999"
  },
  "pc-9x__sims": {
+  "dlc": [
+   {
+    "name": "Livin' Large",
+    "note": "První datadisk, vydaný krátce po původní hře. Přidává stovky nových předmětů a oblečení a zvláštní návštěvníky, třeba Bigfoota nebo džina, takže domácnost dostává ráz absurdní komedie. Základní pravidla nemění, jen rozšiřuje možnosti a vtipné situace.",
+    "year": "2000"
+   },
+   {
+    "name": "Hot Date",
+    "note": "Přináší město Downtown, kam Simové chodí na schůzky, do restaurací a do obchodů. Poprvé tak hra opouští domácnost a rozvíjí vztahy mimo dům. Přidává také nová jídla a zábavné předměty a zlepšuje seznamování, které zde dostalo vlastní mechaniku.",
+    "year": "2001"
+   },
+   {
+    "name": "Vacation",
+    "note": "Datadisk o dovolených, který posílá Simy na tři prázdninová místa, třeba tropický ostrov, lyžařskou chatu a les. Na každém místě je jiná sada aktivit a lokální obchodní styl. Doplněk je vhodný těm, kteří chtějí z hry vytáhnout víc než domácí život.",
+    "year": "2002"
+   },
+   {
+    "name": "Unleashed",
+    "note": "Přidává domácí zvířata, od psů po koně a ptáky, a venkovské prostředí s farmou. Zvířata mají vlastní potřeby a dají se cvičit. Právě kvůli nim se hra posunula blíž k reálnému soužití a doplněk zůstal mezi hráči dlouho oblíbený.",
+    "year": "2002"
+   },
+   {
+    "name": "Superstar",
+    "note": "Datadisk o slávě, který posílá Simy do Studio Townu, kde se z nich mohou stát herci, zpěváci i modelové. Zavádí systém slávy a kariérní žebříček. Čím víc hráč ve městě dosáhne, tím víc se mu doma otvírají nová hudební a filmová témata.",
+    "year": "2003"
+   },
+   {
+    "name": "Makin' Magic",
+    "note": "Poslední datadisk původní The Sims, který přidává Magic Town s čarodějnými recepty, lektvary, kouzly a fantaskními bytostmi. Hra v něm zcela mění tón od běžného života k pohádce. Zároveň je nejvýraznější odchylkou od původního zaměření série.",
+    "year": "2003"
+   }
+  ],
   "studio": "Maxis",
   "year": "2000"
  },
  "pc-9x__sin": {
+  "dlc": [
+   {
+    "name": "Wages of Sin",
+    "note": "Oficiální datadisk od Ritual Entertainment, který pokračuje v boji Blade proti korporaci SinTek. Přidává nové mise, zbraně a nepřátele a vrací se do světa Freeport. Vedle původní hry jde o nejdůležitější doplněk pro ty, kdo chtějí SiN zažít v celé podobě.",
+    "year": "1999"
+   }
+  ],
   "studio": "Ritual Entertainment",
   "year": "1998"
  },
@@ -11651,6 +12028,13 @@
   "year": "1999"
  },
  "pc-9x__star-trek-voyager-elite-force": {
+  "dlc": [
+   {
+    "name": "Expansion Pack",
+    "note": "Rozšíření přidává nové multiplayerové mapy a herní režimy a doplňuje základní kampaň o další mise na palubě Voyageru. Běží na stejném enginu Quake III jako původní hra. Hodí se hlavně těm, komu se líbil střelecký přístup k Star Treku a chce si zahrát i online.",
+    "year": "2001"
+   }
+  ],
   "studio": "Raven Software",
   "year": "2000"
  },
@@ -11663,10 +12047,24 @@
   "year": "1999"
  },
  "pc-9x__star-wars-galactic-battlegrounds": {
+  "dlc": [
+   {
+    "name": "Clone Campaigns",
+    "note": "Datadisk zasazený do období Klonových válek, který k původním frakcím přidává Wookiee a Gungany a další jednotky známé z prequelové trilogie. Obsahuje nové kampaně a scénáře v enginu Age of Empires od Ensemble Studios, takže hra pokrývá i jiné období než původní filmová trilogie.",
+    "year": "2002"
+   }
+  ],
   "studio": "Ensemble Studios",
   "year": "2001"
  },
  "pc-9x__star-wars-jedi-knight-dark-forces-ii": {
+  "dlc": [
+   {
+    "name": "Mysteries of the Sith",
+    "note": "Datadisk od LucasArts staví do hlavní role Maru Jade, kterou hráč ovládá v nových úrovních po boku původního příběhu s Kylem Katarnem. Mara používá vlastní sadu schopností Síly a hra tak nabízí jiný styl soubojů než základní kampaň.",
+    "year": "1998"
+   }
+  ],
   "studio": "LucasArts",
   "year": "1997"
  },
@@ -11683,6 +12081,13 @@
   "year": "1997"
  },
  "pc-9x__starcraft": {
+  "dlc": [
+   {
+    "name": "Brood War",
+    "note": "Oficiální datadisk od Blizzardu navazuje na příběh základní hry třemi novými kampaněmi za Terrany, Zergy a Protossy. Přidává jednotky jako Medic, Lurker, Valkyrie, Devourer či Corsair a upravuje vyvážení stran. Právě Brood War se stal standardem pro profesionální soutěže, zejména v Jižní Koreji.",
+    "year": "1998"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "1998"
  },
@@ -11799,14 +12204,35 @@
   "year": "1999"
  },
  "pc-9x__tomb-raider": {
+  "dlc": [
+   {
+    "name": "Unfinished Business",
+    "note": "Rozšíření s čtyřmi novými úrovněmi, které Core Design vydalo jako volně stažitelný doplněk. Lara se vrací do Egypta a podél cesty prochází chrámy a Atlantidou, takže navazuje na prostředí původní hry. Je krátké, bez nových mechanik, ale pro fanoušky prvního dílu představuje poslední oficiální obsah.",
+    "year": "1998"
+   }
+  ],
   "studio": "Core Design",
   "year": "1996"
  },
  "pc-9x__tomb-raider-ii": {
+  "dlc": [
+   {
+    "name": "The Golden Mask",
+    "note": "Samostatný doplněk k Tomb Raider II, vydaný později jako Gold, zařazuje Laru do nových úrovní s lovem artefaktu. Je kratší a soustředí se na průzkum a hádanky, ne na dlouhou kampaň. Hodí se jako krátký doplněk pro ty, kdo už hlavní hru znají.",
+    "year": "1999"
+   }
+  ],
   "studio": "Core Design",
   "year": "1997"
  },
  "pc-9x__tomb-raider-iii-adventures-of-lara-croft": {
+  "dlc": [
+   {
+    "name": "The Lost Artifact",
+    "note": "Samostatná epizoda od Core Design o pěti úrovních, která vyšla jako rozšíření původní třetí hry. Lara pátrá po artefaktu ve skotské krajině a prochází dalšími hádankami a skoky v duchu základní hry. Jde o krátkou záležitost určenou pro ty, kdo hru již dohráli.",
+    "year": "2000"
+   }
+  ],
   "studio": "Core Design",
   "year": "1998"
  },
@@ -11819,6 +12245,13 @@
   "year": "1996"
  },
  "pc-9x__total-annihilation": {
+  "dlc": [
+   {
+    "name": "The Core Contingency",
+    "note": "Datadisk k Total Annihilation rozšiřuje válku mezi frakcemi Arm a Core o nové mise a řadu dalších jednotek. Přináší i nové bojové mapy a stal se hlavním oficiálním doplňkem série před jejím pokračováním.",
+    "year": "1998"
+   }
+  ],
   "studio": "Cavedog Entertainment",
   "year": "1997"
  },
@@ -11843,10 +12276,24 @@
   "year": "1999"
  },
  "pc-9x__ultima-online": {
+  "dlc": [
+   {
+    "name": "The Second Age",
+    "note": "První velká expanze online světa Ultima Online otevřela kontinent Lost Lands s novými městy, dungeony a příšerami. Rozšířila také možnosti hráčů a řemesel a ukázala, že svět se bude vyvíjet i po spuštění.",
+    "year": "1998"
+   }
+  ],
   "studio": "Origin Systems",
   "year": "1997"
  },
  "pc-9x__unreal": {
+  "dlc": [
+   {
+    "name": "Return to Na Pali",
+    "note": "Oficiální datadisk od Legend Entertainment pokračuje v příběhu vězně číslo 849 po jeho útěku z planety Na Pali. Nabízí novou sadu úrovní, další zbraně a nové druhy nepřátel. Jde o klasické rozšíření pro hráče, kteří chtějí v prostředí první hry zůstat o něco déle.",
+    "year": "1999"
+   }
+  ],
   "studio": "Epic MegaGames / Digital Extremes",
   "year": "1998"
  },
@@ -11871,6 +12318,13 @@
   "year": "2000"
  },
  "pc-9x__warcraft-ii-tides-of-darkness": {
+  "dlc": [
+   {
+    "name": "Beyond the Dark Portal",
+    "note": "Datadisk přenáší válku na Draenor, domovský svět orků, a nabízí samostatnou kampaň za Hordu i za Alianci. Oproti základní hře do misí vstupují pojmenovaní hrdinové, například Grom Hellscream nebo Alleria, a ti se nesmějí ztratit. Příběh uzavírá Ner'zhulův pokus o otevření dalších portálů.",
+    "year": "1996"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "1995"
  },
@@ -11891,6 +12345,13 @@
   "year": "1996"
  },
  "pc-9x__wing-commander-prophecy": {
+  "dlc": [
+   {
+    "name": "Secret Ops",
+    "note": "Epizodická kampaň k Wing Commander: Prophecy, která vycházela online po částech a později se dostala i na disk. Navazuje na příběh se stejnou hrdinou a přidává nové mise, lodě a prostředí, takže rozšiřuje válku s Nephilimy.",
+    "year": "1998"
+   }
+  ],
   "studio": "Origin Systems",
   "year": "1997"
  },
@@ -11935,6 +12396,13 @@
   "year": "2003"
  },
  "pc-9x__zeus-master-of-olympus": {
+  "dlc": [
+   {
+    "name": "Poseidon",
+    "note": "Expanze s novou kampaní o Atlantidě a Poseidonovi, kde hráč buduje město pod vlivem mořského boha. Přidává nové budovy, mytické bytosti a zboží, takže ekonomika i obrana městských států jsou rozmanitější. Řadí se mezi nejoblíbenější městské budovatele Impressions Games.",
+    "year": "2001"
+   }
+  ],
   "studio": "Impressions Games",
   "year": "2000"
  },
@@ -12023,6 +12491,13 @@
   "year": "1993"
  },
  "pc-dos__blood": {
+  "dlc": [
+   {
+    "name": "Plasma Pak",
+    "note": "Oficiální přídavek od Monolith Productions přináší nové úrovně a nové nepřátele pro hororovou střílečku Blood. Hráč se vrací do temných lokací s Calebem a dostává i nové zbraně, takže se mění tempo a výzva základní hry.",
+    "year": "1997"
+   }
+  ],
   "studio": "Monolith Productions",
   "year": "1997"
  },
@@ -12051,10 +12526,29 @@
   "year": "1992"
  },
  "pc-dos__command-and-conquer": {
+  "dlc": [
+   {
+    "name": "The Covert Operations",
+    "note": "Datadisk Westwood Studios k původnímu Command & Conquer, který přidává kolem patnácti nových misí pro GDI i Nod a nové mapy pro hru více hráčů. Mise jsou samostatná sada mimo hlavní kampaň a vycházejí z menších operací než velké tažení základní hry. Hodí se hráčům, kterým původní kampaň už nestačí.",
+    "year": "1996"
+   }
+  ],
   "studio": "Westwood Studios",
   "year": "1995"
  },
  "pc-dos__command-and-conquer-red-alert": {
+  "dlc": [
+   {
+    "name": "Command & Conquer: Red Alert - Counterstrike",
+    "note": "První datadisk k Red Alertu přidává dvě řady nových misí za Spojence i Sověty a tajné mise, v nichž proti hráči stojí obří mravenci. Rozšiřuje také seznam jednotek a multiplayerových map. Hráči ho vnímali jako tvrdší doplněk.",
+    "year": "1997"
+   },
+   {
+    "name": "Command & Conquer: Red Alert - The Aftermath",
+    "note": "Druhý datadisk s dalšími kampaněmi za obě strany a novými jednotkami, mezi nimiž jsou Shock Trooper nebo Tesla Tank. Doplňuje i velkou várku multiplayerových map. Dnes se obvykle vydává společně s Counterstrike jako jeden balík rozšíření Red Alertu.",
+    "year": "1997"
+   }
+  ],
   "studio": "Westwood Studios",
   "year": "1996"
  },
@@ -12087,6 +12581,13 @@
   "year": "1995"
  },
  "pc-dos__descent-ii": {
+  "dlc": [
+   {
+    "name": "Descent II: The Vertigo Series",
+    "note": "Oficiální datadisk od Interplay s osmi novými misemi a rozšířenou nabídkou nepřátel. Přináší nové roboty i vybavení lodi a klade větší důraz na orientaci v úzkých bludištích, takže se hodí hlavně pro hráče, kteří chtějí tvrdší pokračování po dohrání kampaně.",
+    "year": "1996"
+   }
+  ],
   "studio": "Parallax Software",
   "year": "1996"
  },
@@ -12119,6 +12620,23 @@
   "year": "1994"
  },
  "pc-dos__duke-nukem-3d": {
+  "dlc": [
+   {
+    "name": "Duke: Nuclear Winter",
+    "note": "Oficiální epizoda od Sunstorm Interactive, která posouvá Duka do zasněžených lokací a vánočně laděných úrovní. Obsahuje nové mapy a jednoho nového nepřítele, ale zbraně a mechaniku nechává beze změny, takže jde o čerstvou sadu úrovní pro stejnou hru.",
+    "year": "1997"
+   },
+   {
+    "name": "Duke Caribbean: Life's a Beach",
+    "note": "Datadisk od Sunstorm Interactive s dovolenou na tropických ostrovech, kde se Duke střetává s mimozemšťany mezi plážemi, hotely a podvodními úseky. Přidává nové úrovně a motivy prostředí, hratelnost zůstává stejná jako v základní hře.",
+    "year": "1997"
+   },
+   {
+    "name": "Duke It Out in D.C.",
+    "note": "Sada úrovní od Sunstorm Interactive, ve které mimozemšťané obsadili americké hlavní město. Duke projde mimo jiné Bílým domem a dalšími známými budovami ve Washingtonu. Rozpoznatelné městské prostředí z něj dělá jedno z nejznámějších rozšíření série.",
+    "year": "1997"
+   }
+  ],
   "studio": "3D Realms",
   "year": "1996"
  },
@@ -12223,6 +12741,13 @@
   "year": "1995"
  },
  "pc-dos__hexen-beyond-heretic": {
+  "dlc": [
+   {
+    "name": "Deathkings of the Dark Citadel",
+    "note": "Oficiální datadisk od Raven Software s novými hubovými mapami, které hráč prochází za bojovníka, kleriku nebo mága. Přidává další nepřátele a delší sérii úrovní propojených v jeden velký svět. Obtížností odpovídá plné hře a mezi fanoušky patří k nejuznávanějším doplňkům pro Hexen.",
+    "year": "1996"
+   }
+  ],
   "studio": "Raven Software",
   "year": "1995"
  },
@@ -12459,6 +12984,18 @@
   "year": "1993"
  },
  "pc-dos__quake": {
+  "dlc": [
+   {
+    "name": "Quake Mission Pack No. 1: Scourge of Armagon",
+    "note": "Oficiální datadisk od Hipnotic Interactive s vlastní kampaní, ve které hráč zastaví Armagona, vůdce nové invaze. Přináší nové zbraně jako Laser Cannon a Mjolnir, nové nepřátele i pasti a prostředí laděné do vojensko-mechanické podoby místo gotiky.",
+    "year": "1997"
+   },
+   {
+    "name": "Quake Mission Pack No. 2: Dissolution of Eternity",
+    "note": "Druhý oficiální datadisk, který vytvořilo studio Rogue Entertainment. Kampaň se odehrává v časově posunutých a zvláštních světech, přidává plazmovou pušku, multiraketomet a nové druhy příšer. Je znatelně těžší než základní hra a míří na hráče, kteří Quake už dohráli.",
+    "year": "1997"
+   }
+  ],
   "studio": "id Software",
   "year": "1996"
  },
@@ -12495,6 +13032,13 @@
   "year": "1988"
  },
  "pc-dos__redneck-rampage": {
+  "dlc": [
+   {
+    "name": "Suckin' Grits on Route 66",
+    "note": "Pokračování z dílny Xatrix posílá hrdiny z jihu USA na cestu po slavné silnici. Nabízí novou sadu levelů s vlastními zbraněmi a nepřáteli a nese stejný hlučný humor jako původní hra. Vyšlo jako samostatně hratelný doplněk.",
+    "year": "1997"
+   }
+  ],
   "studio": "Xatrix Entertainment",
   "year": "1997"
  },
@@ -12543,6 +13087,13 @@
   "year": "1999"
  },
  "pc-dos__shadow-warrior": {
+  "dlc": [
+   {
+    "name": "Wanton Destruction",
+    "note": "Datadisk od Sunstorm Interactive přidává hlavnímu hrdinovi Lo Wangovi novou sadu úrovní a pokračuje v hrubém humoru originálu. Obsahuje i další zbraně a nepřátele, takže je určený hlavně pro hráče, kteří základní hru dohráli.",
+    "year": "1997"
+   }
+  ],
   "studio": "3D Realms",
   "year": "1997"
  },
@@ -12994,10 +13545,44 @@
   "year": "2018"
  },
  "pc-modern__age-of-empires-ii-definitive-edition": {
+  "dlc": [
+   {
+    "name": "Lords of the West",
+    "note": "Přidává civilizace Burgundians a Sicilians a kampaně z evropského středověku. Rozšíření dodává nové jednotky a mapy a mění i běžný multiplayer, protože každá civilizace má vlastní styl hry. Je prvním z velkých datadisků definitivní edice.",
+    "year": "2021"
+   },
+   {
+    "name": "Dawn of the Dukes",
+    "note": "Přináší civilizace Poles a Bohemians a kampaně z oblasti střední a východní Evropy. Bohemians se spoléhají na husitské zbraně a střelný prach, což je v ranějších érách atypické. Doplňuje i nové jednotky a mapy.",
+    "year": "2021"
+   },
+   {
+    "name": "Dynasties of India",
+    "note": "Tři nové civilizace, Bengalis, Dravidians a Gurjaras, a kampaně z indického středověku. Přidává jednotky odpovídající regionu, třeba bojové slony, a otevírá hru prostředí, které se v ní do té doby objevovalo jen okrajově.",
+    "year": "2022"
+   },
+   {
+    "name": "Return of Rome",
+    "note": "Do enginu AoE II přenáší původní Age of Empires z roku 1997 včetně jeho jednotek a kampaní. Klasické prvky se spojují s moderním ovládáním a multiplayerem, takže jde o nostalgický návrat k začátkům série. Nabízí také nové civilizace a mapy.",
+    "year": "2023"
+   }
+  ],
   "studio": "Forgotten Empires",
   "year": "2019"
  },
  "pc-modern__age-of-empires-iii": {
+  "dlc": [
+   {
+    "name": "The WarChiefs",
+    "note": "První datadisk přivedl do hry tři domorodé národy, Aztéky, Irokézy a Lakoty, s vlastním stylem boje a bojovými tanci místo klasických budov. Ke hře patří samostatná kampaň rodiny Blackových ve třech dějstvích. Nové národy hrají jinak než Evropané, takže mění tempo celé hry.",
+    "year": "2006"
+   },
+   {
+    "name": "The Asian Dynasties",
+    "note": "Druhý datadisk přidává Číňany, Japonce a Indy a přesouvá hru do Asie. Nově se objevují asijské divy světa a konzulát, přes který lze objednávat jednotky od spojenců. Kampaň má tři dějství a sleduje potomky rodiny Blackových napříč kontinentem.",
+    "year": "2007"
+   }
+  ],
   "studio": "Ensemble Studios",
   "year": "2005"
  },
@@ -13014,6 +13599,13 @@
   "year": "2011"
  },
  "pc-modern__age-of-mythology": {
+  "dlc": [
+   {
+    "name": "The Titans",
+    "note": "Přidává čtvrtou kulturu, Atlantiďany, s odlišným pojetím hrdinů a vlastní kampaní o cestě za záchranou Atlantidy. Hra dostává obří Titány jako nejsilnější jednotky a nové mýtické tvory i bohy. Z rozšíření vychází i pozdější edice hry.",
+    "year": "2003"
+   }
+  ],
   "studio": "Ensemble Studios",
   "year": "2002"
  },
@@ -13026,6 +13618,18 @@
   "year": "2012"
  },
  "pc-modern__alien-isolation": {
+  "dlc": [
+   {
+    "name": "Crew Expendable",
+    "note": "Hratelná předělávka scény z filmu Vetřelec z roku 1979: Ripleyová, Dallas a Parker mají nalákat xenomorfa do vzduchové propusti Nostroma. Role namluvili původní herci a mise trvá zhruba půl hodiny, takže jde spíš o poctu filmu než o rozšíření hry.",
+    "year": "2014"
+   },
+   {
+    "name": "Last Survivor",
+    "note": "Závěr filmové předlohy: Ripleyová spouští autodestrukci Nostroma a prochází lodí k záchrannému člunu Narcissus, zatímco ji pronásleduje xenomorf. Postavy opět namluvilo původní obsazení a hra klade důraz na rychlý únik místo dlouhého skrývání.",
+    "year": "2014"
+   }
+  ],
   "studio": "Creative Assembly",
   "year": "2014"
  },
@@ -13058,6 +13662,33 @@
   "year": "2009"
  },
  "pc-modern__arma-3": {
+  "dlc": [
+   {
+    "name": "Apex",
+    "note": "Ostrov Tanoa v jihozápadním Pacifiku nabízí džungli, pláže i města a nese čtyřčlennou kooperativní kampaň Apex Protocol. Oproti základní hře stojí na tropickém prostředí a na nové frakci Syndikát, která vede partyzánský boj proti vládním silám.",
+    "year": "2016"
+   },
+   {
+    "name": "Contact",
+    "note": "Kampaň na mapě Livonia, v níž vojáci narazí na záhadný mimozemský signál. Hra se posouvá od klasické vojenské simulace k pátrání s hororovými prvky a hráč používá spektrální analyzátor k vyhledávání rušení v okolí.",
+    "year": "2019"
+   },
+   {
+    "name": "Creator DLC: Global Mobilization - Cold War Germany",
+    "note": "Studená válka v sedmdesátých a osmdesátých letech: Bundeswehr proti Národní lidové armádě NDR na mapě Weferlingen v severním Německu. Dobová technika a zbraně dělají z DLC hru jiného rázu než moderní základ, s menším důrazem na špičkovou techniku a větším na pěchotu a tanky.",
+    "year": "2019"
+   },
+   {
+    "name": "Creator DLC: S.O.G. Prairie Fire",
+    "note": "Válka ve Vietnamu z pohledu speciálních jednotek MACV-SOG, s mapou Cam Lao Nam, kampaněmi a dobovými zbraněmi i vozidly. Oproti základní hře je méně moderního vybavení a víc průzkumu džungle, což mění tempo bojů.",
+    "year": "2021"
+   },
+   {
+    "name": "Creator DLC: CSLA Iron Curtain",
+    "note": "Konflikt Československé lidové armády s NATO v osmdesátých letech na šumavské mapě Gabreta. Přináší techniku a zbraně té doby z východního bloku a cíleně míří na hráče, které zajímá československé prostředí studené války.",
+    "year": "2021"
+   }
+  ],
   "studio": "Bohemia Interactive",
   "year": "2013"
  },
@@ -13118,14 +13749,45 @@
   "year": "2011"
  },
  "pc-modern__battlefield-1": {
+  "dlc": [
+   {
+    "name": "They Shall Not Pass",
+    "note": "První velké rozšíření přidává francouzskou armádu a čtveřici map z bojů u Verdunu, mezi nimi Fort de Vaux a Soissons. Přináší také nové zbraně a bojová vozidla. Důraz klade na těsné boje v zákopech a ruinách než na otevřené mapy základní hry.",
+    "year": "2017"
+   },
+   {
+    "name": "In the Name of the Tsar",
+    "note": "Přidává Ruské impérium a mapy z východní fronty, včetně Galicie a Brusilovovy ofenzívy. Mezi novinkami jsou jednotky Ženský prapor smrti a nové mapy pro mód Operations. Nabízí více otevřených bojišť a rozlehlé pozemní bitvy.",
+    "year": "2017"
+   }
+  ],
   "studio": "DICE",
   "year": "2016"
  },
  "pc-modern__battlefield-1942": {
+  "dlc": [
+   {
+    "name": "The Road to Rome",
+    "note": "První oficiální datadisk přidává italskou kampaň a nové mapy z roku 1943 včetně Anzia a Monte Cassina. Přibývá nová frakce Italové s vlastními vozidly a také Kanaďané a Svobodní Francouzi. Dodnes patří mezi oblíbená rozšíření multiplayeru.",
+    "year": "2003"
+   },
+   {
+    "name": "Secret Weapons of WWII",
+    "note": "Zaměřuje se na experimentální zbraně, jako jsou raketové batohy, tryskové letouny nebo ponorky na dálkové ovládání. Obsahuje devět nových map a nové zbraně pro všechny strany. Rozdělil hráče, protože se vzdaluje historické věrohodnosti základní hry.",
+    "year": "2003"
+   }
+  ],
   "studio": "DICE",
   "year": "2002"
  },
  "pc-modern__battlefield-2": {
+  "dlc": [
+   {
+    "name": "Special Forces",
+    "note": "Datadisk přináší osm nových map a elitní jednotky jako SAS, americké SEALs nebo ozbrojené povstalce. Do hry vstupují lano s hákem, zipline, noktovizor a slzný plyn, takže se hraje víc ve výškách a v noci. Oproti základní hře jsou mapy menší a boje bližší.",
+    "year": "2005"
+   }
+  ],
   "studio": "DICE",
   "year": "2005"
  },
@@ -13242,6 +13904,13 @@
   "year": "2009"
  },
  "pc-modern__call-of-duty": {
+  "dlc": [
+   {
+    "name": "United Offensive",
+    "note": "Datadisk od Gray Matter, který přidává kampaně z bitvy o Bastogne, Sicílie a Kurska včetně úseků, kde řídíte tank nebo sedíte u zbraně vozidla. Oproti základní hře je rozmáchlejší a více skriptovaný; multiplayer získal vozidla, hodnosti a nové režimy.",
+    "year": "2004"
+   }
+  ],
   "studio": "Infinity Ward",
   "year": "2003"
  },
@@ -13274,6 +13943,28 @@
   "year": "2020"
  },
  "pc-modern__call-of-duty-black-ops-ii": {
+  "dlc": [
+   {
+    "name": "Revolution",
+    "note": "První ze čtyř balíčků přidává čtyři multiplayerové mapy a mapu Die Rise pro režim Zombies, která se odehrává v zřícené budově šanghajského mrakodrapu. Prostředí je výrazně vertikální a hráči se mezi patry pohybují výtahy. Pro Zombies šlo o netradiční směr.",
+    "year": "2013"
+   },
+   {
+    "name": "Uprising",
+    "note": "Čtyři multiplayerové mapy a mapa Mob of the Dead pro režim Zombies, odehrávající se ve věznici Alcatraz. Hrají čtyři gangsteři namluvení známými herci a po smrti se hráč může vrátit jako duch. Fanoušci ji často řadí mezi vrcholy celého režimu.",
+    "year": "2013"
+   },
+   {
+    "name": "Vengeance",
+    "note": "Čtyři mapy pro multiplayer a mapa Buried pro Zombies, odehrávající se v zasypaném městečku ve stylu Divokého západu. Vracejí se v ní hrdinové z mapy Tranzit v základní hře. Přináší také nové nepřátele a vybavení.",
+    "year": "2013"
+   },
+   {
+    "name": "Apocalypse",
+    "note": "Poslední balíček s mapou Origins, kde se čtveřice původních hrdinů Zombies ocitá za první světové války. Patří k nejrozsáhlejším mapám režimu a přidává obří bojové stroje. Obsahuje také čtyři nové multiplayerové mapy.",
+    "year": "2013"
+   }
+  ],
   "studio": "Treyarch",
   "year": "2012"
  },
@@ -13350,6 +14041,38 @@
   "year": "2018"
  },
  "pc-modern__cities-skylines": {
+  "dlc": [
+   {
+    "name": "After Dark",
+    "note": "Přináší střídání dne a noci a s ním noční život: bary, kluby a taxi služby, které řídí dojíždění večer. Doplňuje také letiště a nákladní přístav s vlastními dopravními cestami a politiku turismu a rekreace. Šlo o první velké rozšíření a zásadně změnilo, jak se město plánuje.",
+    "year": "2015"
+   },
+   {
+    "name": "Natural Disasters",
+    "note": "Do hry vnáší katastrofy: zemětřesení, tornáda, tsunami, povodně a meteority, které umí zničit i dobře zabezpečenou čtvrť. Přibývají varovné systémy, hasiči, ochrana před sněhem a záchranné služby. Rozšíření přidává i scénářový režim s cíli, takže hráč poprvé hraje o cíl, nikoli jen o růst.",
+    "year": "2015"
+   },
+   {
+    "name": "Mass Transit",
+    "note": "Rozšiřuje veřejnou dopravu o tramvaje, monoraily, lanovky, přívozy a vzducholodě. Hráč si staví vlastní trasy a lze spojovat různé typy dopravy do jedné sítě. Nejde o novou ekonomickou vrstvu, ale o to, kdo kam jezdí, proto se jeho přínos dobře projeví u velkých metropolí.",
+    "year": "2017"
+   },
+   {
+    "name": "Industries",
+    "note": "Přináší výrobní řetězce od zemědělství, těžby a lesnictví po zpracování a prodej. Surovinu už nestačí jen vyprodukovat, je třeba ji převézt do továrny a pak do obchodů. Do hry se tím dostává strategičtější průmysl a vlastní skladiště, které dříve zcela chyběly.",
+    "year": "2018"
+   },
+   {
+    "name": "Campus",
+    "note": "Zavádí čtyři typy univerzit a vysokých škol, které mají vlastní akademický rozvrh, studenty, programy a sportovní týmy. Hráč řídí rozpočet i prestiž školy a studenti zase vyplňují pracovní trh ve městě. Je to jedno z nejméně dopravních rozšíření, zato silně o samosprávě čtvrti.",
+    "year": "2019"
+   },
+   {
+    "name": "Sunset Harbor",
+    "note": "Zaměřuje se na pobřežní průmysl: rybolov, akvakulturu a zpracování úlovku, přidává ale také komunální služby jako třídění odpadu a péči o domácí zvířata. Přináší tak do hry mikromanagement běžných městských služeb, který předtím nebyl a hodí se zejména u přímořských map.",
+    "year": "2020"
+   }
+  ],
   "studio": "Colossal Order",
   "year": "2015"
  },
@@ -13458,6 +14181,38 @@
   "year": "2004"
  },
  "pc-modern__crusader-kings-ii": {
+  "dlc": [
+   {
+    "name": "Sword of Islam",
+    "note": "Zaměřuje se na muslimský svět: přidává vlastní zvyklosti vlády a dědění pro muslimské vládce a možnosti, jak vést vztahy s křesťanskými sousedy. Šlo o první větší rozšíření hry, které rozšířilo dosah mapy směrem na jih a východ.",
+    "year": "2012"
+   },
+   {
+    "name": "Legacy of Rome",
+    "note": "Doplněk se věnuje Byzantské říši a dalším dědicům starého Říma. Přidává císařské tituly a nové způsoby, jak panovník drží moc nad velkou a rozlehlou říší. Hra díky němu dostala silnější politický rámec pro velké státy.",
+    "year": "2012"
+   },
+   {
+    "name": "The Old Gods",
+    "note": "Posouvá začátek hry zpět do roku 867 a vrací do hry pohanské severské vládce, kteří mohou podnikat vikinské nájezdy. Přidává také reformované pohanství a rozšíření mapy. Patří k nejoblíbenějším doplňkům hry.",
+    "year": "2013"
+   },
+   {
+    "name": "Sons of Abraham",
+    "note": "Rozšiřuje náboženské mechaniky: křížové výpravy a džihád dostaly nová pravidla a vzniklo více možností pro papeže a další hlavy církví. Doplněk klade důraz na Středomoří a vztahy mezi křesťany, muslimy a židy.",
+    "year": "2013"
+   },
+   {
+    "name": "Charlemagne",
+    "note": "Přidává výchozí datum v roce 769 a s ním dobu Karla Velikého, v níž se formovala Evropa. Hráč tak může začít v době, kdy se rodila karolinská Evropa, a vést jednu z mnoha dynastií rozdělujících si bývalou říši. Přináší také nové dynastie a lepší nástroje pro správu říše.",
+    "year": "2014"
+   },
+   {
+    "name": "Horse Lords",
+    "note": "Stepní národy dostávají vlastní kočovný systém vlády: panovník vede nomády, kteří přepadají sousední země, a po dobytí území se mohou usadit. Doplněk tak přidává nový styl hry, který se liší od feudálního stylu základní hry.",
+    "year": "2015"
+   }
+  ],
   "studio": "Paradox Development Studio",
   "year": "2012"
  },
@@ -13474,6 +14229,13 @@
   "year": "2022"
  },
  "pc-modern__cuphead": {
+  "dlc": [
+   {
+    "name": "The Delicious Last Course",
+    "note": "Rozšíření s novým ostrovem Inkwell Isle Four, šesti bossy, novou postavou Ms. Chalice a dalším zbraňovým nábojem. Zachovává kreslený vzhled ve stylu třicátých let a vyšší obtížnost základní hry, ale hraje se kratší a přístupnější. Vznikl s velkým zpožděním od původního plánu.",
+    "year": "2022"
+   }
+  ],
   "studio": "Studio MDHR",
   "year": "2017"
  },
@@ -13490,6 +14252,18 @@
   "year": "2012"
  },
  "pc-modern__darkest-dungeon": {
+  "dlc": [
+   {
+    "name": "The Crimson Court",
+    "note": "Nová oblast Courtyard s upíří zápletkou a třída Flagellant. Krvavá nákaza se šíří mezi hrdiny i vesnicí a nutí hlídat zdroje výrazně přísněji než v základní hře. Patří k obtížnějším částem hry a řada hráčů ji považuje za její vrchol.",
+    "year": "2017"
+   },
+   {
+    "name": "The Color of Madness",
+    "note": "Samostatná výprava inspirovaná Lovecraftem, která se hraje mimo hlavní kampaň a končí soubojem s bossem Shambler. Klade důraz na správně zvolenou družinu a talismany a je mnohem tvrdší než základní hra, takže slouží hlavně jako zkouška pro zkušené hráče.",
+    "year": "2018"
+   }
+  ],
   "studio": "Red Hook Studios",
   "year": "2016"
  },
@@ -13506,14 +14280,75 @@
   "year": "2021"
  },
  "pc-modern__dayz": {
+  "dlc": [
+   {
+    "name": "Frostline",
+    "note": "Přidává zasněženou mapu Sakhal, na které hráči musí řešit mráz a nedostatek tepla a zpracovávat suroviny odlišným způsobem než na starších mapách. Oproti základní hře je pomalejší a víc se točí kolem přežití v extrémním počasí.",
+    "year": "2024"
+   }
+  ],
   "studio": "Bohemia Interactive",
   "year": "2018"
  },
  "pc-modern__dcs-world": {
+  "dlc": [
+   {
+    "name": "F/A-18C",
+    "note": "Velmi podrobně zpracovaný víceúčelový letoun Hornet od Eagle Dynamics s funkčním radarem, složitým kokpitem a zbraněmi pro boj vzduch-vzduch i vzduch-země. Součástí je start a přistání na letadlové lodi, což z něj dělá oblíbený modul pro kampaně i multiplayer.",
+    "year": "2018"
+   },
+   {
+    "name": "F-16C",
+    "note": "Stíhačka Viper od Eagle Dynamics s elektrickým řízením a moderní avionikou, kterou lze vést v online bojích i v misích na zemi. Modul vyšel v předběžném přístupu a dlouho se dolaďoval, takže jeho vývoj patřil mezi nejsledovanější v komunitě DCS.",
+    "year": "2019"
+   },
+   {
+    "name": "F-14A/B Tomcat by Heatblur Simulations",
+    "note": "Dvoumístný stíhač pro letadlovou loď, kde za pilotem sedí operátor radaru, kterého může obsluhovat druhý hráč nebo umělá inteligence. Díky radaru AWG-9 a střelám Phoenix na velkou vzdálenost nabízí jiný styl boje než F/A-18C.",
+    "year": "2019"
+   },
+   {
+    "name": "F-4E Phantom II by Heatblur Simulations",
+    "note": "Dvoumístný stíhací bombardér z éry války ve Vietnamu od Heatblur, který se řídí starším stylem než pozdější Hornet nebo Viper. Místo moderních obrazovek stojí na analogových přístrojích, radaru a dobové výzbroji a vyžaduje, aby se piloti spolu s operátorem domluvili.",
+    "year": "2024"
+   },
+   {
+    "name": "Combined Arms",
+    "note": "Mění DCS z čistě letecké simulace na kombinovanou: hráč může řídit pozemní jednotky, tanky a protiletadlové systémy nebo působit jako JTAC a naváděč pro vlastní letce. Hodí se hlavně pro tvůrce misí a pro hráče, kteří chtějí vidět bitvu i ze země.",
+    "year": "2013"
+   }
+  ],
   "studio": "Eagle Dynamics",
   "year": "2013"
  },
  "pc-modern__dead-cells": {
+  "dlc": [
+   {
+    "name": "Rise of the Giant",
+    "note": "První velké rozšíření Dead Cells z roku 2019 přidává nové oblasti, bosse jménem Giant, desítky zbraní a mutací a novou cestu ke konci hry. Oproti základu klade větší důraz na přesné ovládání a rychlý postup, takže míří spíš na hráče, kteří už základní hru dokončili.",
+    "year": "2019"
+   },
+   {
+    "name": "The Bad Seed",
+    "note": "Rozšíření vede do oblastí Morass of the Banished a Dilapidated Arboretum a končí soubojem s bossem Mama Tick. Prostředí je organické a zarostlé, k tomu přibývají nové zbraně, nepřátelé a mutace, takže se obsah základní hry zpestřuje hlavně v pozdějších bězích.",
+    "year": "2020"
+   },
+   {
+    "name": "Fatal Falls",
+    "note": "Přidává oblasti Undying Shores a Fractured Shrines, nové nepřátele a zbraně a nové cesty, které se napojují na stávající postup hrou. Nejde o novou příběhovou zápletku, spíš o změnu tempa běhů, takže ho ocení hlavně hráči, kteří hru opakují.",
+    "year": "2021"
+   },
+   {
+    "name": "The Queen and the Sea",
+    "note": "Poslední velké příběhové rozšíření vede do oblastí s majákem a podmořským prostředím a končí soubojem s Královnou. Přináší nový konec a zároveň uzavírá vývojovou linii Dead Cells, takže se v komunitě bere jako závěr celého příběhu hry.",
+    "year": "2022"
+   },
+   {
+    "name": "Return to Castlevania",
+    "note": "Crossover se sérií Castlevania s hratelným Richterem Belmontem, novými oblastmi inspirovanými Draculovým hradem a zbraněmi známými ze série. Vývojáři ho vydali jako poctu staré klasice a je to jedno z nejvýrazněji přijatých DLC k Dead Cells.",
+    "year": "2023"
+   }
+  ],
   "studio": "Motion Twin",
   "year": "2018"
  },
@@ -13558,6 +14393,13 @@
   "year": "2006"
  },
  "pc-modern__devil-may-cry-5": {
+  "dlc": [
+   {
+    "name": "Playable Character: Vergil",
+    "note": "Vergil se stává hratelnou postavou a boj za něj se liší od Danta i Nera. Spoléhá na katanu Yamato a rychlé teleportační útoky, takže se hraje svižně a agresivně. Mnoho hráčů ho dodnes řadí k nejlepším doplňkům páté části a k důvodům, proč se k ní vrací.",
+    "year": "2020"
+   }
+  ],
   "studio": "Capcom",
   "year": "2019"
  },
@@ -13566,6 +14408,18 @@
   "year": "2021"
  },
  "pc-modern__diablo-iii": {
+  "dlc": [
+   {
+    "name": "Reaper of Souls",
+    "note": "Rozšiřuje hru o pátý akt, kde hrdinové čelí Malthaelovi, a přidává třídu Crusader. Zavádí režim dobrodružství, který nahradil dosavadní postup po aktech, a nový systém kořisti, který upravil celou hru. Od tohoto bodu se Diablo III hrálo jinak.",
+    "year": "2014"
+   },
+   {
+    "name": "Rise of the Necromancer",
+    "note": "Balíček přidává sedmou třídu, Necromancera známého z Diabla II, s kostmi, krví a přivolanými služebníky. Vyšel jako samostatná koupě bez nového příběhu. Navazuje na dlouhou tradici postavy v celé sérii a dalších hrách Blizzardu.",
+    "year": "2017"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "2012"
  },
@@ -13574,6 +14428,13 @@
   "year": "2014"
  },
  "pc-modern__diablo-iv": {
+  "dlc": [
+   {
+    "name": "Vessel of Hatred",
+    "note": "První velká expanze navazuje na příběh po porážce Lilith a vede do džungle Nahantu, kde se hrdinové honí za Mephistem. Přináší novou třídu Spiritborn, kampaň na zhruba deset hodin, žoldáky a runová slova, takže mění i sestavování postav v pozdní hře.",
+    "year": "2024"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "2023"
  },
@@ -13602,6 +14463,18 @@
   "year": "2019"
  },
  "pc-modern__dishonored": {
+  "dlc": [
+   {
+    "name": "The Knife of Dunwall",
+    "note": "Hrajete za nájemného vraha Dauda, který zabil císařovnu, a několik hodin se snažíte zjistit, jak svůj čin odčinit. Příběh běží souběžně s hlavní hrou a ukazuje Dunwall očima postavy, která v ní byla nepřítelem. Hráč opět volí mezi nenápadným a násilným postupem.",
+    "year": "2013"
+   },
+   {
+    "name": "The Brigmore Witches",
+    "note": "Druhá část příběhu Dauda se odehrává v sídle Brigmore Manor a míří proti kultu čarodějek, které vede Delilah. Doplněk uzavírá dvojdílný příběh o Daudovi, přidává Billie Lurk jako postavu a konec mění podle toho, kolik chaosu hráč způsobil.",
+    "year": "2013"
+   }
+  ],
   "studio": "Arkane Studios",
   "year": "2012"
  },
@@ -13622,6 +14495,13 @@
   "year": "2016"
  },
  "pc-modern__doom-3": {
+  "dlc": [
+   {
+    "name": "Resurrection of Evil",
+    "note": "Datadisk od studia Nerve Software vrací hráče na Mars s novým hrdinou a pokračováním příběhu. Přidává Grabber, který zvedá předměty a vrací střely, a artefakt zpomalující čas. Oproti původní hře je akčnější a méně temný, ale kampaň je znatelně kratší.",
+    "year": "2005"
+   }
+  ],
   "studio": "id Software",
   "year": "2004"
  },
@@ -13662,6 +14542,13 @@
   "year": "2005"
  },
  "pc-modern__elden-ring": {
+  "dlc": [
+   {
+    "name": "Shadow of the Erdtree",
+    "note": "Rozsáhlá expanze zasazená do Land of Shadow, kam se hráč dostane skrze Miquellin kokon, s vlastními bossy, dungeony a oblastmi srovnatelnými s velkou částí základní hry. Zavádí systém Scadutree Fragments, který postavu zesiluje jen v nové zemi. Řadí se mezi nejlépe hodnocená DLC a je obtížnější než základní hra.",
+    "year": "2024"
+   }
+  ],
   "studio": "FromSoftware",
   "year": "2022"
  },
@@ -13674,10 +14561,34 @@
   "year": "2024"
  },
  "pc-modern__elder-scrolls-iii-morrowind": {
+  "dlc": [
+   {
+    "name": "Tribunal",
+    "note": "Děj se přesouvá do města Mournhold, kde hráč řeší sérii atentátů na krále Helsetha a setkává se s bohyní Almalexií. Prostředí je městské místo divočiny a přibyly nové zbraně, kouzla i stvoření. Je kratší než základní hra, s důrazem na příběh.",
+    "year": "2002"
+   },
+   {
+    "name": "Bloodmoon",
+    "note": "Ostrov Solstheim na severu s drsným sněhovým prostředím a smečkami vlkodlaků, o kterých je celá hlavní linie. Hráče je možné proměnit ve vlkodlaka a také přibyly nové lovecké úkoly a vybavení. Atmosféra je tvrdší a divočejší než v základním Morrowindu.",
+    "year": "2003"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2002"
  },
  "pc-modern__elder-scrolls-iv-oblivion": {
+  "dlc": [
+   {
+    "name": "Shivering Isles",
+    "note": "Velká expanze, která vede do Sheogorathovy říše Shivering Isles, rozdělené na zdánlivě veselou Mania a ponurou Dementia. Přináší samostatnou hlavní linii na zhruba třicet hodin, nové bytosti a zbraně i zcela odlišnou, bizarní atmosféru. Patří k nejlépe hodnoceným dodatkům v celé sérii.",
+    "year": "2007"
+   },
+   {
+    "name": "Knights of the Nine",
+    "note": "Kratší příběhová linie o obnově zapomněleného řádu křižáků, která se točí kolem sbírání částí posvátné zbroje Divine Crusader. Zabere řádově několik hodin a je vážnější a přímočařejší než zbytek hry. Později se stala součástí vydání Game of the Year.",
+    "year": "2006"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2006"
  },
@@ -13686,6 +14597,23 @@
   "year": "2014"
  },
  "pc-modern__elder-scrolls-v-skyrim": {
+  "dlc": [
+   {
+    "name": "Dawnguard",
+    "note": "Příběh o válce mezi upíry rodu Volkihar a lovci z řádu Dawnguard, kde se hráč postaví na jednu ze stran. Přináší oblast Soul Cairn, kuši a proměnu v upířího lorda s vlastním stromem schopností, celkem na zhruba deset hodin. Na vydání se potýkal s chybami, ale volba strany zůstává oblíbená.",
+    "year": "2012"
+   },
+   {
+    "name": "Hearthfire",
+    "note": "Malý přídavek o stavění domovů: na pozemcích u Falkreathu, Dawnstaru a Morthalu si hráč postaví dům podle vlastního plánu. Dále umožňuje adoptovat děti a najmout správce. Kampaň nepřidává žádnou, takže je to spíš doplněk pro ty, kdo se chtějí v Skyrimu usadit.",
+    "year": "2013"
+   },
+   {
+    "name": "Dragonborn",
+    "note": "Výprava na ostrov Solstheim, který znají hráči z datadisku Bloodmoon k Morrowindu, za prvním Dragonbornem jménem Miraak. Nabízí novou kampaň na zhruba patnáct hodin, křik na ovládnutí draků a zbroje z Morrowindu. Často se řadí k nejlepším rozšířením hry.",
+    "year": "2013"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2011"
  },
@@ -13766,6 +14694,13 @@
   "year": "2005"
  },
  "pc-modern__factorio": {
+  "dlc": [
+   {
+    "name": "Space Age",
+    "note": "Rozšíření vysílá hráče do vesmíru na čtyři nové planety, z nichž každá má vlastní suroviny a pravidla, a staví prostor kolem vesmírných platforem. Přináší také systém kvality předmětů a nové budovy. Ke hře v základní verzi 2.0 se přidaly i další změny, například zvýšené koleje.",
+    "year": "2024"
+   }
+  ],
   "studio": "Wube Software",
   "year": "2020"
  },
@@ -13778,6 +14713,28 @@
   "year": "2008"
  },
  "pc-modern__fallout-4": {
+  "dlc": [
+   {
+    "name": "Automatron",
+    "note": "Příběh o Mechanistovi, který posílá po Commonwealthu roboty. Hlavní novinkou je pracovní stůl, u kterého lze sestavovat a upravovat vlastní roboty z desítek dílů a zbraní. Je to krátká kampaň na zhruba tři hodiny, ale přidává mnoho součástek, které využijete i při pozdější hře.",
+    "year": "2016"
+   },
+   {
+    "name": "Far Harbor",
+    "note": "Rozsáhlá kampaň na ostrově Far Harbor, zahalené mlhou a vysokým radioaktivním prostředím. Tři strany, mezi nimiž se hráč rozhoduje, jsou Children of Atom, útulek Acadia plný synthů a místní vesničané. Trvá kolem patnácti hodin a bývá označována za nejlepší rozšíření hry.",
+    "year": "2016"
+   },
+   {
+    "name": "Nuka-World",
+    "note": "Zábavní park Nuka-World s pěti okrsky a hlavní příběh s třemi gangy raiderů, které může hráč přivést pod vlastní vedení. Z role zachránce se tak stává boss, který dobývá a drancuje osady Commonwealthu. Povahou jde proti zbytku hry, a proto se mu mezi hráči dostalo smíšeného přijetí.",
+    "year": "2016"
+   },
+   {
+    "name": "Vault-Tec Workshop",
+    "note": "Hráč si může postavit vlastní Vault od chodeb po generátory a jídelny a řídit ho jako správce. Součástí je i příběhová linka kolem sociálních experimentů na obyvatelích, kterou vede Vault-Tec. Jde hlavně o rozšíření stavění, které ocení ti, kdo rádi plánují a vylaďují základny",
+    "year": "2016"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2015"
  },
@@ -13786,6 +14743,28 @@
   "year": "2018"
  },
  "pc-modern__fallout-new-vegas": {
+  "dlc": [
+   {
+    "name": "Dead Money",
+    "note": "Výprava do opuštěného kasina Sierra Madre, kde hrdinu zahalí toxická mlha a výbušný obojek ho nutí spolupracovat se třemi nedůvěřivými společníky. Je to nejtíživější a nejtěžší část hry: munice i zásob je málo a místo přestřelek převažuje opatrnost. Hráči ji často srovnávají spíš s hororem než s klasickou pustinou.",
+    "year": "2010"
+   },
+   {
+    "name": "Honest Hearts",
+    "note": "Karavana zavede kurýra do národního parku Zion v Utahu, kde se střetávají domorodé kmeny a ve hře se objeví Joshua Graham. Je to kratší, zhruba čtyř až pětihodinová výprava s přírodní scenérií, která se výrazně liší od vyprahlé Mojave. Příběh se točí kolem odpuštění a toho, komu se postavit na stranu.",
+    "year": "2010"
+   },
+   {
+    "name": "Old World Blues",
+    "note": "Sci-fi parodie z uzavřeného areálu Big MT, kde kurýrovi vědci v podobě mozků v nádobách vyjmou mozek, srdce i páteř. Dodává humor, vlastní dům s vybavením a řadu zvláštních zbraní. Řada hráčů ji považuje za nejlépe vyvedený z celé čtveřice rozšíření.",
+    "year": "2011"
+   },
+   {
+    "name": "Lonesome Road",
+    "note": "Cesta k místu zvanému Divide, kde na kurýra čeká Ulysses a vysvětlí, proč mu dřívější dodávka Platinového čipu změnila život. Příběhově uzavírá postavu kurýra a ovlivňuje závěrečné scény hry. Kritika mu vytýká chodbovitou stavbu a hodně soubojů, chválí ale silný příběhový závěr.",
+    "year": "2011"
+   }
+  ],
   "studio": "Obsidian Entertainment",
   "year": "2010"
  },
@@ -13834,6 +14813,18 @@
   "year": "2013"
  },
  "pc-modern__final-fantasy-xi": {
+  "dlc": [
+   {
+    "name": "Rise of the Zilart",
+    "note": "První datadisk MMORPG otevírá nové oblasti Tu'Lia a Al'Taieu a přidává příběh o tajemné rase Zilart. Zvyšuje maximální úroveň postav a nabízí nové schopnosti i souboje s bossy. Přináší také další pokročilé úkoly pro koordinované družiny.",
+    "year": "2003"
+   },
+   {
+    "name": "Chains of Promathia",
+    "note": "Druhé rozšíření staví na delším příběhovém tahu s kapitolami zasazenými do dávné minulosti Vana'diel. Klade důraz na silný vyprávěný příběh se skupinovým postupem a navazuje na Zilart. Odměnou jsou nové zóny a obtížné bitvy s mýtickými bossy.",
+    "year": "2004"
+   }
+  ],
   "studio": "Square",
   "year": "2002"
  },
@@ -13922,6 +14913,13 @@
   "year": "2001"
  },
  "pc-modern__gothic-ii": {
+  "dlc": [
+   {
+    "name": "Night of the Raven",
+    "note": "Rozšíření vrací do Hornického údolí s novou dějovou linií kolem Černého mága a s cestou do Jharkendaru. Přidává novou lokalitu, nové frakce, zbraně i schopnosti a vyšší obtížnost. Fanoušci jej často považují za nejlepší podobu hry a bývá součástí Gold edice.",
+    "year": "2003"
+   }
+  ],
   "studio": "Piranha Bytes",
   "year": "2002"
  },
@@ -14038,6 +15036,23 @@
   "year": "2009"
  },
  "pc-modern__hearts-of-iron-iv": {
+  "dlc": [
+   {
+    "name": "Man the Guns",
+    "note": "Rozšíření zaměřené na válku na moři: přepracovává loďstvo, konvoje a stavbu lodí a přidává nové národní větve pro Spojené království, Německo, Itálii a Francii. Hráči se díky němu musí zabývat ponorkami, obchodními trasami a bojem o převahu v Atlantiku a Středomoří.",
+    "year": "2016"
+   },
+   {
+    "name": "Waking the Tiger",
+    "note": "Zaměřeno na Dálný východ: Čína a Japonsko dostaly vlastní národní větve rozhodnutí a politický vývoj uvnitř země. Mění průběh války na pacifickém dějišti a nabízí víc možností, jak se o Asii dělit mezi Japonsko, Čínu a další hráče.",
+    "year": "2019"
+   },
+   {
+    "name": "La Résistance",
+    "note": "Rozšiřuje to, co se děje po dobytí území: okupace, kolaborace a odboj, který lze potlačovat nebo naopak podporovat. Přepracovává také špionáž a přidává národní větve pro Německo, Itálii a Francii, takže vítězství samo o sobě nestačí a je třeba držet dobytá území pod kontrolou.",
+    "year": "2020"
+   }
+  ],
   "studio": "Paradox Development Studio",
   "year": "2016"
  },
@@ -14114,6 +15129,23 @@
   "year": "2001"
  },
  "pc-modern__il-2-sturmovik-battle-of-stalingrad": {
+  "dlc": [
+   {
+    "name": "Battle of Kuban",
+    "note": "Samostatná mapa Kubáně na jaře 1943 s kampaněmi za Německo i Sovětský svaz a novými letouny té doby. Bojuje se nad pobřežím a Černým mořem a rozšiřuje to prostředí oproti stepím a městům z bitvy o Stalingrad.",
+    "year": "2018"
+   },
+   {
+    "name": "Tank Crew - Clash at Prokhorovka",
+    "note": "Rozšíření přidává ovladatelné tanky a pozemní techniku pro bitvu u Prochorovky v červenci 1943. Hráč řídí posádku, ze které může být řidič, střelec nebo velitel, takže jde o první krok od čistě letecké simulace ke kombinaci vzduch a země.",
+    "year": "2020"
+   },
+   {
+    "name": "Battle of Normandy",
+    "note": "Přenáší sérii na západní frontu v červnu 1944, s mapou Normandie a letouny spojenců včetně britských a amerických stíhaček proti Luftwaffe. Oproti ruské frontě se místo velkých tankových bitev bojuje o letovou převahu nad pobřežím a konvoji.",
+    "year": "2022"
+   }
+  ],
   "studio": "1C Game Studios",
   "year": "2014"
  },
@@ -14170,6 +15202,18 @@
   "year": "2019"
  },
  "pc-modern__kingdom-come-deliverance": {
+  "dlc": [
+   {
+    "name": "From the Ashes",
+    "note": "Přidává budování vlastní vesnice Pribyslavice, kterou Jindřich (Henry) postupně obnovuje po vypálení. Hráč investuje peníze do tržnice, hospodářství a obrany a odměnou jsou obchody, ubytování i nové úkoly, což je odlišný styl hraní než samotná kampaň.",
+    "year": "2018"
+   },
+   {
+    "name": "A Woman's Lot",
+    "note": "Příběhový přídavek, ve kterém hraje Teresa, dcera mlynáře, a vydává se do sousedních vesnic. Jde o vedlejší mini-kampaň s vlastními úkoly a krátkou délkou, která ukazuje středověké Čechy z ženské perspektivy a doplňuje hlavní příběh o jiný úhel pohledu.",
+    "year": "2018"
+   }
+  ],
   "studio": "Warhorse Studios",
   "year": "2018"
  },
@@ -14218,6 +15262,13 @@
   "year": "2025"
  },
  "pc-modern__lock-on-modern-air-combat": {
+  "dlc": [
+   {
+    "name": "Flaming Cliffs",
+    "note": "Doplněk s podrobně simulovanými letouny Su-25T, Su-27, Su-33, MiG-29, F-15C a A-10A, které rozšiřují původní nabídku strojů ve hře. Hráč tak může létat za obě strany moderního konfliktu a kokpity jsou řešené stejně pečlivě jako v jádru hry.",
+    "year": "2005"
+   }
+  ],
   "studio": "Eagle Dynamics",
   "year": "2003"
  },
@@ -14290,6 +15341,28 @@
   "year": "2010"
  },
  "pc-modern__mass-effect-3": {
+  "dlc": [
+   {
+    "name": "From Ashes",
+    "note": "Přidává do týmu Prothean Javika, posledního žijícího příslušníka zaniklé rasy, a samostatnou misi na Eden Prime. Javik komentuje události z pohledu civilizace, která Reapery zažila a prohrála. Javik je nepovinný člen týmu, který se objevuje jen s tímto doplňkem.",
+    "year": "2012"
+   },
+   {
+    "name": "Leviathan",
+    "note": "Detektivní příběh o hledání bytosti, která měla stát u zrodu Reaperů. Nejde o plošný boj, ale o vyšetřování a pár bitev na odlehlých místech Galaxie. Zhruba po dvou hodinách přináší informace o původu hlavního nepřítele trilogie.",
+    "year": "2012"
+   },
+   {
+    "name": "Omega",
+    "note": "Shepard se spojuje s Aria T'Loak a pokouší se vzít zpět stanici Omega, kterou ovládá Cerberus. Mise se odehrává ve vlastních prostředích a obsahuje tuhé boje. Je akčnější než ostatní doplňky a vychází hlavně ze střelby a schopností Shepardova týmu.",
+    "year": "2012"
+   },
+   {
+    "name": "Citadel",
+    "note": "Poslední velký doplněk se odehrává na Citadele: spojuje akční příběh o Shepardově dvojníkovi s dlouhým rozloučením s týmem. Obsahuje večírek, rozhovory s postavami z celé trilogie a humor. Fanoušci ji často považují za nejlepší část Mass Effect 3.",
+    "year": "2013"
+   }
+  ],
   "studio": "BioWare",
   "year": "2012"
  },
@@ -14322,6 +15395,18 @@
   "year": "2007"
  },
  "pc-modern__medal-of-honor-allied-assault": {
+  "dlc": [
+   {
+    "name": "Spearhead",
+    "note": "Datadisk za kapitána Jacka Barnese ze 101. výsadkové divize, jehož mise vedou od vylodění v Normandii po bitvu o Ardeny. Přináší 6 misí s novými zbraněmi, vozidly a rozsáhlejším boji. Je mířen na zkušenější hráče, protože klade větší důraz na akci a obtížnost.",
+    "year": "2002"
+   },
+   {
+    "name": "Breakthrough",
+    "note": "Druhý datadisk sleduje bojiště Severní Afriky a Itálie, mimo jiné Kasserinský průsmyk a Monte Cassino. Přidává nové zbraně, spojence i multiplayerové mapy. Vyvolal smíšené reakce kvůli vysoké obtížnosti a delším, vyloženě pěším misím.",
+    "year": "2003"
+   }
+  ],
   "studio": "2015, Inc.",
   "year": "2002"
  },
@@ -14334,6 +15419,13 @@
   "year": "2015"
  },
  "pc-modern__medieval-ii-total-war": {
+  "dlc": [
+   {
+    "name": "Kingdoms",
+    "note": "Datadisk se čtyřmi samostatnými kampaněmi: Americas, Britannia, Crusades a Teutonic. Každá má vlastní mapu, frakce a cíle, takže jde spíš o čtyři menší hry na stejném základu. Americas přidává střet Aztéků s evropskými dobyvateli a nový typ bojových jednotek.",
+    "year": "2007"
+   }
+  ],
   "studio": "The Creative Assembly",
   "year": "2006"
  },
@@ -14458,6 +15550,18 @@
   "year": "2014"
  },
  "pc-modern__neverwinter-nights": {
+  "dlc": [
+   {
+    "name": "Shadows of Undrentide",
+    "note": "Samostatná kampaň od Floyda Hubbarda s vlastním hrdinou a novým příběhem v pravidlech Dungeons & Dragons. Přidává nové třídy, schopnosti a dovednosti i věrné společníky. Oproti základní hře klade důraz na lineární příběh a pro mnoho hráčů je lepším vstupem do série.",
+    "year": "2003"
+   },
+   {
+    "name": "Hordes of the Underdark",
+    "note": "Druhý datadisk se odehrává na vyšších úrovních postavy, s cestou z Waterdeep do Undermountainu a do Podtemna. Rozšiřuje rámec o epické schopnosti a nové prestižní třídy. Je považován za vrchol herních kampaní a hodně se hraje i s vlastními moduly.",
+    "year": "2003"
+   }
+  ],
   "studio": "BioWare",
   "year": "2002"
  },
@@ -14506,6 +15610,13 @@
   "year": "2004"
  },
  "pc-modern__operation-flashpoint-cold-war-crisis": {
+  "dlc": [
+   {
+    "name": "Resistance",
+    "note": "Samostatně hratelná kampaň od Bohemia Interactive, v níž hrajete za odbojáře Victora Troska na ostrově Nogova okupovaném sovětskými silami. Místo velkých vojenských operací jde o partyzánský boj s omezeným vybavením a hráč musí využívat zbraně i vozidla ukořistěná nepříteli.",
+    "year": ""
+   }
+  ],
   "studio": "Bohemia Interactive",
   "year": "2001"
  },
@@ -14522,6 +15633,13 @@
   "year": "2020"
  },
  "pc-modern__outer-wilds": {
+  "dlc": [
+   {
+    "name": "Echoes of the Eye",
+    "note": "Rozšíření přidává tajemnou orbitální stanici a plížení ve tmě, kde pomáhá světlo a zvuk. Vypráví jiný, temnější příběh než základní hra a vyžaduje použití schopností, které hráč už zná. Kritici ho často označují za jeden z nejlepších doplňků vydaných pro hru tohoto druhu.",
+    "year": "2021"
+   }
+  ],
   "studio": "Mobius Digital",
   "year": "2019"
  },
@@ -14546,6 +15664,13 @@
   "year": "2022"
  },
  "pc-modern__painkiller": {
+  "dlc": [
+   {
+    "name": "Battle Out of Hell",
+    "note": "Datadisk, který navazuje na příběh Daniela Garnera a vrací ho do pekelných a hřbitovních prostředí s novými úrovněmi, nepřáteli a bossy. Je tvrdší než základní hra a drží její rychlý styl střílení v arénách plných démonů.",
+    "year": "2004"
+   }
+  ],
   "studio": "People Can Fly",
   "year": "2004"
  },
@@ -14706,6 +15831,28 @@
   "year": "2023"
  },
  "pc-modern__rimworld": {
+  "dlc": [
+   {
+    "name": "Royalty",
+    "note": "Přidává šlechtické tituly, psychické schopnosti a hierarchii dvora, ve které kolonisté získávají privilegia i povinnosti. Hra tím dostává nové vztahy s říší a nové sociální nároky, takže kolonie přestává být jen přežitím a nabývá podoby pyramidové společnosti.",
+    "year": "2020"
+   },
+   {
+    "name": "Ideology",
+    "note": "Do hry přináší vlastní kulturu kolonie s memy, rituály a rolemi, které hráč skládá podle toho, co chce v kolonii prosazovat. Mění tak, co kolonisté dělají a co je trápí, a umožňuje herní styly od kanibalů po mírové zemědělce.",
+    "year": "2021"
+   },
+   {
+    "name": "Biotech",
+    "note": "Rozšíření o genetiku a rozmnožování: děti, pěstování xenogenů a mechanoidi, které kolonisté vyrábějí. Hra tak získává dlouhodobou vrstvu kolem rodin a vlastních dědičných vlastností, kterou základ vůbec neřešil.",
+    "year": "2022"
+   },
+   {
+    "name": "Anomaly",
+    "note": "Přidává hororovou vrstvu s neznámými entitami, které se objevují v kolonii a nelze je zabít běžným způsobem. Mění tón hry z kolonizačního simulátoru na prožitek, kde se hráč musí vyrovnat s něčím nepochopitelným.",
+    "year": "2024"
+   }
+  ],
   "studio": "Ludeon Studios",
   "year": "2018"
  },
@@ -14777,6 +15924,18 @@
   "year": "2020"
  },
  "pc-modern__rome-total-war": {
+  "dlc": [
+   {
+    "name": "Barbarian Invasion",
+    "note": "Kampaň se odehrává v letech 363 až 476 a sleduje rozpad Říše římské pod náporem Hunů, Gótů a Vandalů. Přibývají nomádské hordy bez pevného sídla, náboženství jako politický faktor a rozdělená říše. Oproti základní hře jde o defenzivní a méně vítěznou hru.",
+    "year": "2005"
+   },
+   {
+    "name": "Alexander",
+    "note": "Samostatný datadisk věnovaný tažení proti Perské říši, které vede Alexandr Veliký. Obsahuje kampaň na mapě od Makedonie po Indii a čtyři historické bitvy, mezi nimi Gaugamely a Hydaspu. Je kratší a lineárnější než základní hra, ale věrněji drží historický průběh.",
+    "year": "2006"
+   }
+  ],
   "studio": "The Creative Assembly",
   "year": "2004"
  },
@@ -14813,6 +15972,13 @@
   "year": "2007"
  },
  "pc-modern__sacred": {
+  "dlc": [
+   {
+    "name": "Underworld",
+    "note": "Datadisk s novou oblastí Underworld, kam se hráč dostane z původní mapy, a s vlastní dějovou linkou. Přináší novou hratelnou postavu, trpaslíka, a další předměty a nepřátele. Později se spolu se základní hrou prodával jako Sacred Gold.",
+    "year": "2005"
+   }
+  ],
   "studio": "Ascaron Entertainment",
   "year": "2004"
  },
@@ -14869,6 +16035,18 @@
   "year": "2014"
  },
  "pc-modern__sid-meier-s-civilization-iii": {
+  "dlc": [
+   {
+    "name": "Play the World",
+    "note": "První datadisk přidává to, co základní Civilization III chyběla: hru více hráčů po síti, tedy souběžné i střídavé tahy. Přibývají nové národy s vlastními jednotkami a vlastnostmi a také úpravy diplomacie a kulturního vlivu, které mění průběh partií.",
+    "year": "2002"
+   },
+   {
+    "name": "Conquests",
+    "note": "Druhý datadisk obsahuje devět samostatných scénářů zasazených do konkrétních historických období a světů, například Mesoamerica nebo Rise of Rome, a další národy. Zahrnuje i obsah z Play the World, takže jde o jedinou nutnou koupi pro plnou verzi hry.",
+    "year": "2003"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "2001"
  },
@@ -14877,10 +16055,34 @@
   "year": "2005"
  },
  "pc-modern__sid-meier-s-civilization-v": {
+  "dlc": [
+   {
+    "name": "Gods and Kings",
+    "note": "První velké rozšíření zavádí do hry náboženství, které si hráč zakládá a šíří mezi městy, a také špionáž v cizích městech a městských státech. Přepracovává i námořní boj a přidává devět civilizací. Mnoho hráčů ho bere jako zásadní zlepšení, které z původního Civilization V udělalo hlubší hru.",
+    "year": "2012"
+   },
+   {
+    "name": "Brave New World",
+    "note": "Druhé rozšíření staví na obchodních karavanách mezi městy a na kultuře, která se mění v turismus a může rozhodnout vítězství. Přibývá Světový kongres, ideologie a devět dalších civilizací. Kombinace s Gods and Kings se dodnes považuje za nejlepší podobu hry.",
+    "year": "2013"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "2010"
  },
  "pc-modern__sid-meier-s-civilization-vi": {
+  "dlc": [
+   {
+    "name": "Rise and Fall",
+    "note": "Rozšíření zavádí Golden a Dark Ages, loajalitu měst, guvernéry a nouzové situace. Města se nyní mohou vzbouřit nebo přejít k jiné civilizaci, pokud je zanedbáváte. Tempo hry se tím zpomalilo a požadavky na plánování rostou.",
+    "year": "2018"
+   },
+   {
+    "name": "Gathering Storm",
+    "note": "Doplňuje hru o změnu klimatu a přírodní katastrofy, od záplav a sopek po zvyšování hladiny moří. Přidává Světový kongres, energii a zdroje, jako je uran. Hráči často označují toto rozšíření za nejlepší doplněk Civilization VI.",
+    "year": "2019"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "2016"
  },
@@ -14905,6 +16107,13 @@
   "year": "2013"
  },
  "pc-modern__simcity-4": {
+  "dlc": [
+   {
+    "name": "Rush Hour",
+    "note": "Rozšíření řeší dopravu: přidává dálnice, mosty, jednokolejky, nové typy silnic a hlavně možnost převzít řízení vozidla v ulicích vlastního města v misích. Mění tak SimCity 4 z čistého plánování na hru, kde dopravní síť tvoří větší část problémů.",
+    "year": "2003"
+   }
+  ],
   "studio": "Maxis",
   "year": "2003"
  },
@@ -14977,6 +16186,18 @@
   "year": "2006"
  },
  "pc-modern__star-wars-galaxies": {
+  "dlc": [
+   {
+    "name": "Jump to Lightspeed",
+    "note": "První velké rozšíření přidalo vesmírnou bitvu: pilotování stíhaček, vlastní lodě a souboje nad planetami. Hráči se mohli přidat k Impériu, Rebelům nebo pašerákům a loď šlo vybavovat vlastními díly, což z pozemního MMO udělalo i vesmírné.",
+    "year": "2004"
+   },
+   {
+    "name": "Rage of the Wookiees",
+    "note": "Zavádí planetu Kashyyyk s příběhem o odboji wookieeů proti Impériu a novými instancemi pro silné postavy. Přibyly také nová zbroj a vybavení; rozšíření vyšlo krátce před zásadní přestavbou pravidel hry, kterou část hráčů odmítla.",
+    "year": "2005"
+   }
+  ],
   "studio": "Sony Online Entertainment",
   "year": "2003"
  },
@@ -15157,6 +16378,18 @@
   "year": "2016"
  },
  "pc-modern__tom-clancy-s-ghost-recon": {
+  "dlc": [
+   {
+    "name": "Desert Siege",
+    "note": "Datadisk, který přesouvá taktické boje do Somálska a nabízí novou sérii misí v pouštním a městském prostředí. Dodává nové zbraně a jednotky pro vaše družstvo a drží se přísného pojetí základní hry, ve které stačí jedna zásahová chyba.",
+    "year": "2002"
+   },
+   {
+    "name": "Island Thunder",
+    "note": "Druhé rozšíření přenáší akci na Kubu, kde tým zasahuje v džungli i ve městech po politickém převratu. Nabízí novou kampaň, další zbraně a mapy a stejně jako základní hra klade důraz na plánování a opatrný postup oproti rychlé střelbě.",
+    "year": "2002"
+   }
+  ],
   "studio": "Red Storm Entertainment",
   "year": "2001"
  },
@@ -15329,6 +16562,33 @@
   "year": "2004"
  },
  "pc-modern__vampire-survivors": {
+  "dlc": [
+   {
+    "name": "Legacy of the Moonspell",
+    "note": "První placené rozšíření hry, které poncle vydalo krátce po startu. Přidalo novou mapu Mt. Moonspell s vlastní hudbou, další postavy, zbraně a odemykatelné tajemství. Nastavilo vzorec, podle kterého pak vznikala další DLC: nová stage s hromadou nového obsahu na odemykání.",
+    "year": "2022"
+   },
+   {
+    "name": "Tides of the Foscari",
+    "note": "Druhé velké rozšíření zasazené do benátského prostředí, s mapou Lake Foscari, novými postavami a zbraněmi. Oproti základní hře se mapa liší prostředím i tím, jak se na ní odemykají nové předměty a vylepšení. Hráči ho přijali jako solidní doplněk, který prodlužuje dobu, než hra omrzí.",
+    "year": "2023"
+   },
+   {
+    "name": "Emergency Meeting",
+    "note": "Crossover s hrou Among Us, který přivádí do hry členy posádky jako hratelné postavy a mapu inspirovanou lodí Skeld. Má odlehčenější humorný tón a odkazuje na paranoiu z originálu, ale hratelnost zůstává stejná jako v základní hře. Patří k nejznámějším spolupracím, které studio poncle uzavřelo.",
+    "year": "2023"
+   },
+   {
+    "name": "Operation Guns",
+    "note": "Crossover se sérií Contra od Konami, v němž se střílí z perspektivy shora v hratelné mapě s Billem Rizerem a Lancem Beanem. Přidává postavy a zbraně z Contry a odkazy na ni, takže se hra přibližuje klasické run-and-gun střílečce. Navazuje na úspěch předchozích spoluprací s Konami.",
+    "year": "2024"
+   },
+   {
+    "name": "Ode to Castlevania",
+    "note": "Crossover se sérií Castlevania, který přináší postavy ze série, nové zbraně a mapu v hradním prostředí s hudebními odkazy na klasické díly. Spojuje základní smyčku hry se stylem, který ji původně inspiroval. Kdo hru znal jen jako parodii na Castlevanii, tady dostane přímý odkaz.",
+    "year": "2024"
+   }
+  ],
   "studio": "poncle",
   "year": "2022"
  },
@@ -15381,6 +16641,13 @@
   "year": "2003"
  },
  "pc-modern__warcraft-iii-reign-of-chaos": {
+  "dlc": [
+   {
+    "name": "The Frozen Throne",
+    "note": "Datadisk pokračuje v příběhu Arthase, Illidana a Kael'thase na ledovém kontinentu Northrend a přidává čtyři kampaně. K tomu dodává nové hrdiny, neutrální jednotky, předměty a obchodníky. Dodnes se na něm opírá většina soutěžních zápasů i herní modifikace, z nichž vyšla MOBA.",
+    "year": "2003"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "2002"
  },
@@ -15393,6 +16660,23 @@
   "year": "2013"
  },
  "pc-modern__warhammer-40-000-dawn-of-war": {
+  "dlc": [
+   {
+    "name": "Winter Assault",
+    "note": "První datadisk přidává Imperial Guard a samostatnou kampaň na planetě Lorn V, kde proti sobě stojí všechny frakce hry. Imperial Guard se opírá o masy pěchoty a tanky, což je jiný styl než elitní oddíly Space Marines v základní hře.",
+    "year": "2005"
+   },
+   {
+    "name": "Dark Crusade",
+    "note": "Přináší Tau a Necrony a kampaň, ve které na strategické mapě planety Kronus dobýváte jednotlivá území. Hrát lze za všech sedm frakcí, každá má vlastní příběh. Mnoho hráčů ji považuje za nejlepší část série, mimo jiné pro volnější průběh tažení.",
+    "year": "2006"
+   },
+   {
+    "name": "Soulstorm",
+    "note": "Třetí datadisk doplňuje Dark Eldar a Sisters of Battle a dává všem frakcím letecké jednotky. Kampaň se odehrává ve čtyřech systémech planet a je rozsáhlejší než předtím. Přijetí bylo chladnější, protože kvůli chybám a vyvážení nedosáhl úrovně Dark Crusade.",
+    "year": "2008"
+   }
+  ],
   "studio": "Relic Entertainment",
   "year": "2004"
  },
@@ -15425,6 +16709,18 @@
   "year": "2011"
  },
  "pc-modern__witcher-3-wild-hunt": {
+  "dlc": [
+   {
+    "name": "Hearts of Stone",
+    "note": "Zhruba desetihodinový příběh o Olgierdu von Everecovi a Geraltově smlouvě s tajemným Gaunterem O'Dimmem. Kromě nových úkolů přináší runové vylepšování výzbroje u mistra run a rozhodnutí, jejichž následky se vracejí až do závěru. Často se uvádí mezi nejlépe vyprávěné části celé hry.",
+    "year": "2015"
+   },
+   {
+    "name": "Blood and Wine",
+    "note": "Nová oblast Toussaint, slunná vinařská země na jihu, s vlastním příběhem na dvacet a více hodin. Geralt tu vyšetřuje vraždy rytířů, loví bestii a získá vinici Corvo Bianco, kterou si může zařídit. Hráči i kritika ji řadí k vrcholům hry a bere se jako důstojná tečka za Geraltovým příběhem.",
+    "year": "2016"
+   }
+  ],
   "studio": "CD Projekt RED",
   "year": "2015"
  },
@@ -15501,6 +16797,18 @@
   "year": "2017"
  },
  "pc-modern__xcom-2": {
+  "dlc": [
+   {
+    "name": "War of the Chosen",
+    "note": "Velké rozšíření se třemi novými frakcemi hrdinů, Reapers, Skirmishers a Templars, každou s vlastní třídou a stylem boje. Do kampaně vnáší trojici nepřátel zvaných Chosen, kteří vás pronásledují mapou, a také únavu vojáků a vzájemná pouta mezi nimi. Hra se tím změnila natolik, že mnozí hrají už jen s ním.",
+    "year": "2017"
+   },
+   {
+    "name": "Alien Hunters",
+    "note": "Menší rozšíření, v němž se po kampani honí tři nová monstra: Viper King, Berserker Queen a Archon King. Každý má vlastní schopnosti, mohou se objevit i v běžných misích a po porážce z nich padá výzbroj, kterou lze použít proti dalším nepřátelům.",
+    "year": "2016"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "2016"
  },
@@ -15509,6 +16817,13 @@
   "year": "2020"
  },
  "pc-modern__xcom-enemy-unknown": {
+  "dlc": [
+   {
+    "name": "XCOM: Enemy Within",
+    "note": "Rozsáhlá expanze přidává lidskou organizaci EXALT, která proti XCOM vede sabotáže, a zdroj Meld pro kybernetické a genetické úpravy vojáků. K tomu přibývají těžcí obrnění roboti MEC. Mnoho hráčů ji bere jako výchozí způsob, jak Enemy Unknown hrát.",
+    "year": "2013"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "2012"
  },
@@ -18069,6 +19384,13 @@
   "year": "2008"
  },
  "ps3__battlefield-bad-company-2": {
+  "dlc": [
+   {
+    "name": "Vietnam",
+    "note": "Samostatná multiplayerová expanze, která přesouvá souboje do války ve Vietnamu v roce 1968. Nabízí nové mapy v džungli a vesnicích, dobové zbraně jako M16 a AK-47 i upravená vozidla a vrtulníky. Oproti základní hře je tempo pomalejší a prostředí hustší, zato zůstává stejná ničitelnost.",
+    "year": "2010"
+   }
+  ],
   "studio": "DICE",
   "year": "2010"
  },
@@ -18105,6 +19427,28 @@
   "year": "2009"
  },
  "ps3__borderlands-2": {
+  "dlc": [
+   {
+    "name": "Tiny Tina's Assault on Dragon Keep",
+    "note": "Parodie stolní hry na hrdiny, kterou vede Tiny Tina jako vypravěčka: postavy procházejí fantasy královstvím plným skřetů, draků a poznámek od stolu. Hráči ji často uvádějí jako nejlepší doplněk Borderlands 2. Podle ní později vznikla samostatná hra Tiny Tina's Wonderlands.",
+    "year": "2013"
+   },
+   {
+    "name": "Captain Scarlett and Her Pirate's Booty",
+    "note": "První příběhový doplněk posílá hrdiny do pouště Oasis za pirátským pokladem. Novinkou jsou plachetní vznášedla Sand Skiff, jimiž se jezdí po dunách, a vlastní zápletka s novými protivníky. Hodí se pro ty, kdo chtějí hlavní kampaň rozšířit bez změny pravidel.",
+    "year": "2012"
+   },
+   {
+    "name": "Mr. Torgue's Campaign of Carnage",
+    "note": "Série zápasů v aréně, kterou pořádá výrobce zbraní Torgue, postavená na výbuších a přehnaném humoru. Čeká vás boj s vlnami protivníků a zbraně značky Torgue s výbušnými střelami. Je kratší než ostatní doplňky a zaměřená čistě na akci.",
+    "year": "2012"
+   },
+   {
+    "name": "Sir Hammerlock's Big Game Hunt",
+    "note": "Hammerlock, známý z hlavní kampaně, vás vezme na ostrov Aegrus, kde se v džungli a bažinách loví nebezpečná zvěř. Kampaň má vlastní zápletku a více průzkumu než arénový doplněk s Torguem. Prostředí se výrazně liší od pouští a sněhu základní hry.",
+    "year": "2013"
+   }
+  ],
   "studio": "Gearbox Software",
   "year": "2012"
  },
@@ -18313,10 +19657,34 @@
   "year": "2011"
  },
  "ps3__elder-scrolls-iv-oblivion": {
+  "dlc": [
+   {
+    "name": "Shivering Isles",
+    "note": "Velká expanze, která vede do Sheogorathovy říše Shivering Isles, rozdělené na zdánlivě veselou Mania a ponurou Dementia. Přináší samostatnou hlavní linii na zhruba třicet hodin, nové bytosti a zbraně i zcela odlišnou, bizarní atmosféru. Patří k nejlépe hodnoceným dodatkům v celé sérii.",
+    "year": "2007"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2007"
  },
  "ps3__elder-scrolls-v-skyrim": {
+  "dlc": [
+   {
+    "name": "Dawnguard",
+    "note": "Příběh o válce mezi upíry rodu Volkihar a lovci z řádu Dawnguard, kde se hráč postaví na jednu ze stran. Přináší oblast Soul Cairn, kuši a proměnu v upířího lorda s vlastním stromem schopností, celkem na zhruba deset hodin. Na vydání se potýkal s chybami, ale volba strany zůstává oblíbená.",
+    "year": "2013"
+   },
+   {
+    "name": "Hearthfire",
+    "note": "Malý přídavek o stavění domovů: na pozemcích u Falkreathu, Dawnstaru a Morthalu si hráč postaví dům podle vlastního plánu. Dále umožňuje adoptovat děti a najmout správce. Kampaň nepřidává žádnou, takže je to spíš doplněk pro ty, kdo se chtějí v Skyrimu usadit.",
+    "year": "2013"
+   },
+   {
+    "name": "Dragonborn",
+    "note": "Výprava na ostrov Solstheim, který znají hráči z datadisku Bloodmoon k Morrowindu, za prvním Dragonbornem jménem Miraak. Nabízí novou kampaň na zhruba patnáct hodin, křik na ovládnutí draků a zbroje z Morrowindu. Často se řadí k nejlepším rozšířením hry.",
+    "year": "2013"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2011"
  },
@@ -18341,6 +19709,28 @@
   "year": "2008"
  },
  "ps3__fallout-new-vegas": {
+  "dlc": [
+   {
+    "name": "Dead Money",
+    "note": "Loupež v kasinu Sierra Madre, které zahalil jedovatý mrak a hlídají ho přeživší. Hráč má na krku výbušný obojek a postupuje se třemi společníky. Oproti základní hře je výrazně tvrdší: munice je málo a důraz leží na přežití, takže patří mezi nejnáročnější části.",
+    "year": "2010"
+   },
+   {
+    "name": "Honest Hearts",
+    "note": "Karavana míří do národního parku Zion v Utahu, kde se hráč zaplete do konfliktu kmenů Sorrows a Dead Horses. Hlavní postavou je Joshua Graham, bývalý velitel Legie. Je to klidnější, průzkumná a morálně šedá epizoda s kratší hrací dobou než ostatní expanze.",
+    "year": "2011"
+   },
+   {
+    "name": "Old World Blues",
+    "note": "Kurýr se probudí v zařízení Big MT, kde ho vědci s mozky v nádobách zbavili mozku i části těla. Jde o satirickou, humornou odbočku s bláznivými stroji a vlastními vylepšeními, tónem hodně odlišnou od ostatních. Mnoho hráčů ji řadí k nejlepším expanzím.",
+    "year": "2011"
+   },
+   {
+    "name": "Lonesome Road",
+    "note": "Poslední expanze se vrací k Ulyssovi, který kurýrovi původně doručil Platinový žeton, a vede hráče do zdevastované oblasti Divide. Uzavírá příběh kurýra a ovlivňuje i závěr hlavní hry. Tónem je temná a lineární, s důrazem na souboje.",
+    "year": "2011"
+   }
+  ],
   "studio": "Obsidian Entertainment",
   "year": "2010"
  },
@@ -19109,6 +20499,13 @@
   "year": "2011"
  },
  "ps3__walking-dead-season-one": {
+  "dlc": [
+   {
+    "name": "400 Days",
+    "note": "Pět krátkých příběhů o pěti různých přeživších, jejichž cesty se protínají u opuštěné benzinové pumpy v Georgii během 400 dnů nákazy. Na rozdíl od hlavní série tu není jeden hrdina a celé to zabere zhruba dvě hodiny. Některá rozhodnutí se přenášejí do druhé sezóny.",
+    "year": "2013"
+   }
+  ],
   "studio": "Telltale Games",
   "year": "2012"
  },
@@ -19149,6 +20546,13 @@
   "year": "2014"
  },
  "ps3__xcom-enemy-unknown": {
+  "dlc": [
+   {
+    "name": "XCOM: Enemy Within",
+    "note": "Rozsáhlá expanze přidává lidskou organizaci EXALT, která proti XCOM vede sabotáže, a zdroj Meld pro kybernetické a genetické úpravy vojáků. K tomu přibývají těžcí obrnění roboti MEC. Mnoho hráčů ji bere jako výchozí způsob, jak Enemy Unknown hrát.",
+    "year": "2013"
+   }
+  ],
   "studio": "Firaxis Games",
   "year": "2012"
  },
@@ -19173,6 +20577,18 @@
   "year": "2021"
  },
  "ps4__alien-isolation": {
+  "dlc": [
+   {
+    "name": "Crew Expendable",
+    "note": "Hrajete za Ripleyovou, Dallase a Parkera a znovu procházíte pasáž z filmového Vetřelce, kdy posádka loví vetřelce na Nostromu. Mise trvá zhruba půl hodiny a drží se filmové předlohy, ale s herními nástroji hry. Dobře ukazuje, jak věrně tým vystihl vzhled lodi z roku 1979",
+    "year": "2014"
+   },
+   {
+    "name": "Last Survivor",
+    "note": "Vrací hráče k závěru původního filmu, kdy Ripleyová sama prochází Nostromem a míří k záchranné raketě. Má podobnou stavbu jako hlavní hra, ale jde o kratší a vymezený úsek bez zbraní. Slouží jako pocta původnímu filmu z roku 1979 a vizuálně z něj čerpá velmi věrně",
+    "year": "2014"
+   }
+  ],
   "studio": "Creative Assembly",
   "year": "2014"
  },
@@ -19225,6 +20641,13 @@
   "year": "2023"
  },
  "ps4__bloodborne": {
+  "dlc": [
+   {
+    "name": "The Old Hunters",
+    "note": "Rozšíření vás zavede do Hunter's Nightmare, rozšířené podoby Yharnamu, a po cestě narazíte na nové zbraně, kostýmy a výrazně obtížnější bosse, například Ludwiga a Orphan of Kos. Obtížností převyšuje základní hru a mezi hráči platí za vrchol celé hry.",
+    "year": "2015"
+   }
+  ],
   "studio": "FromSoftware",
   "year": "2015"
  },
@@ -19329,6 +20752,23 @@
   "year": "2019"
  },
  "ps4__dead-cells": {
+  "dlc": [
+   {
+    "name": "Rise of the Giant",
+    "note": "Přidává nové lokace, především prostředí s obřím bossem, a další zbraně a mutace. Rozšíření zvyšuje obtížnost oproti základní hře a nutí hráče přehodnotit sestavy. Patří k prvním velkým aktualizacím hry po vydání a bývá zmiňováno jako zlomový krok vývoje.",
+    "year": "2019"
+   },
+   {
+    "name": "The Bad Seed",
+    "note": "Dva nové biomy, Dilapidated Arboretum a Morass of the Banished, s botanickou tematikou a novými nepřáteli. Rozšíření nabízí větší prostor k průzkumu a tajné cesty. Patří k obsahu, který se při novém postupu hrou často vybírá.",
+    "year": "2020"
+   },
+   {
+    "name": "Return to Castlevania",
+    "note": "Crossover se serií Castlevania, kde hráč prochází hradem Draculy a hraje za Richtera Belmonta a Alucarda. Přidává nové zbraně, nepřátele a bosse z původní série a mění vzhled částí hry. Je to jedno z nejvýraznějších propojení, jaké se v žánru roguelike objevilo.",
+    "year": "2023"
+   }
+  ],
   "studio": "Motion Twin",
   "year": "2018"
  },
@@ -19361,6 +20801,13 @@
   "year": "2020"
  },
  "ps4__devil-may-cry-5": {
+  "dlc": [
+   {
+    "name": "Playable Character: Vergil",
+    "note": "Vergil se stává hratelnou postavou v hlavní kampani a v režimu Bloody Palace, s vlastním stylem boje založeným na meči Yamato, rukavicích Beowulf a čepeli Force Edge. Oproti Dantemu a Nerovi hraje čistě na rychlost a rozestup a v kombech se hodně spoléhá na kontrolu prostoru.",
+    "year": "2020"
+   }
+  ],
   "studio": "Capcom",
   "year": "2019"
  },
@@ -19681,6 +21128,18 @@
   "year": "2015"
  },
  "ps4__kingdom-come-deliverance": {
+  "dlc": [
+   {
+    "name": "From the Ashes",
+    "note": "Hráč obnovuje vypálenou vesnici Pribyslavice: staví hospodu, pole, kovárnu a další budovy a stará se o obyvatele a zdroje. Vedle hlavního děje je to ekonomická hra s vlastními úkoly a odměnami, která zpestřuje jinak čistě dobrodružný průběh.",
+    "year": "2018"
+   },
+   {
+    "name": "A Woman's Lot",
+    "note": "Samostatný příběh Theresy, mladé ženy, která po napadení vesnice musí zvládnout vlastní cestu. Hraje se v něm za jinou postavu než Jindru, s odlišnými schopnostmi i úkoly. Ukazuje středověký svět z pohledu někoho, komu zbraně nejsou vlastní.",
+    "year": "2019"
+   }
+  ],
   "studio": "Warhorse Studios",
   "year": "2018"
  },
@@ -19729,6 +21188,13 @@
   "year": "2014"
  },
  "ps4__lost-judgment": {
+  "dlc": [
+   {
+    "name": "The Kaito Files Story Expansion",
+    "note": "Příběhové rozšíření, v němž hlavní roli místo Yagamiho přebírá jeho kolega Masaharu Kaito. Rozvíjí vedlejší linku a hráč v něm řeší vlastní případ, který odpovídá na otázky otevřené v základní hře. Je to vhodný doplněk pro ty, kdo chtějí poznat Kaita blíž.",
+    "year": "2022"
+   }
+  ],
   "studio": "Ryu Ga Gotoku Studio",
   "year": "2021"
  },
@@ -19749,6 +21215,13 @@
   "year": "2016"
  },
  "ps4__marvel-s-spider-man": {
+  "dlc": [
+   {
+    "name": "The City That Never Sleeps",
+    "note": "Trojice epizod The Heist, Turf Wars a Silver Lining, v nichž Peter řeší vztah s Black Cat, válku gangů a Hammerheada. Přináší nové obleky a úkoly a rozvíjí příběh, který se na konci základní hry otevírá. Silver Lining uzavírá linku Hammerheada a kampaň zakončuje.",
+    "year": "2018"
+   }
+  ],
   "studio": "Insomniac Games",
   "year": "2018"
  },
@@ -19761,6 +21234,13 @@
   "year": "2017"
  },
  "ps4__messenger": {
+  "dlc": [
+   {
+    "name": "Picnic Panic",
+    "note": "Samostatný příběhový přídavek z roku 2019, který posílá hrdinu do nové tropické oblasti s vlastními úrovněmi a bossem. Hraje se stejně jako základ, tedy jako metroidvanie s přepínáním mezi 8bitovým a 16bitovým stylem, jen v jiném prostředí a s novou hudbou.",
+    "year": "2019"
+   }
+  ],
   "studio": "Sabotage Studio",
   "year": "2018"
  },
@@ -19789,6 +21269,13 @@
   "year": "2014"
  },
  "ps4__metro-exodus": {
+  "dlc": [
+   {
+    "name": "Sam's Story",
+    "note": "Samostatná epizoda s hlavní postavou Samem, americkým mariňákem, který se ocitá ve Vladivostoku a jeho okolí. Trvá kolem pěti hodin a míchá plížení s přestřelkami. Oproti základní hře je lineárnější a víc zaměřená na osobní příběh než na putování vlakem Aurora.",
+    "year": "2020"
+   }
+  ],
   "studio": "4A Games",
   "year": "2019"
  },
@@ -19985,6 +21472,13 @@
   "year": "2016"
  },
  "ps4__resident-evil-village": {
+  "dlc": [
+   {
+    "name": "Winters’ Expansion",
+    "note": "Balíček obsahuje kampaň Shadows of Rose za Ethanovu dceru Rose, která hledá způsob, jak se zbavit své nadpřirozené schopnosti, a zabere zhruba tři až čtyři hodiny. Do základní hry přidává i pohled z třetí osoby a v režimu Mercenaries další postavy a vybavení.",
+    "year": "2022"
+   }
+  ],
   "studio": "Capcom",
   "year": "2021"
  },
@@ -20053,6 +21547,13 @@
   "year": "2015"
  },
  "ps4__sonic-mania": {
+  "dlc": [
+   {
+    "name": "Encore DLC",
+    "note": "Přidává režim Encore s novým schématem postav, kde Mighty, Ray a Knuckles mají vlastní schopnosti a hráč přepíná mezi nimi. Do hry přibývá přepracovaná mapa Green Hill a bonusové fáze, takže jde o druhý průchod hrou s jiným rytmem a více možnostmi.",
+    "year": "2018"
+   }
+  ],
   "studio": "Christian Whitehead, Headcannon, PagodaWest Games",
   "year": "2017"
  },
@@ -20229,6 +21730,18 @@
   "year": "2017"
  },
  "ps4__witcher-3-wild-hunt": {
+  "dlc": [
+   {
+    "name": "Hearts of Stone",
+    "note": "Zhruba desetihodinový příběh o Olgierdu von Everecovi a záhadném Gauntu O'Dimm, který Geralta zatáhne do dluhu, jejž nejde jen tak splatit. Je temnější a osobnější než hlavní zápletka a obsahuje jedny z nejlépe hodnocených vedlejších úkolů celé hry.",
+    "year": "2015"
+   },
+   {
+    "name": "Blood and Wine",
+    "note": "Geralt se vydává do vinařské země Toussaint, kde řeší sérii vražd a prožívá závěr svého příběhu. Přináší rozsáhlou novou oblast na několik desítek hodin, nové mutageny a panství Corvo Bianco, které si hráč vlastní. Mnozí ho považují za nejlepší část celé hry.",
+    "year": "2016"
+   }
+  ],
   "studio": "CD Projekt Red",
   "year": "2015"
  },
@@ -20405,6 +21918,13 @@
   "year": "2022"
  },
  "ps5__cuphead": {
+  "dlc": [
+   {
+    "name": "The Delicious Last Course",
+    "note": "Nový ostrov Inkwell Isle Four s dalšími bossy, novými zbraněmi a vylepšeními. Hlavní novinkou je Ms. Chalice, která je hratelná jako samostatná postava s dvojitým skokem a úhybem. Uzavírá hru po několikaleté pauze a vyšlo na všech platformách společně s konzolovou verzí.",
+    "year": "2022"
+   }
+  ],
   "studio": "Studio MDHR",
   "year": "2022"
  },
@@ -20461,6 +21981,13 @@
   "year": "2021"
  },
  "ps5__diablo-iv": {
+  "dlc": [
+   {
+    "name": "Vessel of Hatred",
+    "note": "První velká expanze navazuje na příběh po porážce Lilith a vede do džungle Nahantu, kde se hrdinové honí za Mephistem. Přináší novou třídu Spiritborn, kampaň na zhruba deset hodin, žoldáky a runová slova, takže mění i sestavování postav v pozdní hře.",
+    "year": "2024"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "2023"
  },
@@ -20469,6 +21996,18 @@
   "year": "2020"
  },
  "ps5__doom-eternal": {
+  "dlc": [
+   {
+    "name": "The Ancient Gods - Part One",
+    "note": "První polovina rozšíření The Ancient Gods navazuje na konec základní hry kampaní o třech úrovních, které zavádějí Slayera do nebeského města Urdak a do nepřátelských pevností. Obtížnost je znatelně vyšší a boje vyžadují promyšlenější střídání zbraní než v základní kampani.",
+    "year": "2020"
+   },
+   {
+    "name": "The Ancient Gods - Part Two",
+    "note": "Druhá polovina rozšíření uzavírá příběh Slayera tažením proti Dark Lordovi, který stojí za vším, co se v Doom Eternal děje. Kampaň jde po Part One a přidává nové úrovně i nepřátele. Jako závěr celé série trvá několik hodin a je nejtěžší částí hry.",
+    "year": "2021"
+   }
+  ],
   "studio": "id Software",
   "year": "2021"
  },
@@ -20501,6 +22040,13 @@
   "year": "2024"
  },
  "ps5__elden-ring": {
+  "dlc": [
+   {
+    "name": "Shadow of the Erdtree",
+    "note": "Rozsáhlá expanze zasazená do Land of Shadow, kam se hráč dostane skrze Miquellin kokon, s vlastními bossy, dungeony a oblastmi srovnatelnými s velkou částí základní hry. Zavádí systém Scadutree Fragments, který postavu zesiluje jen v nové zemi. Řadí se mezi nejlépe hodnocená DLC a je obtížnější než základní hra.",
+    "year": "2024"
+   }
+  ],
   "studio": "FromSoftware",
   "year": "2022"
  },
@@ -20777,6 +22323,13 @@
   "year": "2024"
  },
  "ps5__persona-3-reload": {
+  "dlc": [
+   {
+    "name": "Expansion Pass – Episode Aigis: The Answer",
+    "note": "Epilog navazující na konec hlavního příběhu, v němž hráč převezme roli Aigis a vydává se do dungeonu Abyss of Time. Hraje se zhruba deset až patnáct hodin, v družině je i Metis. Na rozdíl od základní hry nemá školní kalendář a je lineárnější a temnější.",
+    "year": "2024"
+   }
+  ],
   "studio": "Atlus",
   "year": "2024"
  },
@@ -20825,6 +22378,13 @@
   "year": "2023"
  },
  "ps5__resident-evil-4": {
+  "dlc": [
+   {
+    "name": "Separate Ways",
+    "note": "Vedlejší kampaň za Adu Wong, která se odehrává souběžně s hlavním příběhem a ukazuje, co dělala mimo Leonův dohled. Zabere zhruba pět hodin, přidává nové lokace a souboje s bossy a Adě dává hák, jímž se přitahuje k nepřátelům i římsám. Je výrazně delší než stejnojmenný bonus z původní hry.",
+    "year": "2023"
+   }
+  ],
   "studio": "Capcom",
   "year": "2023"
  },
@@ -20997,6 +22557,33 @@
   "year": "2024"
  },
  "ps5__vampire-survivors": {
+  "dlc": [
+   {
+    "name": "Legacy of the Moonspell",
+    "note": "První velké rozšíření přidává stage Mt. Moonspell s novými postavami, zbraněmi a vlastním tajemstvím k odemčení. Oproti základní hře je stage rozlehlejší a nabízí víc skrytých předmětů, takže se vyplatí zkoumat mapu a ne jen přežívat.",
+    "year": "2022"
+   },
+   {
+    "name": "Tides of the Foscari",
+    "note": "Druhé větší rozšíření se odehrává na Lake Foscari a vrací do hry rodinu Foscari. Nabízí novou stage, další postavy a zbraně i vlastní sadu odemykatelných tajemství. Rozšiřuje hru o vodní prostředí, které mění styl pohybu po mapě.",
+    "year": "2023"
+   },
+   {
+    "name": "Emergency Meeting",
+    "note": "Crossover s hrou Among Us, který do Vampire Survivors přináší postavy z posádky lodi, novou stage a sadu předmětů s tématem sabotáže. Je to odlehčená odbočka od gotického tónu základní hry a patří k nejznámějším spolupracím tohoto titulu.",
+    "year": "2023"
+   },
+   {
+    "name": "Operation Guns",
+    "note": "Crossover s Controu, v němž se hráč ujme Billa a Lance a bojuje s alienskými vlnami ve stylu klasické střílečky. Mění tempo hry, protože místo kouzel nabízí střelné zbraně, například Spread Gun, a nové stage navržené v duchu Contry.",
+    "year": "2024"
+   },
+   {
+    "name": "Ode to Castlevania",
+    "note": "Poklona sérii Castlevania s postavami jako Simon Belmont a Alucard a stage inspirovanou hradem Drákuly. Vrací do hry gotickou atmosféru, ze které Vampire Survivors vyšel, a obsahuje hudbu i předměty z klasických dílů série.",
+    "year": "2024"
+   }
+  ],
   "studio": "poncle",
   "year": "2024"
  },
@@ -22701,6 +24288,13 @@
   "year": "2025"
  },
  "switch-2__cyberpunk-2077-ultimate-edition": {
+  "dlc": [
+   {
+    "name": "Phantom Liberty",
+    "note": "Špionážní thriller zasazený do Dogtownu, uzavřené čtvrti Night City, kde V pomáhá agentu Solomonu Reedovi (Idris Elba) zachránit prezidentku USA. Přidává zhruba patnáct hodin příběhu s větvením podle rozhodnutí. Ve verzi Ultimate Edition pro Switch 2 je součástí balení.",
+    "year": "2023"
+   }
+  ],
   "studio": "CD Projekt Red",
   "year": "2025"
  },
@@ -22937,6 +24531,13 @@
   "year": "2022"
  },
  "switch__cuphead": {
+  "dlc": [
+   {
+    "name": "The Delicious Last Course",
+    "note": "Nový ostrov Inkwell Isle Four a Ms. Chalice jako hratelná postava s vlastní sadou schopností, kterou si hráč může vyzkoušet už v základních soubojích. Rozšíření přidává řadu nových bossů a úrovní a navazuje na obtížnost původní hry. Hráči i kritici ho často řadí k nejlepším částem Cupheadu.",
+    "year": "2022"
+   }
+  ],
   "studio": "StudioMDHR",
   "year": "2019"
  },
@@ -22997,6 +24598,18 @@
   "year": "2016"
  },
  "switch__doom-eternal": {
+  "dlc": [
+   {
+    "name": "The Ancient Gods - Part One",
+    "note": "První polovina příběhového rozšíření navazuje na konec základní hry a posílá Doom Slayera do nových prostředí s dalšími typy nepřátel. Boje jsou znatelně těžší než v hlavní kampani a po hráči vyžadují důsledné střídání zbraní, schopností a zdrojů.",
+    "year": "2020"
+   },
+   {
+    "name": "The Ancient Gods - Part Two",
+    "note": "Druhá polovina příběhu uzavírá dějovou linii celé hry a končí soubojem s Dark Lordem. Část je zaměřená na náročné arény a na dohrání konfliktu mezi Slayerem a Sentinely, takže slouží jako skutečný závěr kampaně.",
+    "year": "2021"
+   }
+  ],
   "studio": "id Software / Panic Button",
   "year": "2020"
  },
@@ -23025,6 +24638,18 @@
   "year": "2024"
  },
  "switch__elder-scrolls-v-skyrim": {
+  "dlc": [
+   {
+    "name": "Dawnguard",
+    "note": "Přináší konflikt mezi lovci upírů z řádu Dawnguard a upírským klanem Volkihar s možností stát se upírem nebo vlkodlakem. Součástí je Soul Cairn a nová kuše. Switch verze Skyrimu ho obsahuje od začátku, takže ho není třeba kupovat zvlášť.",
+    "year": "2012"
+   },
+   {
+    "name": "Dragonborn",
+    "note": "Vrací se na ostrov Solstheim známý z Morrowindu, kde se Dovahkiin střetává s prvním Dragonbornem Miraakem. Přibývají nové křiky, ovládání draků a dračí brnění. Jde o jedno z nejlépe hodnocených rozšíření celé série a vychází i ve Switch edici.",
+    "year": "2012"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2017"
  },
@@ -23093,6 +24718,13 @@
   "year": "2023"
  },
  "switch__hollow-knight": {
+  "dlc": [
+   {
+    "name": "Godmaster",
+    "note": "Poslední velká bezplatná aktualizace přidává Godhome, hub s Pantheony, v nichž se bossové řadí za sebou bez možnosti odpočinku. Mění hru v sérii bossfightů s vlastním žebříčkem obtížnosti a zároveň uzavírá příběh Hollow Knighta novým koncem.",
+    "year": "2018"
+   }
+  ],
   "studio": "Team Cherry",
   "year": "2017"
  },
@@ -23153,6 +24785,18 @@
   "year": "2018"
  },
  "switch__legend-of-zelda-breath-of-wild": {
+  "dlc": [
+   {
+    "name": "The Master Trials",
+    "note": "První část Expansion Passu přidává Hero's Path, mapu s vlastním záznamem toho, kudy hráč šel, a režim Master Mode s ještě tvrdší obtížností. Doplňuje také Trial of the Sword, sérii bojových zkoušek, které prověří, zda hráč zvládne boje bez doplňků.",
+    "year": "2017"
+   },
+   {
+    "name": "The Champions' Ballad",
+    "note": "Rozsáhlé rozšíření, které přináší čtyři nová svatyně a nový dungeon, kde hráč znovu prochází příběhem čtyř šampionů. Dává přístup k motorce Master Cycle Zero a z hlediska příběhu jde o nejvýznamnější doplněk k Breath of the Wild.",
+    "year": "2017"
+   }
+  ],
   "studio": "Nintendo EPD",
   "year": "2017"
  },
@@ -23189,6 +24833,13 @@
   "year": "2019"
  },
  "switch__mario-kart-8-deluxe": {
+  "dlc": [
+   {
+    "name": "Booster Course Pass",
+    "note": "Celkem 48 tratí rozdělených do šesti vln po osmi, převzatých z předchozích dílů a mobilní hry Mario Kart Tour. Hra tím oproti základní nabídce 48 tratí přesně zdvojnásobila obsah. Je to ukázka podpory konzolové hry s odstupem pěti let od vydání.",
+    "year": "2022"
+   }
+  ],
   "studio": "Nintendo EPD",
   "year": "2017"
  },
@@ -23213,6 +24864,13 @@
   "year": "2018"
  },
  "switch__messenger": {
+  "dlc": [
+   {
+    "name": "Picnic Panic",
+    "note": "Samostatný příběhový přídavek z roku 2019, který posílá hrdinu do nové tropické oblasti s vlastními úrovněmi a bossem. Hraje se stejně jako základ, tedy jako metroidvanie s přepínáním mezi 8bitovým a 16bitovým stylem, jen v jiném prostředí a s novou hudbou.",
+    "year": "2019"
+   }
+  ],
   "studio": "Sabotage Studio",
   "year": "2018"
  },
@@ -23285,6 +24943,28 @@
   "year": "2019"
  },
  "switch__overcooked-2": {
+  "dlc": [
+   {
+    "name": "Night of the Hangry Horde",
+    "note": "Přidává kampaň, ve které se kuchaři brání vlnám hladových zombie, a nové recepty i mapy s upraveným tempem hry. Oproti základu, kde jde hlavně o rozdělování práce v kuchyni, tu přibývá i obrana prostoru před nepřáteli.",
+    "year": "2019"
+   },
+   {
+    "name": "Carnival of Chaos",
+    "note": "Karnevalové prostředí s kuchyněmi ve stánku a na pojízdných platformách, kde se mapa mění za běhu a část vybavení se při hře posouvá. Hodí se pro hráče, kteří už dobře znají základ a chtějí tvrdší koordinaci ve dvou až čtyřech lidech.",
+    "year": "2019"
+   },
+   {
+    "name": "Campfire Cook Off",
+    "note": "Kempování a vaření v lese, kde se mapy mění pod rukama kuchařů a ohně musí stále hořet. Rozšíření přidává nové kuchaře, postavy a úrovně, jejichž obtížnost je nastavena tak, aby ji zvládali hlavně zkušenější hráči.",
+    "year": "2019"
+   },
+   {
+    "name": "Surf 'n' Turf",
+    "note": "Námořní rozšíření z roku 2018 s úrovněmi na lodích a plážích, kde se podlaha při vlnění pohybuje a kuchyně se s ní posouvá. Bylo to první placené DLC k Overcooked! 2 a mění základní koordinaci tím, že omezuje, kde si lze stoupnout.",
+    "year": "2018"
+   }
+  ],
   "studio": "Ghost Town Games",
   "year": "2018"
  },
@@ -23341,6 +25021,18 @@
   "year": "2022"
  },
  "switch__pokemon-sword-and-shield": {
+  "dlc": [
+   {
+    "name": "The Isle of Armor",
+    "note": "První ze dvou rozšíření posílá hráče na ostrov s dojo, kde trénuje Mustard. Přidává novou oblast, Kubfu a jeho vývoj a návrat Pokémonů, kteří v základní hře nebyli. Hraje se klidněji než hlavní příběh a vybízí k volnému průzkumu.",
+    "year": "2020"
+   },
+   {
+    "name": "The Crown Tundra",
+    "note": "Zasněžená oblast Crown Tundra otevírá hon na legendární Pokémony včetně Regi, Calyrexe a dalších. Hráči je chytají ve volné krajině nebo v nově přidaných Dynamax Adventures, kde se spojují ve čtyřech. Je to druhé a poslední rozšíření Expansion Passu.",
+    "year": "2020"
+   }
+  ],
   "studio": "Game Freak",
   "year": "2019"
  },
@@ -23405,6 +25097,13 @@
   "year": "2022"
  },
  "switch__sonic-mania": {
+  "dlc": [
+   {
+    "name": "Encore Mode",
+    "note": "Přepracovaná verze kampaně se zamíchanými úrovněmi, novou paletou a čtveřicí hratelných postav včetně Mighty a Ray. Hráči si mezi postavami střídají a při ztrátě života se na řadu dostane další, takže se hraje jinak než v původním Sonic Mania.",
+    "year": "2018"
+   }
+  ],
   "studio": "Christian Whitehead, Headcannon, PagodaWest Games",
   "year": "2017"
  },
@@ -23413,6 +25112,13 @@
   "year": "2023"
  },
  "switch__splatoon-2": {
+  "dlc": [
+   {
+    "name": "Octo Expansion",
+    "note": "Samostatný příběhový režim pod zemí v Deepsea Metro, kde hráč prochází osmdesát zkušebních misí s omezenou výbavou. Je mnohem těžší a hádankovitější než kampaň základní hry a zatím se dodnes uvádí jako nejlepší část celého Splatoonu 2.",
+    "year": "2018"
+   }
+  ],
   "studio": "Nintendo EPD",
   "year": "2017"
  },
@@ -23429,6 +25135,13 @@
   "year": "2017"
  },
  "switch__streets-of-rage-4": {
+  "dlc": [
+   {
+    "name": "Mr. X Nightmare",
+    "note": "Rozšíření přidává tři hratelné postavy, Estel Aguirre, Maxe Thundera a Shivu, a režim Survival, kde se bojuje proti stále silnějším vlnám nepřátel. Zaměřuje se na opakované hraní a skórování, takže se hodí pro ty, kdo základní kampaň už několikrát dohráli.",
+    "year": "2021"
+   }
+  ],
   "studio": "Dotemu / Lizardcube / Guard Crush Games",
   "year": "2020"
  },
@@ -23533,6 +25246,33 @@
   "year": "2018"
  },
  "switch__vampire-survivors": {
+  "dlc": [
+   {
+    "name": "Legacy of the Moonspell",
+    "note": "První placené rozšíření hry, které poncle vydalo krátce po startu. Přidalo novou mapu Mt. Moonspell s vlastní hudbou, další postavy, zbraně a odemykatelné tajemství. Nastavilo vzorec, podle kterého pak vznikala další DLC: nová stage s hromadou nového obsahu na odemykání.",
+    "year": "2022"
+   },
+   {
+    "name": "Tides of the Foscari",
+    "note": "Druhé velké rozšíření zasazené do benátského prostředí, s mapou Lake Foscari, novými postavami a zbraněmi. Oproti základní hře se mapa liší prostředím i tím, jak se na ní odemykají nové předměty a vylepšení. Hráči ho přijali jako solidní doplněk, který prodlužuje dobu, než hra omrzí.",
+    "year": "2023"
+   },
+   {
+    "name": "Emergency Meeting",
+    "note": "Crossover s hrou Among Us, který přivádí do hry členy posádky jako hratelné postavy a mapu inspirovanou lodí Skeld. Má odlehčenější humorný tón a odkazuje na paranoiu z originálu, ale hratelnost zůstává stejná jako v základní hře. Patří k nejznámějším spolupracím, které studio poncle uzavřelo.",
+    "year": "2023"
+   },
+   {
+    "name": "Operation Guns",
+    "note": "Crossover se sérií Contra od Konami, v němž se střílí z perspektivy shora v hratelné mapě s Billem Rizerem a Lancem Beanem. Přidává postavy a zbraně z Contry a odkazy na ni, takže se hra přibližuje klasické run-and-gun střílečce. Navazuje na úspěch předchozích spoluprací s Konami.",
+    "year": "2024"
+   },
+   {
+    "name": "Ode to Castlevania",
+    "note": "Crossover se sérií Castlevania, který přináší postavy ze série, nové zbraně a mapu v hradním prostředí s hudebními odkazy na klasické díly. Spojuje základní smyčku hry se stylem, který ji původně inspiroval. Kdo hru znal jen jako parodii na Castlevanii, tady dostane přímý odkaz.",
+    "year": "2024"
+   }
+  ],
   "studio": "poncle",
   "year": "2022"
  },
@@ -23561,6 +25301,13 @@
   "year": "2018"
  },
  "switch__xenoblade-chronicles-2": {
+  "dlc": [
+   {
+    "name": "Torna – The Golden Country",
+    "note": "Předehra k hlavnímu příběhu, která se odehrává o pět set let dříve v zemi Torna a sleduje Lorase a Addama. Boj je přepracovaný a rychlejší než v základní hře. Trvá kolem třiceti hodin a obsahuje vlastní rozvoj základen, takže má rozsah plnohodnotné hry.",
+    "year": "2018"
+   }
+  ],
   "studio": "Monolith Soft",
   "year": "2017"
  },
@@ -24364,6 +26111,18 @@
   "year": "2015"
  },
  "wii-u__legend-of-zelda-breath-of-wild": {
+  "dlc": [
+   {
+    "name": "The Master Trials",
+    "note": "První část Expansion Passu přidává Hero's Path, mapu s vlastním záznamem toho, kudy hráč šel, a režim Master Mode s ještě tvrdší obtížností. Doplňuje také Trial of the Sword, sérii bojových zkoušek, které prověří, zda hráč zvládne boje bez doplňků.",
+    "year": "2017"
+   },
+   {
+    "name": "The Champions' Ballad",
+    "note": "Rozsáhlé rozšíření, které přináší čtyři nová svatyně a nový dungeon, kde hráč znovu prochází příběhem čtyř šampionů. Dává přístup k motorce Master Cycle Zero a z hlediska příběhu jde o nejvýznamnější doplněk k Breath of the Wild.",
+    "year": "2017"
+   }
+  ],
   "studio": "Nintendo EPD",
   "year": "2017"
  },
@@ -24392,6 +26151,18 @@
   "year": "2012"
  },
  "wii-u__mario-kart-8": {
+  "dlc": [
+   {
+    "name": "The Legend of Zelda x Mario Kart 8",
+    "note": "První balíček přidává osm tratí v Zeldově a Mariově prostředí a trojici postav, mezi nimiž je Link. Přibývají také nové vozy včetně Mercedes-Benz GLA. Jde o nejznámější DLC v sérii, protože poprvé v Mario Kartu hrajete za hrdinu ze hry jiné série.",
+    "year": "2014"
+   },
+   {
+    "name": "Animal Crossing x Mario Kart 8",
+    "note": "Druhý balíček přidává osm tratí, mezi nimiž jsou Animal Crossing, Baby Park a Big Blue. Do hry vstupují Isabelle a Villager z Animal Crossing a také Dry Bowser. Krátce předtím vyšel zdarma i režim 200cc, ale zde jde o novou trasu a vozidla jako Pack 1.",
+    "year": "2015"
+   }
+  ],
   "studio": "Nintendo EAD",
   "year": "2014"
  },
@@ -24500,6 +26271,23 @@
   "year": "2014"
  },
  "wii-u__shovel-knight": {
+  "dlc": [
+   {
+    "name": "Plague of Shadows",
+    "note": "Samostatná kampaň za alchymistu Plague Knighta, který prochází stejnými úrovněmi, ale s úplně jiným pohybem: místo lopaty hází bomby a odpalem se vymrští do výšky. Přináší vlastní příběh o hledání elixíru a upravený soubor bossů. Hráči ji často chválí jako dokonale zvládnutou variaci na základní hru.",
+    "year": "2015"
+   },
+   {
+    "name": "Specter of Torment",
+    "note": "Předehra k základní hře o Specter Knightovi, který shání členy Order of No Quarter. Hraje se s kosou, která umožňuje šplhat po zdech a odrážet se od nepřátel, takže úrovně jsou přepracované a rychlejší. Kampaň trvá kolem pěti hodin a řadí se k nejlépe hodnoceným částem série.",
+    "year": "2017"
+   },
+   {
+    "name": "King of Cards",
+    "note": "Kampaň za King Knighta, kterého cesta za korunou vede přes nové světy a hrací kartu Joustus, kartovou minihru s vlastní desetihodinovou kampaní. Zbraně a pohyb vycházejí z jeho výpadů ramenem. Pro vyprávění je největší a nejobsáhlejší z trojice rozšíření.",
+    "year": "2019"
+   }
+  ],
   "studio": "Yacht Club Games",
   "year": "2014"
  },
@@ -25474,6 +27262,13 @@
   "year": "2008"
  },
  "xbox-360__battlefield-bad-company-2": {
+  "dlc": [
+   {
+    "name": "Vietnam",
+    "note": "Samostatná multiplayerová expanze, která přesouvá souboje do války ve Vietnamu v roce 1968. Nabízí nové mapy v džungli a vesnicích, dobové zbraně jako M16 a AK-47 i upravená vozidla a vrtulníky. Oproti základní hře je tempo pomalejší a prostředí hustší, zato zůstává stejná ničitelnost.",
+    "year": "2010"
+   }
+  ],
   "studio": "DICE",
   "year": "2010"
  },
@@ -25630,6 +27425,23 @@
   "year": "2011"
  },
  "xbox-360__dark-souls-ii": {
+  "dlc": [
+   {
+    "name": "Crown of the Sunken King",
+    "note": "První ze tří koruny odvádí hráče do zatopených ruin Shulva a hlubin Sanctum City, kde stojí drak Sinh. Obsahuje silné nepřátele i nové vybavení, takže se hodí až pro pokročilou postavu. Atmosféra je záměrně odlišná od hlavní hry: místo hradů jde o písek a zlatou mrtvou civilizaci.",
+    "year": "2014"
+   },
+   {
+    "name": "Crown of the Old Iron King",
+    "note": "Druhá koruna vede do Brume Tower, hořící pevnosti s lávou, kde hráče čekají Fume Knight a Blue Smelter Demon. Z trojice je nejtěžší a od hráče žádá dobrou práci s úhyby i vybavením. Fume Knight patří mezi bossy, které komunita dodnes uvádí jako nejnáročnější v celé hře",
+    "year": "2014"
+   },
+   {
+    "name": "Crown of the Ivory King",
+    "note": "Třetí koruna se odehrává v zamrzlé Frozen Eleum Loyce, kde hráč prochází zasněženým královstvím plným nepřátel a hlavních bossů. Je mezi trojicí nejkratší a nejméně populární, ale rozšiřuje i příběh o zničeném království Eleum Loyce a jeho králi. Uzavírá celou trojici",
+    "year": "2014"
+   }
+  ],
   "studio": "FromSoftware",
   "year": "2014"
  },
@@ -25710,6 +27522,18 @@
   "year": "2011"
  },
  "xbox-360__dishonored": {
+  "dlc": [
+   {
+    "name": "The Knife of Dunwall",
+    "note": "Hrajete za nájemného vraha Dauda, který zabil císařovnu, a několik hodin se snažíte zjistit, jak svůj čin odčinit. Příběh běží souběžně s hlavní hrou a ukazuje Dunwall očima postavy, která v ní byla nepřítelem. Hráč opět volí mezi nenápadným a násilným postupem.",
+    "year": "2013"
+   },
+   {
+    "name": "The Brigmore Witches",
+    "note": "Druhá část příběhu Dauda se odehrává v sídle Brigmore Manor a míří proti kultu čarodějek, které vede Delilah. Doplněk uzavírá dvojdílný příběh o Daudovi, přidává Billie Lurk jako postavu a konec mění podle toho, kolik chaosu hráč způsobil.",
+    "year": "2013"
+   }
+  ],
   "studio": "Arkane Studios",
   "year": "2012"
  },
@@ -25742,10 +27566,39 @@
   "year": "2010"
  },
  "xbox-360__elder-scrolls-iv-oblivion": {
+  "dlc": [
+   {
+    "name": "Shivering Isles",
+    "note": "Velká expanze, která vede do Sheogorathovy říše Shivering Isles, rozdělené na zdánlivě veselou Mania a ponurou Dementia. Přináší samostatnou hlavní linii na zhruba třicet hodin, nové bytosti a zbraně i zcela odlišnou, bizarní atmosféru. Patří k nejlépe hodnoceným dodatkům v celé sérii.",
+    "year": "2007"
+   },
+   {
+    "name": "Knights of the Nine",
+    "note": "Kratší příběhová linie o obnově zapomněleného řádu křižáků, která se točí kolem sbírání částí posvátné zbroje Divine Crusader. Zabere řádově několik hodin a je vážnější a přímočařejší než zbytek hry. Později se stala součástí vydání Game of the Year.",
+    "year": "2006"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2006"
  },
  "xbox-360__elder-scrolls-v-skyrim": {
+  "dlc": [
+   {
+    "name": "Dawnguard",
+    "note": "Příběh o válce mezi upíry rodu Volkihar a lovci z řádu Dawnguard, kde se hráč postaví na jednu ze stran. Přináší oblast Soul Cairn, kuši a proměnu v upířího lorda s vlastním stromem schopností, celkem na zhruba deset hodin. Na vydání se potýkal s chybami, ale volba strany zůstává oblíbená.",
+    "year": "2012"
+   },
+   {
+    "name": "Hearthfire",
+    "note": "Malý přídavek o stavění domovů: na pozemcích u Falkreathu, Dawnstaru a Morthalu si hráč postaví dům podle vlastního plánu. Dále umožňuje adoptovat děti a najmout správce. Kampaň nepřidává žádnou, takže je to spíš doplněk pro ty, kdo se chtějí v Skyrimu usadit.",
+    "year": "2012"
+   },
+   {
+    "name": "Dragonborn",
+    "note": "Výprava na ostrov Solstheim, který znají hráči z datadisku Bloodmoon k Morrowindu, za prvním Dragonbornem jménem Miraak. Nabízí novou kampaň na zhruba patnáct hodin, křik na ovládnutí draků a zbroje z Morrowindu. Často se řadí k nejlepším rozšířením hry.",
+    "year": "2012"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2011"
  },
@@ -25790,6 +27643,28 @@
   "year": "2008"
  },
  "xbox-360__fallout-new-vegas": {
+  "dlc": [
+   {
+    "name": "Dead Money",
+    "note": "Loupež v kasinu Sierra Madre, které zahalil jedovatý mrak a hlídají ho přeživší. Hráč má na krku výbušný obojek a postupuje se třemi společníky. Oproti základní hře je výrazně tvrdší: munice je málo a důraz leží na přežití, takže patří mezi nejnáročnější části.",
+    "year": "2010"
+   },
+   {
+    "name": "Honest Hearts",
+    "note": "Karavana míří do národního parku Zion v Utahu, kde se hráč zaplete do konfliktu kmenů Sorrows a Dead Horses. Hlavní postavou je Joshua Graham, bývalý velitel Legie. Je to klidnější, průzkumná a morálně šedá epizoda s kratší hrací dobou než ostatní expanze.",
+    "year": "2011"
+   },
+   {
+    "name": "Old World Blues",
+    "note": "Kurýr se probudí v zařízení Big MT, kde ho vědci s mozky v nádobách zbavili mozku i části těla. Jde o satirickou, humornou odbočku s bláznivými stroji a vlastními vylepšeními, tónem hodně odlišnou od ostatních. Mnoho hráčů ji řadí k nejlepším expanzím.",
+    "year": "2011"
+   },
+   {
+    "name": "Lonesome Road",
+    "note": "Poslední expanze se vrací k Ulyssovi, který kurýrovi původně doručil Platinový žeton, a vede hráče do zdevastované oblasti Divide. Uzavírá příběh kurýra a ovlivňuje i závěr hlavní hry. Tónem je temná a lineární, s důrazem na souboje.",
+    "year": "2011"
+   }
+  ],
   "studio": "Obsidian Entertainment",
   "year": "2010"
  },
@@ -26458,6 +28333,13 @@
   "year": "2006"
  },
  "xbox-360__walking-dead": {
+  "dlc": [
+   {
+    "name": "400 Days",
+    "note": "Pět krátkých příběhů o pěti různých přeživších, jejichž cesty se protínají u opuštěné benzinové pumpy v Georgii během 400 dnů nákazy. Na rozdíl od hlavní série tu není jeden hrdina a celé to zabere zhruba dvě hodiny. Některá rozhodnutí se přenášejí do druhé sezóny.",
+    "year": "2013"
+   }
+  ],
   "studio": "Telltale Games",
   "year": "2012"
  },
@@ -26550,6 +28432,28 @@
   "year": "2023"
  },
  "xbox-one__borderlands-3": {
+  "dlc": [
+   {
+    "name": "Moxxi's Heist of the Handsome Jackpot",
+    "note": "Loupež ve vesmírném kasinu Handsome Jackpot, kterou plánuje Moxxi a její parta. Rozšíření staví na humoru a postavách z dřívějších dílů a přidává novou lokaci s vlastními bossy a legendární kořistí. Patří k lépe přijatým příběhovým doplňkům třetího dílu.",
+    "year": "2020"
+   },
+   {
+    "name": "Guns, Love, and Tentacles",
+    "note": "Svatba Wainwrighta a Hammerlocka na planetě Xylourgos, do které zasáhne kult uctívající chapadlovitá božstva. Je to parodie na lovecraftovský horor s novými lokacemi, bossy i zbraněmi. Tónem je lehčí než hlavní příběh a jde spíš o komedii než o drama.",
+    "year": "2020"
+   },
+   {
+    "name": "Bounty of Blood: A Fistful of Redemption",
+    "note": "Western na planetě Gehenna s prašnými městečky, bandity a lovem odměn. Přináší vlastní krátkou kampaň, novou lokaci a sadu zbraní ve stylu Divokého západu. Oproti ostatním doplňkům klade víc důrazu na atmosféru než na vtipy.",
+    "year": "2020"
+   },
+   {
+    "name": "Psycho Krieg and the Fantastic Fustercluck",
+    "note": "Kampaň se odehrává přímo v hlavě psychopata Kriega a hráč v ní prochází jeho vzpomínkami a halucinacemi. Má vlastní prostředí, bossy a kořist a je temnější i podivnější než zbytek hry. Uzavírá sérii příběhových rozšíření třetího dílu.",
+    "year": "2020"
+   }
+  ],
   "studio": "Gearbox Software",
   "year": "2019"
  },
@@ -26634,6 +28538,13 @@
   "year": "2018"
  },
  "xbox-one__cuphead": {
+  "dlc": [
+   {
+    "name": "The Delicious Last Course",
+    "note": "Přidává nový ostrov Inkwell Isle Four a hratelnou Ms. Chalice s vlastním dvojskokem a odrazem. Do hry přibyla nová kapitola s šesti bossy a novými zbraněmi, přičemž obtížnost drží laťku základní hry a rozšiřuje ji o vlastní příběh s uzavřeným koncem.",
+    "year": "2022"
+   }
+  ],
   "studio": "Studio MDHR",
   "year": "2017"
  },
@@ -26650,6 +28561,33 @@
   "year": "2017"
  },
  "xbox-one__dead-cells": {
+  "dlc": [
+   {
+    "name": "Rise of the Giant",
+    "note": "První velké rozšíření Dead Cells z roku 2019 přidává nové oblasti, bosse jménem Giant, desítky zbraní a mutací a novou cestu ke konci hry. Oproti základu klade větší důraz na přesné ovládání a rychlý postup, takže míří spíš na hráče, kteří už základní hru dokončili.",
+    "year": "2019"
+   },
+   {
+    "name": "The Bad Seed",
+    "note": "Rozšíření vede do oblastí Morass of the Banished a Dilapidated Arboretum a končí soubojem s bossem Mama Tick. Prostředí je organické a zarostlé, k tomu přibývají nové zbraně, nepřátelé a mutace, takže se obsah základní hry zpestřuje hlavně v pozdějších bězích.",
+    "year": "2020"
+   },
+   {
+    "name": "Fatal Falls",
+    "note": "Přidává oblasti Undying Shores a Fractured Shrines, nové nepřátele a zbraně a nové cesty, které se napojují na stávající postup hrou. Nejde o novou příběhovou zápletku, spíš o změnu tempa běhů, takže ho ocení hlavně hráči, kteří hru opakují.",
+    "year": "2021"
+   },
+   {
+    "name": "The Queen and the Sea",
+    "note": "Poslední velké příběhové rozšíření vede do oblastí s majákem a podmořským prostředím a končí soubojem s Královnou. Přináší nový konec a zároveň uzavírá vývojovou linii Dead Cells, takže se v komunitě bere jako závěr celého příběhu hry.",
+    "year": "2022"
+   },
+   {
+    "name": "Return to Castlevania",
+    "note": "Crossover se sérií Castlevania s hratelným Richterem Belmontem, novými oblastmi inspirovanými Draculovým hradem a zbraněmi známými ze série. Vývojáři ho vydali jako poctu staré klasice a je to jedno z nejvýrazněji přijatých DLC k Dead Cells.",
+    "year": "2023"
+   }
+  ],
   "studio": "Motion Twin",
   "year": "2018"
  },
@@ -26678,6 +28616,13 @@
   "year": "2020"
  },
  "xbox-one__devil-may-cry-5": {
+  "dlc": [
+   {
+    "name": "Playable Character: Vergil",
+    "note": "Vergil se stává hratelnou postavou v hlavní kampani a v režimu Bloody Palace, s vlastním stylem boje založeným na meči Yamato, rukavicích Beowulf a čepeli Force Edge. Oproti Dantemu a Nerovi hraje čistě na rychlost a rozestup a v kombech se hodně spoléhá na kontrolu prostoru.",
+    "year": "2020"
+   }
+  ],
   "studio": "Capcom",
   "year": "2019"
  },
@@ -26738,6 +28683,13 @@
   "year": "2016"
  },
  "xbox-one__dying-light": {
+  "dlc": [
+   {
+    "name": "The Following",
+    "note": "Rozšíření vyvádí hráče z městského Harranu do venkovské oblasti plné polí a jeskyní, kde se skrývá kult, který zná tajemství léku. Přibývá buggy s vylepšitelnými díly a pomalejší, pro hráče z města netypický styl. Trvá kolem patnácti hodin a nabízí vlastní konec, o kterém se hodně diskutovalo.",
+    "year": "2016"
+   }
+  ],
   "studio": "Techland",
   "year": "2015"
  },
@@ -26750,6 +28702,13 @@
   "year": "2024"
  },
  "xbox-one__elden-ring": {
+  "dlc": [
+   {
+    "name": "Shadow of the Erdtree",
+    "note": "Rozsáhlá expanze zasazená do Land of Shadow, kam se hráč dostane skrze Miquellin kokon, s vlastními bossy, dungeony a oblastmi srovnatelnými s velkou částí základní hry. Zavádí systém Scadutree Fragments, který postavu zesiluje jen v nové zemi. Řadí se mezi nejlépe hodnocená DLC a je obtížnější než základní hra.",
+    "year": "2024"
+   }
+  ],
   "studio": "FromSoftware",
   "year": "2022"
  },
@@ -26814,14 +28773,45 @@
   "year": "2014"
  },
  "xbox-one__forza-horizon-3": {
+  "dlc": [
+   {
+    "name": "Blizzard Mountain",
+    "note": "Zasněžená expanze v horské krajině s ledovými jezery a řadou nových závodů. Kombinuje závodění po sněhu a ledu se silnějšími terénními vozy, takže se řízení liší od slunného Queenslandu základní hry. Vyšla jako první velké rozšíření Forza Horizon 3.",
+    "year": "2016"
+   },
+   {
+    "name": "Hot Wheels",
+    "note": "Fantazijní expanze s plastovými tratěmi plnými smyček a skoků, jimiž se jezdí v miniaturních autech Hot Wheels. Oproti realistickému zbytku hry jde o arkádový režim bez ohledu na fyziku, s vlastní sadou závodů a vozů z licence značky.",
+    "year": "2017"
+   }
+  ],
   "studio": "Playground Games",
   "year": "2016"
  },
  "xbox-one__forza-horizon-4": {
+  "dlc": [
+   {
+    "name": "Fortune Island",
+    "note": "Ostrov Fortune Island přidává nové prostředí s tematickými výzvami a počasím jako bouře a tornáda, které hráči nabízí odlišné tempo než zbytek Británie. Součástí je i pátrání po pokladech a samostatný postup, kterým se rozšiřuje sbírka aut.",
+    "year": "2019"
+   }
+  ],
   "studio": "Playground Games",
   "year": "2018"
  },
  "xbox-one__forza-horizon-5": {
+  "dlc": [
+   {
+    "name": "Hot Wheels",
+    "note": "Expansion zasazená do oranžových tratí Hot Wheels Parku, které se vinou nad mapou Mexika a skrývají smyčky, rampy a úseky bez ohledu na gravitaci. Přidává vlastní sérii závodů, nové vozy a stylizované hračkářské prostředí. Od základní hry se liší hlavně akrobatickým pojetím jízdy místo běžných silničních tratí.",
+    "year": "2022"
+   },
+   {
+    "name": "Rally Adventure",
+    "note": "Rally Adventure přidává novou oblast mapy s šotolinou, bahnem a úzkými horskými cestami, určenou pro terénní závody. Má vlastní kampaň a sadu rallye vozů, která mění nároky na řízení oproti asfaltu základní hry. Hodí se pro hráče, kteří chtějí jízdu blíž simulaci rallye.",
+    "year": "2023"
+   }
+  ],
   "studio": "Playground Games",
   "year": "2021"
  },
@@ -26966,6 +28956,13 @@
   "year": "2014"
  },
  "xbox-one__metro-exodus": {
+  "dlc": [
+   {
+    "name": "Sam's Story",
+    "note": "Samostatný příběh Sama, amerického mariňáka, který se ve Vladivostoku probíjí k vlastnímu cíli, odděleně od Artyomovy cesty. Víc než základní hra tlačí na plížení a přesnou střelbu z dálky a klade větší důraz na lineární vyprávění. Doplňuje postavu, která se v hlavní kampani objevuje jen okrajově.",
+    "year": "2020"
+   }
+  ],
   "studio": "4A Games",
   "year": "2019"
  },
@@ -26974,6 +28971,13 @@
   "year": "2014"
  },
  "xbox-one__middle-earth-shadow-of-mordor": {
+  "dlc": [
+   {
+    "name": "The Bright Lord",
+    "note": "Příběh se odehrává před hlavní hrou a hlavním hrdinou je Celebrimbor, který vede armádu proti Sauronovi. Hráč verbuje orky a bojuje o pevnosti, takže systém nemesis dostává větší vojenskou dimenzi. Hráči, které bavil systém nemesis, jej přijali kladně a bývá řazen k nejlepším rozšířením",
+    "year": "2015"
+   }
+  ],
   "studio": "Monolith Productions",
   "year": "2014"
  },
@@ -27062,6 +29066,13 @@
   "year": "2022"
  },
  "xbox-one__prey": {
+  "dlc": [
+   {
+    "name": "Mooncrash",
+    "note": "Samostatná kampaň z lunárního zařízení Pytheas, ve které se hráč střídá mezi pěti postavami a každý pokus mění rozložení místností. Je to roguelite varianta hlavní hry s vlastními pravidly a velmi dobře hodnocenou strukturou, která se hraje samostatně na rozdíl od původní kampaně.",
+    "year": "2018"
+   }
+  ],
   "studio": "Arkane Studios",
   "year": "2017"
  },
@@ -27138,6 +29149,23 @@
   "year": "2018"
  },
  "xbox-one__shovel-knight": {
+  "dlc": [
+   {
+    "name": "Plague of Shadows",
+    "note": "Samostatná kampaň za alchymistu Plague Knighta, který prochází stejnými úrovněmi, ale s úplně jiným pohybem: místo lopaty hází bomby a odpalem se vymrští do výšky. Přináší vlastní příběh o hledání elixíru a upravený soubor bossů. Hráči ji často chválí jako dokonale zvládnutou variaci na základní hru.",
+    "year": "2015"
+   },
+   {
+    "name": "Specter of Torment",
+    "note": "Předehra k základní hře o Specter Knightovi, který shání členy Order of No Quarter. Hraje se s kosou, která umožňuje šplhat po zdech a odrážet se od nepřátel, takže úrovně jsou přepracované a rychlejší. Kampaň trvá kolem pěti hodin a řadí se k nejlépe hodnoceným částem série.",
+    "year": "2017"
+   },
+   {
+    "name": "King of Cards",
+    "note": "Kampaň za King Knighta, kterého cesta za korunou vede přes nové světy a hrací kartu Joustus, kartovou minihru s vlastní desetihodinovou kampaní. Zbraně a pohyb vycházejí z jeho výpadů ramenem. Pro vyprávění je největší a nejobsáhlejší z trojice rozšíření.",
+    "year": "2019"
+   }
+  ],
   "studio": "Yacht Club Games",
   "year": "2015"
  },
@@ -27146,6 +29174,13 @@
   "year": "2017"
  },
  "xbox-one__sonic-mania": {
+  "dlc": [
+   {
+    "name": "Encore DLC",
+    "note": "Přidává režim Encore s novým schématem postav, kde Mighty, Ray a Knuckles mají vlastní schopnosti a hráč přepíná mezi nimi. Do hry přibývá přepracovaná mapa Green Hill a bonusové fáze, takže jde o druhý průchod hrou s jiným rytmem a více možnostmi.",
+    "year": "2018"
+   }
+  ],
   "studio": "Christian Whitehead / Headcannon / PagodaWest Games",
   "year": "2017"
  },
@@ -27194,6 +29229,13 @@
   "year": "2016"
  },
  "xbox-one__tales-of-arise": {
+  "dlc": [
+   {
+    "name": "Beyond the Dawn",
+    "note": "Epilog hlavní kampaně Tales of Arise, který navazuje na závěr příběhu a trvá zhruba deset hodin. Nabízí nové oblasti, bossy a další postupné rozvíjení vztahů mezi členy družiny. Vyšel po základní hře a hráči ho přijali jako uzavření příběhu, na které se čekalo.",
+    "year": "2023"
+   }
+  ],
   "studio": "Bandai Namco Studios",
   "year": "2021"
  },
@@ -27270,6 +29312,18 @@
   "year": "2017"
  },
  "xbox-one__witcher-3-wild-hunt": {
+  "dlc": [
+   {
+    "name": "Hearts of Stone",
+    "note": "Zhruba desetihodinový příběh o Olgierdu von Everecovi a Geraltově smlouvě s tajemným Gaunterem O'Dimmem. Kromě nových úkolů přináší runové vylepšování výzbroje u mistra run a rozhodnutí, jejichž následky se vracejí až do závěru. Často se uvádí mezi nejlépe vyprávěné části celé hry.",
+    "year": "2015"
+   },
+   {
+    "name": "Blood and Wine",
+    "note": "Nová oblast Toussaint, slunná vinařská země na jihu, s vlastním příběhem na dvacet a více hodin. Geralt tu vyšetřuje vraždy rytířů, loví bestii a získá vinici Corvo Bianco, kterou si může zařídit. Hráči i kritika ji řadí k vrcholům hry a bere se jako důstojná tečka za Geraltovým příběhem.",
+    "year": "2016"
+   }
+  ],
   "studio": "CD Projekt RED",
   "year": "2015"
  },
@@ -27454,6 +29508,13 @@
   "year": "2021"
  },
  "xbox-series__diablo-iv": {
+  "dlc": [
+   {
+    "name": "Vessel of Hatred",
+    "note": "První velká expanze navazuje na příběh po porážce Lilith a vede do džungle Nahantu, kde se hrdinové honí za Mephistem. Přináší novou třídu Spiritborn, kampaň na zhruba deset hodin, žoldáky a runová slova, takže mění i sestavování postav v pozdní hře.",
+    "year": "2024"
+   }
+  ],
   "studio": "Blizzard Entertainment",
   "year": "2023"
  },
@@ -27470,6 +29531,18 @@
   "year": "2023"
  },
  "xbox-series__doom-eternal": {
+  "dlc": [
+   {
+    "name": "The Ancient Gods - Part One",
+    "note": "První polovina příběhového rozšíření navazuje na konec základní hry a posílá Doom Slayera do nových prostředí s dalšími typy nepřátel. Boje jsou znatelně těžší než v hlavní kampani a po hráči vyžadují důsledné střídání zbraní, schopností a zdrojů.",
+    "year": "2020"
+   },
+   {
+    "name": "The Ancient Gods - Part Two",
+    "note": "Druhá polovina příběhu uzavírá dějovou linii celé hry a končí soubojem s Dark Lordem. Část je zaměřená na náročné arény a na dohrání konfliktu mezi Slayerem a Sentinely, takže slouží jako skutečný závěr kampaně.",
+    "year": "2021"
+   }
+  ],
   "studio": "id Software",
   "year": "2020"
  },
@@ -27482,6 +29555,13 @@
   "year": "2024"
  },
  "xbox-series__dredge": {
+  "dlc": [
+   {
+    "name": "The Pale Reach",
+    "note": "Výprava do zamrzlého severu, kde plavbu komplikuje mořský led a nízké teploty. Obsahuje novou oblast s vlastním krátkým příběhem, další druhy ryb a vybavení pro loď. Oproti základní hře je atmosféra chladnější a osamělejší a rybaření se podřizuje přežití.",
+    "year": "2023"
+   }
+  ],
   "studio": "Black Salt Games",
   "year": "2023"
  },
@@ -27506,6 +29586,13 @@
   "year": "2023"
  },
  "xbox-series__elden-ring": {
+  "dlc": [
+   {
+    "name": "Shadow of the Erdtree",
+    "note": "Rozsáhlá expanze zasazená do Land of Shadow, kam se hráč dostane skrze Miquellin kokon, s vlastními bossy, dungeony a oblastmi srovnatelnými s velkou částí základní hry. Zavádí systém Scadutree Fragments, který postavu zesiluje jen v nové zemi. Řadí se mezi nejlépe hodnocená DLC a je obtížnější než základní hra.",
+    "year": "2024"
+   }
+  ],
   "studio": "FromSoftware",
   "year": "2022"
  },
@@ -27538,6 +29625,28 @@
   "year": "2024"
  },
  "xbox-series__fallout-4": {
+  "dlc": [
+   {
+    "name": "Far Harbor",
+    "note": "Rozsáhlá expanze na ostrov Far Harbor u pobřeží Maine, zahalený radioaktivní mlhou, kde se střetávají synthové, osadníci a kult Children of Atom. Nabízí desítky hodin hraní, vlastní frakce a morálně nejednoznačná rozhodnutí s dopadem na závěr. Hráči ji dodnes řadí k nejlepším částem Fallout 4.",
+    "year": "2016"
+   },
+   {
+    "name": "Nuka-World",
+    "note": "Zábavní park Nuka-World ovládají tři nájezdnické gangy a hráč se může stát jejich Overbossem. Dostane možnost hrát za padoucha, dobývat osady a vybírat z nich tribut, což jde proti zbytku hry. Hodnocení bylo smíšené, protože příběh je kratší a méně promyšlený než u Far Harbor.",
+    "year": "2016"
+   },
+   {
+    "name": "Automatron",
+    "note": "Menší příběhové rozšíření s robotickým zlosynem Mechanistem, který posílá do pustiny armádu upravených robotů. Hlavní novinkou je pracovní stůl, na němž lze po částech sestavit vlastního robotického společníka. Kampaň trvá zhruba tři až čtyři hodiny a nejvíc osloví hráče, kteří rádi vylepšují výbavu.",
+    "year": "2016"
+   },
+   {
+    "name": "Vault-Tec Workshop",
+    "note": "Umožňuje postavit vlastní kryt Vault 88 a nakládat s jeho obyvateli podle vlastního uvážení, včetně pokusů ve stylu Vault-Tec. Jde o rozšíření stavění osad, ne o příběhovou kampaň, a vedle krátkého úkolu přidává desítky nových stavebních součástí.",
+    "year": "2016"
+   }
+  ],
   "studio": "Bethesda Game Studios",
   "year": "2023"
  },
@@ -27550,6 +29659,18 @@
   "year": "2021"
  },
  "xbox-series__forza-horizon-5": {
+  "dlc": [
+   {
+    "name": "Hot Wheels",
+    "note": "Expansion zasazená do oranžových tratí Hot Wheels Parku, které se vinou nad mapou Mexika a skrývají smyčky, rampy a úseky bez ohledu na gravitaci. Přidává vlastní sérii závodů, nové vozy a stylizované hračkářské prostředí. Od základní hry se liší hlavně akrobatickým pojetím jízdy místo běžných silničních tratí.",
+    "year": "2022"
+   },
+   {
+    "name": "Rally Adventure",
+    "note": "Rally Adventure přidává novou oblast mapy s šotolinou, bahnem a úzkými horskými cestami, určenou pro terénní závody. Má vlastní kampaň a sadu rallye vozů, která mění nároky na řízení oproti asfaltu základní hry. Hodí se pro hráče, kteří chtějí jízdu blíž simulaci rallye.",
+    "year": "2023"
+   }
+  ],
   "studio": "Playground Games",
   "year": "2021"
  },
@@ -27634,6 +29755,13 @@
   "year": "2023"
  },
  "xbox-series__indiana-jones-and-great-circle": {
+  "dlc": [
+   {
+    "name": "The Order of Giants",
+    "note": "Příběhové DLC zavádí Indyho do Říma, kde jde po stopách kultu spojeného s podzemím pod Vatikánem. Kampaň trvá zhruba tři až čtyři hodiny, nabízí nové lokace včetně katakomb a rozšiřuje hlavní zápletku o dalšího protivníka.",
+    "year": "2025"
+   }
+  ],
   "studio": "MachineGames",
   "year": "2024"
  },
@@ -27758,6 +29886,13 @@
   "year": "2022"
  },
  "xbox-series__persona-3-reload": {
+  "dlc": [
+   {
+    "name": "Expansion Pass – Episode Aigis: The Answer",
+    "note": "Epilog navazující na konec hlavního příběhu, v němž hráč převezme roli Aigis a vydává se do dungeonu Abyss of Time. Hraje se zhruba deset až patnáct hodin, v družině je i Metis. Na rozdíl od základní hry nemá školní kalendář a je lineárnější a temnější.",
+    "year": "2024"
+   }
+  ],
   "studio": "P Studio / Atlus",
   "year": "2024"
  },
@@ -27810,6 +29945,13 @@
   "year": "2022"
  },
  "xbox-series__resident-evil-4": {
+  "dlc": [
+   {
+    "name": "Separate Ways",
+    "note": "Vedlejší kampaň za Adu Wong, která se odehrává souběžně s hlavním příběhem a ukazuje, co dělala mimo Leonův dohled. Zabere zhruba pět hodin, přidává nové lokace a souboje s bossy a Adě dává hák, jímž se přitahuje k nepřátelům i římsám. Je výrazně delší než stejnojmenný bonus z původní hry.",
+    "year": "2023"
+   }
+  ],
   "studio": "Capcom",
   "year": "2023"
  },
@@ -27934,6 +30076,33 @@
   "year": "2021"
  },
  "xbox-series__vampire-survivors": {
+  "dlc": [
+   {
+    "name": "Legacy of the Moonspell",
+    "note": "První placené rozšíření hry, které poncle vydalo krátce po startu. Přidalo novou mapu Mt. Moonspell s vlastní hudbou, další postavy, zbraně a odemykatelné tajemství. Nastavilo vzorec, podle kterého pak vznikala další DLC: nová stage s hromadou nového obsahu na odemykání.",
+    "year": "2022"
+   },
+   {
+    "name": "Tides of the Foscari",
+    "note": "Druhé velké rozšíření zasazené do benátského prostředí, s mapou Lake Foscari, novými postavami a zbraněmi. Oproti základní hře se mapa liší prostředím i tím, jak se na ní odemykají nové předměty a vylepšení. Hráči ho přijali jako solidní doplněk, který prodlužuje dobu, než hra omrzí.",
+    "year": "2023"
+   },
+   {
+    "name": "Emergency Meeting",
+    "note": "Crossover s hrou Among Us, který přivádí do hry členy posádky jako hratelné postavy a mapu inspirovanou lodí Skeld. Má odlehčenější humorný tón a odkazuje na paranoiu z originálu, ale hratelnost zůstává stejná jako v základní hře. Patří k nejznámějším spolupracím, které studio poncle uzavřelo.",
+    "year": "2023"
+   },
+   {
+    "name": "Operation Guns",
+    "note": "Crossover se sérií Contra od Konami, v němž se střílí z perspektivy shora v hratelné mapě s Billem Rizerem a Lancem Beanem. Přidává postavy a zbraně z Contry a odkazy na ni, takže se hra přibližuje klasické run-and-gun střílečce. Navazuje na úspěch předchozích spoluprací s Konami.",
+    "year": "2024"
+   },
+   {
+    "name": "Ode to Castlevania",
+    "note": "Crossover se sérií Castlevania, který přináší postavy ze série, nové zbraně a mapu v hradním prostředí s hudebními odkazy na klasické díly. Spojuje základní smyčku hry se stylem, který ji původně inspiroval. Kdo hru znal jen jako parodii na Castlevanii, tady dostane přímý odkaz.",
+    "year": "2024"
+   }
+  ],
   "studio": "poncle",
   "year": "2022"
  },
