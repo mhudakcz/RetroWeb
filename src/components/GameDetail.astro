@@ -3,6 +3,7 @@ import { localeData, playtimeLabel, mdBlock, mdInline, gameNeighbors, studioLink
 import Lightbox from './Lightbox.astro';
 import SwipeNav from './SwipeNav.astro';
 import ZnackyHry from './ZnackyHry.astro';
+import { gogOdkaz } from '../data/gog';
 import { t, localizePath, DEFAULT_LOCALE } from '../lib/i18n';
 import { zanrNazev } from '../lib/zanry';
 import type { Locale } from '../lib/i18n';
@@ -57,6 +58,7 @@ for (const { g } of seriesPicks) {
 }
 const siblings = [...seenTitle.values()].slice(0, 12);
 const clean = (s: string) => s.replace(/[*_\x60]/g, '');
+const gog = gogOdkaz(game.slug, platform.slug);
 
 
 const FLAG_T: Record<string, string> = {
@@ -166,6 +168,27 @@ const posText = {
       {game.link && <a class="g-btn" href={game.link} target="_blank" rel="noopener noreferrer">{t(locale, 'game.official')}</a>}
       {game.czUrl && <a class="g-btn cz" href={game.czUrl} target="_blank" rel="noopener noreferrer">{t(locale, 'game.czech')}</a>}
     </div>
+  )}
+
+  {gog && (
+    <section class="sehnat">
+      <h2>{t(locale, 'game.kdeKoupit')}</h2>
+      <p class="muted uvod">{t(locale, 'game.kdeKoupitUvod')}</p>
+      <ul class="obchody">
+        <li>
+          <a
+            href={gog.url}
+            class="obchod"
+            target="_blank"
+            rel={gog.partnersky ? 'sponsored nofollow noopener' : 'noopener'}
+          >
+            <span class="jmeno">{gog.obchod}</span>
+            <span class="sip" aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ul>
+      {gog.partnersky && <p class="muted sdeleni">{t(locale, 'game.partnerske')}</p>}
+    </section>
   )}
 
   {(prev || next) && (
@@ -365,6 +388,43 @@ const posText = {
   .els-serieslink:hover { text-decoration: underline; }
   .teaser { font-size: 1.15rem; line-height: 1.55; color: var(--text); border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin-bottom: 22px; }
   .game-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  /* Stejný blok obchodu jako u hardwaru — čtenář už ta tlačítka zná. */
+  .sehnat {
+    margin-top: 36px;
+    padding: 22px 24px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--bg-2);
+  }
+  .sehnat h2 { font-size: 1.2rem; margin-bottom: 8px; }
+  .uvod { font-size: 0.92rem; max-width: 60ch; }
+  .obchody {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 0;
+    list-style: none;
+    padding: 0;
+  }
+  .obchod {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.6em 1.1em;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    font-size: 0.92rem;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .obchod:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .jmeno { font-weight: 600; }
+  .sip { color: var(--muted); }
+  .sdeleni { font-size: 0.84rem; line-height: 1.6; max-width: 62ch; margin-top: 12px; opacity: 0.8; }
+  @media (max-width: 520px) {
+    .obchody { flex-direction: column; }
+    .obchod { justify-content: space-between; }
+  }
   .g-btn { display: inline-flex; align-items: center; gap: 0.5em; padding: 0.7em 1.15em; border-radius: 999px; font-weight: 600; font-size: 0.92rem; color: #fff; background: linear-gradient(135deg, color-mix(in srgb, var(--c1) 70%, #000), color-mix(in srgb, var(--c1) 42%, #000)); border: 1px solid color-mix(in srgb, var(--c1) 60%, var(--border)); transition: transform 0.15s ease, box-shadow 0.15s ease; }
   .g-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px -8px var(--c1); }
   .g-btn.play { background: linear-gradient(135deg, var(--accent), #ff7aa8); border-color: transparent; color: #1a0710; }

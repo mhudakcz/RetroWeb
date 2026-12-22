@@ -379,6 +379,19 @@ const UI: Dict = {
   'game.playOnline': { cs: '▶ Zahrát online v prohlížeči', en: '▶ Play online in browser', de: '▶ Online im Browser spielen', fr: '▶ Jouer en ligne dans le navigateur' },
   'game.czech': { cs: '🇨🇿 Čeština do hry — komunitní překlad', en: '🇨🇿 Czech translation — community patch', de: '🇨🇿 Tschechische Übersetzung — Community-Patch', fr: '🇨🇿 Traduction tchèque — patch communautaire' },
   'game.official': { cs: '🔗 Oficiální stránka — kde hru legálně získat', en: '🔗 Official site — where to get it legally', de: '🔗 Offizielle Seite — wo man es legal bekommt', fr: '🔗 Site officiel — où se le procurer légalement' },
+  'game.kdeKoupit': { cs: 'Kde ji koupit', en: 'Where to buy it', de: 'Wo man es kaufen kann', fr: 'Où l’acheter' },
+  'game.kdeKoupitUvod': {
+    cs: 'Odkaz vede na stránku hry v obchodě GOG.',
+    en: 'The link goes to the game’s page on GOG.',
+    de: 'Der Link führt zur Seite des Spiels bei GOG.',
+    fr: 'Le lien mène à la page du jeu sur GOG.',
+  },
+  'game.partnerske': {
+    cs: 'Odkaz výše je partnerský. Když přes něj hru koupíš, obchod mi pošle malou provizi — ty nezaplatíš nic navíc a na to, co tady o hře píšu, to nemá vliv.',
+    en: 'The link above is an affiliate link. If you buy through it, the shop sends me a small commission — you pay nothing extra, and it does not change what I write about the game.',
+    de: 'Der Link oben ist ein Partnerlink. Kaufst du darüber, erhalte ich eine kleine Provision — für dich kostet es nichts extra, und auf das, was ich über das Spiel schreibe, hat es keinen Einfluss.',
+    fr: 'Le lien ci-dessus est un lien affilié. Si vous achetez par son intermédiaire, la boutique me verse une petite commission — cela ne vous coûte rien de plus et ne change rien à ce que j’écris sur le jeu.',
+  },
   'game.moreFrom': { cs: 'Další z', en: 'More from', de: 'Mehr von', fr: 'Plus de' },
   'game.all': { cs: 'všech', en: 'all', de: 'alle', fr: 'tous' },
 

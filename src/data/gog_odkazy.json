@@ -1,0 +1,2078 @@
+{
+  "pc-9x__1nsane": {
+    "gogSlug": "1nsane",
+    "title": "1nsane"
+  },
+  "pc-9x__688-hunter-killer": {
+    "gogSlug": "688i_hunterkiller",
+    "title": "688(I) Hunter/Killer"
+  },
+  "pc-9x__age-of-wonders": {
+    "gogSlug": "age_of_wonders",
+    "title": "Age of Wonders"
+  },
+  "pc-9x__age-of-wonders-ii-wizard-s-throne": {
+    "gogSlug": "age_of_wonders_2_the_wizards_throne",
+    "title": "Age of Wonders 2: The Wizard's Throne"
+  },
+  "pc-9x__alien-nations": {
+    "gogSlug": "alien_nations",
+    "title": "Alien Nations"
+  },
+  "pc-9x__amerzone-explorer-s-legacy": {
+    "gogSlug": "amerzone_the_explorer_legacy",
+    "title": "Amerzone: The Explorer's Legacy (1999)"
+  },
+  "pc-9x__anachronox": {
+    "gogSlug": "anachronox",
+    "title": "Anachronox"
+  },
+  "pc-9x__anno-1503-d": {
+    "gogSlug": "anno_1503_ad",
+    "title": "Anno 1503 A.D."
+  },
+  "pc-9x__anstoss-3-der-fu-ballmanager": {
+    "gogSlug": "anstoss_3",
+    "title": "ANSTOSS 3: Der Fußballmanager"
+  },
+  "pc-9x__apache-longbow": {
+    "gogSlug": "apache_longbow",
+    "title": "Apache Longbow"
+  },
+  "pc-9x__aquanox": {
+    "gogSlug": "aquanox",
+    "title": "AquaNox"
+  },
+  "pc-9x__aquanox-2-revelation": {
+    "gogSlug": "aquanox_2_revelation",
+    "title": "AquaNox 2: Revelation"
+  },
+  "pc-9x__archimedean-dynasty": {
+    "gogSlug": "archimedean_dynasty",
+    "title": "Archimedean Dynasty"
+  },
+  "pc-9x__atlantis-lost-tales": {
+    "gogSlug": "atlantis_the_lost_tales",
+    "title": "Atlantis: The Lost Tales"
+  },
+  "pc-9x__baldur-s-gate": {
+    "gogSlug": "baldurs_gate_enhanced_edition",
+    "title": "Baldur's Gate: Enhanced Edition"
+  },
+  "pc-9x__battle-realms": {
+    "gogSlug": "battle_realms_winter_of_the_wolf",
+    "title": "Battle Realms + Winter of the Wolf"
+  },
+  "pc-9x__blade-runner": {
+    "gogSlug": "blade_runner",
+    "title": "Blade Runner"
+  },
+  "pc-9x__brany-skeldalu": {
+    "gogSlug": "brany_skeldalu",
+    "title": "Brány Skeldalu"
+  },
+  "pc-9x__caesar-iii": {
+    "gogSlug": "caesar_3",
+    "title": "Caesar 3"
+  },
+  "pc-9x__capitalism-ii": {
+    "gogSlug": "capitalism_2",
+    "title": "Capitalism 2"
+  },
+  "pc-9x__capitalism-plus": {
+    "gogSlug": "capitalism_plus",
+    "title": "Capitalism Plus"
+  },
+  "pc-9x__carmageddon-ii-carpocalypse-now": {
+    "gogSlug": "carmageddon_2_carpocalypse_now",
+    "title": "Carmageddon 2: Carpocalypse Now"
+  },
+  "pc-9x__celtic-kings-rage-of-war": {
+    "gogSlug": "celtic_kings_rage_of_war",
+    "title": "Celtic Kings: Rage of War"
+  },
+  "pc-9x__clive-barker-s-undying": {
+    "gogSlug": "clive_barkers_undying",
+    "title": "Clive Barker's Undying"
+  },
+  "pc-9x__combat-mission-beyond-overlord": {
+    "gogSlug": "combat_mission_beyond_overlord",
+    "title": "Combat Mission: Beyond Overlord"
+  },
+  "pc-9x__conquest-frontier-wars": {
+    "gogSlug": "conquest_frontier_wars",
+    "title": "Conquest: Frontier Wars"
+  },
+  "pc-9x__conquest-of-new-world": {
+    "gogSlug": "conquest_of_the_new_world",
+    "title": "Conquest of the New World"
+  },
+  "pc-9x__crusader-no-regret": {
+    "gogSlug": "crusader_no_regret",
+    "title": "Crusader: No Regret™"
+  },
+  "pc-9x__curse-of-monkey-island": {
+    "gogSlug": "the_curse_of_monkey_island",
+    "title": "The Curse of Monkey Island™"
+  },
+  "pc-9x__daikatana": {
+    "gogSlug": "daikatana",
+    "title": "Daikatana"
+  },
+  "pc-9x__dark-fall-journal": {
+    "gogSlug": "dark_fall_the_journal",
+    "title": "Dark Fall: The Journal"
+  },
+  "pc-9x__dark-reign-future-of-war": {
+    "gogSlug": "dark_reign_expansion",
+    "title": "Dark Reign + Expansion"
+  },
+  "pc-9x__darkstone": {
+    "gogSlug": "darkstone",
+    "title": "Darkstone"
+  },
+  "pc-9x__descent-3": {
+    "gogSlug": "descent_3_expansion",
+    "title": "Descent 3"
+  },
+  "pc-9x__desperados-wanted-dead-or-alive": {
+    "gogSlug": "desperados_wanted_dead_or_alive",
+    "title": "Desperados: Wanted Dead or Alive"
+  },
+  "pc-9x__deus-ex": {
+    "gogSlug": "deus_ex",
+    "title": "Deus Ex™ GOTY Edition"
+  },
+  "pc-9x__diablo": {
+    "gogSlug": "diablo",
+    "title": "Diablo + Hellfire"
+  },
+  "pc-9x__diablo-hellfire": {
+    "gogSlug": "diablo",
+    "title": "Diablo + Hellfire"
+  },
+  "pc-9x__die-by-sword": {
+    "gogSlug": "die_by_the_sword_expansion",
+    "title": "Die By The Sword + Limb From Limb"
+  },
+  "pc-9x__dino-crisis": {
+    "gogSlug": "dino_crisis",
+    "title": "Dino Crisis"
+  },
+  "pc-9x__dino-crisis-2": {
+    "gogSlug": "dino_crisis_2",
+    "title": "Dino Crisis 2"
+  },
+  "pc-9x__disciples-sacred-lands": {
+    "gogSlug": "disciples_sacred_lands_gold",
+    "title": "Disciples: Sacred Lands Gold"
+  },
+  "pc-9x__divine-divinity": {
+    "gogSlug": "divine_divinity",
+    "title": "Divine Divinity"
+  },
+  "pc-9x__dungeon-keeper": {
+    "gogSlug": "dungeon_keeper",
+    "title": "Dungeon Keeper Gold™"
+  },
+  "pc-9x__dungeon-keeper-2": {
+    "gogSlug": "dungeon_keeper_2",
+    "title": "Dungeon Keeper™ 2"
+  },
+  "pc-9x__earthworm-jim-3d": {
+    "gogSlug": "earthworm_jim_3d",
+    "title": "Earthworm Jim 3D"
+  },
+  "pc-9x__elder-scrolls-ii-daggerfall": {
+    "gogSlug": "the_elder_scrolls_chapter_ii_daggerfall",
+    "title": "The Elder Scrolls II: Daggerfall"
+  },
+  "pc-9x__empire-earth": {
+    "gogSlug": "empire_earth_gold_edition",
+    "title": "Empire Earth Gold Edition"
+  },
+  "pc-9x__empires-dawn-of-modern-world": {
+    "gogSlug": "empires_dawn_of_the_modern_world",
+    "title": "Empires: Dawn of the Modern World"
+  },
+  "pc-9x__enemy-engaged-comanche-vs-hokum": {
+    "gogSlug": "comanche_vs_hokum",
+    "title": "Enemy Engaged: Comanche vs Hokum"
+  },
+  "pc-9x__escape-from-monkey-island": {
+    "gogSlug": "escape_from_monkey_island",
+    "title": "Escape from Monkey Island™"
+  },
+  "pc-9x__etherlords": {
+    "gogSlug": "etherlords",
+    "title": "Etherlords"
+  },
+  "pc-9x__europa-universalis": {
+    "gogSlug": "europa_universalis",
+    "title": "Europa Universalis"
+  },
+  "pc-9x__european-air-war": {
+    "gogSlug": "european_air_war",
+    "title": "European Air War"
+  },
+  "pc-9x__evil-islands": {
+    "gogSlug": "evil_islands",
+    "title": "Evil Islands"
+  },
+  "pc-9x__evolva": {
+    "gogSlug": "evolva",
+    "title": "Evolva"
+  },
+  "pc-9x__fallout": {
+    "gogSlug": "fallout",
+    "title": "Fallout"
+  },
+  "pc-9x__fallout-2": {
+    "gogSlug": "fallout_2",
+    "title": "Fallout 2"
+  },
+  "pc-9x__fantasy-general": {
+    "gogSlug": "fantasy_general",
+    "title": "Fantasy General"
+  },
+  "pc-9x__feeble-files": {
+    "gogSlug": "the_feeble_files",
+    "title": "The Feeble Files"
+  },
+  "pc-9x__final-fantasy-vii": {
+    "gogSlug": "final_fantasy_vii",
+    "title": "FINAL FANTASY VII"
+  },
+  "pc-9x__final-fantasy-viii": {
+    "gogSlug": "final_fantasy_viii_remastered",
+    "title": "FINAL FANTASY VIII - REMASTERED"
+  },
+  "pc-9x__final-liberation-warhammer-epic-40-000": {
+    "gogSlug": "final_liberation_warhammer_epic_40000",
+    "title": "Final Liberation: Warhammer Epic 40,000"
+  },
+  "pc-9x__fragile-allegiance": {
+    "gogSlug": "fragile_allegiance",
+    "title": "Fragile Allegiance"
+  },
+  "pc-9x__freedom-force": {
+    "gogSlug": "freedom_force",
+    "title": "Freedom Force"
+  },
+  "pc-9x__freespace-2": {
+    "gogSlug": "freespace_2",
+    "title": "Freespace 2"
+  },
+  "pc-9x__gabriel-knight-3-blood-of-sacred-blood-of-damned": {
+    "gogSlug": "gabriel_knight_3_blood_of_the_sacred_blood_of_the_damned",
+    "title": "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned"
+  },
+  "pc-9x__gangsters-organized-crime": {
+    "gogSlug": "gangsters_organized_crime",
+    "title": "Gangsters: Organized Crime"
+  },
+  "pc-9x__ghost-master": {
+    "gogSlug": "ghost_master",
+    "title": "Ghost Master"
+  },
+  "pc-9x__giants-citizen-kabuto": {
+    "gogSlug": "giants_citizen_kabuto",
+    "title": "Giants: Citizen Kabuto"
+  },
+  "pc-9x__gorky-17": {
+    "gogSlug": "gorky_17",
+    "title": "Gorky 17"
+  },
+  "pc-9x__grim-fandango": {
+    "gogSlug": "grim_fandango_remastered",
+    "title": "Grim Fandango Remastered"
+  },
+  "pc-9x__guild": {
+    "gogSlug": "the_guild_gold_edition",
+    "title": "The Guild Gold Edition"
+  },
+  "pc-9x__hard-truck-2-king-of-road": {
+    "gogSlug": "hard_truck_2_king_of_the_road",
+    "title": "Hard Truck 2: King of the Road"
+  },
+  "pc-9x__harvester": {
+    "gogSlug": "harvester",
+    "title": "Harvester"
+  },
+  "pc-9x__heroes-of-might-and-magic-ii": {
+    "gogSlug": "heroes_of_might_and_magic_2_gold_edition",
+    "title": "Heroes of Might and Magic® 2: Gold"
+  },
+  "pc-9x__heroes-of-might-and-magic-iii": {
+    "gogSlug": "heroes_of_might_and_magic_3_complete_edition",
+    "title": "Heroes of Might and Magic® 3: Complete"
+  },
+  "pc-9x__heroes-of-might-and-magic-iv": {
+    "gogSlug": "heroes_of_might_and_magic_4_complete",
+    "title": "Heroes of Might and Magic® 4: Complete"
+  },
+  "pc-9x__hitman-codename-47": {
+    "gogSlug": "hitman_codename_47",
+    "title": "Hitman: Codename 47"
+  },
+  "pc-9x__i-g-i-2-covert-strike": {
+    "gogSlug": "i_g_i_2_covert_strike",
+    "title": "I.G.I. 2: Covert Strike"
+  },
+  "pc-9x__icewind-dale": {
+    "gogSlug": "icewind_dale_enhanced_edition",
+    "title": "Icewind Dale: Enhanced Edition"
+  },
+  "pc-9x__ignition": {
+    "gogSlug": "ignition",
+    "title": "Ignition"
+  },
+  "pc-9x__imperialism": {
+    "gogSlug": "imperialism",
+    "title": "Imperialism"
+  },
+  "pc-9x__imperialism-ii-age-of-exploration": {
+    "gogSlug": "imperialism_2_the_age_of_exploration",
+    "title": "Imperialism 2: The Age of Exploration"
+  },
+  "pc-9x__imperium-galactica": {
+    "gogSlug": "imperium_galactica",
+    "title": "Imperium Galactica"
+  },
+  "pc-9x__in-cold-blood": {
+    "gogSlug": "in_cold_blood",
+    "title": "In Cold Blood (2000)"
+  },
+  "pc-9x__independence-war": {
+    "gogSlug": "independence_war_deluxe",
+    "title": "Independence War™ Deluxe"
+  },
+  "pc-9x__independence-war-ii-edge-of-chaos": {
+    "gogSlug": "independence_war_2",
+    "title": "Independence War™ II: Edge of Chaos"
+  },
+  "pc-9x__indiana-jones-and-emperor-s-tomb": {
+    "gogSlug": "indiana_jones_and_the_emperors_tomb",
+    "title": "Indiana Jones® and the Emperor's Tomb™"
+  },
+  "pc-9x__indiana-jones-and-infernal-machine": {
+    "gogSlug": "indiana_jones_and_the_infernal_machine",
+    "title": "Indiana Jones® and the Infernal Machine™"
+  },
+  "pc-9x__jagged-alliance-2": {
+    "gogSlug": "jagged_alliance_2",
+    "title": "Jagged Alliance 2"
+  },
+  "pc-9x__journeyman-project-3-legacy-of-time": {
+    "gogSlug": "journeyman_project_3",
+    "title": "The Journeyman Project 3: Legacy of Time"
+  },
+  "pc-9x__kingpin-life-of-crime": {
+    "gogSlug": "kingpin_life_of_crime",
+    "title": "Kingpin: Life of Crime"
+  },
+  "pc-9x__krush-kill-n-destroy-2-krossfire": {
+    "gogSlug": "krush_kill_n_destroy_2_krossfire",
+    "title": "Krush Kill 'N Destroy 2: Krossfire"
+  },
+  "pc-9x__last-express": {
+    "gogSlug": "last_express_the",
+    "title": "The Last Express"
+  },
+  "pc-9x__leisure-suit-larry-love-for-sail": {
+    "gogSlug": "leisure_suit_larry_love_for_sail",
+    "title": "Leisure Suit Larry: Love for Sail!"
+  },
+  "pc-9x__lionheart-legacy-of-crusader": {
+    "gogSlug": "lionheart_legacy_of_the_crusader",
+    "title": "Lionheart: Legacy of the Crusader"
+  },
+  "pc-9x__longest-journey": {
+    "gogSlug": "the_longest_journey",
+    "title": "The Longest Journey"
+  },
+  "pc-9x__lords-of-magic": {
+    "gogSlug": "lords_of_magic_special_eddition",
+    "title": "Lords of Magic: Special Edition"
+  },
+  "pc-9x__m1-tank-platoon-ii": {
+    "gogSlug": "m1_tank_platoon_ii",
+    "title": "M1 Tank Platoon II"
+  },
+  "pc-9x__master-of-orion-iii": {
+    "gogSlug": "master_of_orion_3",
+    "title": "Master of Orion 3"
+  },
+  "pc-9x__mdk": {
+    "gogSlug": "mdk",
+    "title": "MDK"
+  },
+  "pc-9x__mdk-2": {
+    "gogSlug": "mdk_2",
+    "title": "MDK 2"
+  },
+  "pc-9x__messiah": {
+    "gogSlug": "messiah",
+    "title": "Messiah"
+  },
+  "pc-9x__metal-fatigue": {
+    "gogSlug": "metal_fatigue",
+    "title": "Metal Fatigue"
+  },
+  "pc-9x__metal-gear-solid": {
+    "gogSlug": "metal_gear_solid",
+    "title": "METAL GEAR SOLID"
+  },
+  "pc-9x__might-and-magic-ix": {
+    "gogSlug": "might_and_magic_9",
+    "title": "Might and Magic® 9"
+  },
+  "pc-9x__might-and-magic-vii-for-blood-and-honor": {
+    "gogSlug": "might_and_magic_7_for_blood_and_honor",
+    "title": "Might and Magic® 7: For Blood and Honor®"
+  },
+  "pc-9x__might-and-magic-viii-day-of-destroyer": {
+    "gogSlug": "might_and_magic_8_day_of_the_destroyer",
+    "title": "Might and Magic® 8: Day of the Destroyer™"
+  },
+  "pc-9x__missionforce-cyberstorm": {
+    "gogSlug": "missionforce_cyberstorm",
+    "title": "MissionForce: CyberStorm"
+  },
+  "pc-9x__moto-racer": {
+    "gogSlug": "moto_racer",
+    "title": "Moto Racer"
+  },
+  "pc-9x__moto-racer-2": {
+    "gogSlug": "moto_racer_2",
+    "title": "Moto Racer 2"
+  },
+  "pc-9x__myst-iii-exile": {
+    "gogSlug": "myst_3_exile",
+    "title": "Myst III: Exile"
+  },
+  "pc-9x__nox": {
+    "gogSlug": "nox",
+    "title": "Nox™"
+  },
+  "pc-9x__oddworld-abe-s-oddysee": {
+    "gogSlug": "oddworld_abes_oddysee",
+    "title": "Oddworld: Abe's Oddysee"
+  },
+  "pc-9x__omikron-nomad-soul": {
+    "gogSlug": "omikron_the_nomad_soul",
+    "title": "Omikron: The Nomad Soul"
+  },
+  "pc-9x__original-war": {
+    "gogSlug": "original_war",
+    "title": "Original War"
+  },
+  "pc-9x__panzer-elite": {
+    "gogSlug": "panzer_elite_se",
+    "title": "Panzer Elite Special Edition"
+  },
+  "pc-9x__panzer-general-ii": {
+    "gogSlug": "panzer_general_2",
+    "title": "Panzer General 2"
+  },
+  "pc-9x__phantasmagoria-2-puzzle-of-flesh": {
+    "gogSlug": "phantasmagoria_2",
+    "title": "Phantasmagoria 2: A Puzzle of Flesh"
+  },
+  "pc-9x__pharaoh": {
+    "gogSlug": "pharaoh_cleopatra",
+    "title": "Pharaoh + Cleopatra"
+  },
+  "pc-9x__planescape-torment": {
+    "gogSlug": "planescape_torment_enhanced_edition",
+    "title": "Planescape: Torment: Enhanced Edition"
+  },
+  "pc-9x__pod": {
+    "gogSlug": "pod_gold",
+    "title": "POD Gold"
+  },
+  "pc-9x__populous-beginning": {
+    "gogSlug": "populous_the_beginning",
+    "title": "Populous™: The Beginning"
+  },
+  "pc-9x__port-royale": {
+    "gogSlug": "port_royale",
+    "title": "Port Royale"
+  },
+  "pc-9x__postal-2": {
+    "gogSlug": "postal_2",
+    "title": "POSTAL 2"
+  },
+  "pc-9x__praetorians": {
+    "gogSlug": "praetorians",
+    "title": "Praetorians"
+  },
+  "pc-9x__pro-pinball-big-race-usa": {
+    "gogSlug": "pro_pinball_big_race_usa",
+    "title": "Pro Pinball Big Race USA"
+  },
+  "pc-9x__pro-pinball-fantastic-journey": {
+    "gogSlug": "pro_pinball_fantastic_journey",
+    "title": "Pro Pinball Fantastic Journey"
+  },
+  "pc-9x__pro-pinball-timeshock": {
+    "gogSlug": "pro_pinball_timeshock",
+    "title": "Pro Pinball Timeshock"
+  },
+  "pc-9x__project-eden": {
+    "gogSlug": "project_eden",
+    "title": "Project Eden"
+  },
+  "pc-9x__quake": {
+    "gogSlug": "quake_the_offering",
+    "title": "Quake"
+  },
+  "pc-9x__quake-ii": {
+    "gogSlug": "quake_ii_quad_damage",
+    "title": "Quake II"
+  },
+  "pc-9x__quake-iii-arena": {
+    "gogSlug": "quake_iii_arena",
+    "title": "Quake III Arena"
+  },
+  "pc-9x__rage-of-mages": {
+    "gogSlug": "rage_of_mages",
+    "title": "Rage of Mages"
+  },
+  "pc-9x__railroad-tycoon-ii": {
+    "gogSlug": "railroad_tycoon_2",
+    "title": "Railroad Tycoon 2 Platinum"
+  },
+  "pc-9x__rayman-2-great-escape": {
+    "gogSlug": "rayman_2_the_great_escape",
+    "title": "Rayman 2: The Great Escape"
+  },
+  "pc-9x__re-volt": {
+    "gogSlug": "revolt",
+    "title": "Re-Volt"
+  },
+  "pc-9x__realms-of-haunting": {
+    "gogSlug": "realms_of_the_haunting",
+    "title": "Realms of the Haunting"
+  },
+  "pc-9x__return-to-krondor": {
+    "gogSlug": "return_to_krondor",
+    "title": "Return to Krondor"
+  },
+  "pc-9x__revenant": {
+    "gogSlug": "revenant",
+    "title": "Revenant"
+  },
+  "pc-9x__rollercoaster-tycoon": {
+    "gogSlug": "rollercoaster_tycoon_classic",
+    "title": "RollerCoaster Tycoon® Classic"
+  },
+  "pc-9x__rune": {
+    "gogSlug": "rune_classic",
+    "title": "Rune Classic"
+  },
+  "pc-9x__sacrifice": {
+    "gogSlug": "sacrifice",
+    "title": "Sacrifice"
+  },
+  "pc-9x__sanitarium": {
+    "gogSlug": "sanitarium_enhanced",
+    "title": "Sanitarium Enhanced"
+  },
+  "pc-9x__sea-dogs": {
+    "gogSlug": "sea_dogs",
+    "title": "Sea Dogs"
+  },
+  "pc-9x__sensible-world-of-soccer-96-97": {
+    "gogSlug": "sensible_world_of_soccer_9697",
+    "title": "Sensible World of Soccer 96/97"
+  },
+  "pc-9x__serious-sam-first-encounter": {
+    "gogSlug": "serious_sam_the_first_encounter",
+    "title": "Serious Sam: The First Encounter"
+  },
+  "pc-9x__settlers-ii": {
+    "gogSlug": "the_settlers_2_gold_edition",
+    "title": "The Settlers® 2: Gold Edition"
+  },
+  "pc-9x__settlers-iv": {
+    "gogSlug": "the_settlers_4_gold_edition",
+    "title": "The Settlers® 4: Gold Edition"
+  },
+  "pc-9x__seven-kingdoms-ii": {
+    "gogSlug": "seven_kingdoms_2",
+    "title": "Seven Kingdoms 2 HD"
+  },
+  "pc-9x__shogo-mobile-armor-division": {
+    "gogSlug": "shogo_mobile_armor_division",
+    "title": "Shogo: Mobile Armor Division"
+  },
+  "pc-9x__silent-hill-2-director-s-cut": {
+    "gogSlug": "silent_hill_2",
+    "title": "SILENT HILL 2"
+  },
+  "pc-9x__silent-hunter-ii": {
+    "gogSlug": "silent_hunter_2",
+    "title": "Silent Hunter® 2"
+  },
+  "pc-9x__silver": {
+    "gogSlug": "silver",
+    "title": "Silver"
+  },
+  "pc-9x__sin": {
+    "gogSlug": "sin_gold",
+    "title": "SiN Gold"
+  },
+  "pc-9x__soldier-of-fortune": {
+    "gogSlug": "soldier_of_fortune_platinum_edition",
+    "title": "Soldier of Fortune: Platinum Edition"
+  },
+  "pc-9x__soldier-of-fortune-ii-double-helix": {
+    "gogSlug": "soldier_of_fortune_ii_double_helix_gold_edition",
+    "title": "Soldier of Fortune II: Double Helix - Gold Edition"
+  },
+  "pc-9x__star-trek-armada": {
+    "gogSlug": "star_trek_armada",
+    "title": "Star Trek™: Armada"
+  },
+  "pc-9x__star-trek-armada-ii": {
+    "gogSlug": "star_trek_armada_ii",
+    "title": "Star Trek™: Armada II"
+  },
+  "pc-9x__star-trek-starfleet-academy": {
+    "gogSlug": "star_trek_starfleet_academy",
+    "title": "Star Trek™: Starfleet Academy"
+  },
+  "pc-9x__star-trek-starfleet-command": {
+    "gogSlug": "star_trek_starfleet_command_gold_edition",
+    "title": "Star Trek™: Starfleet Command Gold Edition"
+  },
+  "pc-9x__star-trek-voyager-elite-force": {
+    "gogSlug": "star_trek_voyager_elite_force",
+    "title": "Star Trek™: Voyager - Elite Force"
+  },
+  "pc-9x__star-wars-episode-i-racer": {
+    "gogSlug": "star_wars_episode_i_racer",
+    "title": "STAR WARS™ Episode I: Racer"
+  },
+  "pc-9x__star-wars-jedi-knight-dark-forces-ii": {
+    "gogSlug": "star_wars_jedi_knight_dark_forces_ii",
+    "title": "STAR WARS™ Jedi Knight: Dark Forces II"
+  },
+  "pc-9x__star-wars-shadows-of-empire": {
+    "gogSlug": "star_wars_shadows_of_the_empire",
+    "title": "STAR WARS™ Shadows of the Empire™"
+  },
+  "pc-9x__star-wars-x-wing-alliance": {
+    "gogSlug": "star_wars_xwing_alliance",
+    "title": "STAR WARS™: X-Wing Alliance™"
+  },
+  "pc-9x__star-wars-x-wing-vs-tie-fighter": {
+    "gogSlug": "star_wars_xwing_vs_tie_fighter",
+    "title": "STAR WARS™: X-Wing vs. TIE Fighter"
+  },
+  "pc-9x__stargunner": {
+    "gogSlug": "stargunner",
+    "title": "Stargunner"
+  },
+  "pc-9x__startopia": {
+    "gogSlug": "startopia",
+    "title": "Startopia"
+  },
+  "pc-9x__stronghold": {
+    "gogSlug": "stronghold",
+    "title": "Stronghold HD"
+  },
+  "pc-9x__stronghold-crusader": {
+    "gogSlug": "stronghold_crusader",
+    "title": "Stronghold Crusader HD"
+  },
+  "pc-9x__summoner": {
+    "gogSlug": "summoner",
+    "title": "Summoner"
+  },
+  "pc-9x__syberia": {
+    "gogSlug": "syberia",
+    "title": "Syberia"
+  },
+  "pc-9x__temple-of-elemental-evil": {
+    "gogSlug": "the_temple_of_elemental_evil",
+    "title": "The Temple of Elemental Evil"
+  },
+  "pc-9x__terra-nova-strike-force-centauri": {
+    "gogSlug": "terra_nova_strike_force_centauri",
+    "title": "Terra Nova: Strike Force Centauri"
+  },
+  "pc-9x__tex-murphy-overseer": {
+    "gogSlug": "tex_murphy_overseer",
+    "title": "Tex Murphy: Overseer"
+  },
+  "pc-9x__tex-murphy-pandora-directive": {
+    "gogSlug": "tex_murphy_the_pandora_directive",
+    "title": "Tex Murphy: The Pandora Directive"
+  },
+  "pc-9x__theme-hospital": {
+    "gogSlug": "theme_hospital",
+    "title": "Theme Hospital™"
+  },
+  "pc-9x__thief-dark-project": {
+    "gogSlug": "thief_the_dark_project_remastered",
+    "title": "Thief: The Dark Project Remastered"
+  },
+  "pc-9x__thief-ii-metal-age": {
+    "gogSlug": "thief_2_the_metal_age",
+    "title": "Thief™ 2: The Metal Age"
+  },
+  "pc-9x__time-commando": {
+    "gogSlug": "time_commando",
+    "title": "Time Commando"
+  },
+  "pc-9x__tom-clancy-s-rainbow-six": {
+    "gogSlug": "tom_clancys_rainbow_six",
+    "title": "Tom Clancy's Rainbow Six®"
+  },
+  "pc-9x__tomb-raider": {
+    "gogSlug": "tomb_raider_goty",
+    "title": "Tomb Raider GOTY"
+  },
+  "pc-9x__tomb-raider-last-revelation": {
+    "gogSlug": "tomb_raider_the_last_revelation_chronicles",
+    "title": "Tomb Raider: The Last Revelation + Chronicles"
+  },
+  "pc-9x__toonstruck": {
+    "gogSlug": "toonstruck",
+    "title": "Toonstruck"
+  },
+  "pc-9x__transport-tycoon-deluxe": {
+    "gogSlug": "transport_tycoon_deluxe",
+    "title": "Transport Tycoon Deluxe"
+  },
+  "pc-9x__turok-2-seeds-of-evil": {
+    "gogSlug": "turok_2_seeds_of_evil",
+    "title": "Turok 2: Seeds of Evil"
+  },
+  "pc-9x__tzar-burden-of-crown": {
+    "gogSlug": "tzar_the_burden_of_the_crown",
+    "title": "Tzar: The Burden of the Crown"
+  },
+  "pc-9x__ultima-ix-ascension": {
+    "gogSlug": "ultima_9_ascension",
+    "title": "Ultima™ IX: Ascension"
+  },
+  "pc-9x__vampire-masquerade-redemption": {
+    "gogSlug": "vampire_the_masquerade_redemption",
+    "title": "Vampire: The Masquerade - Redemption"
+  },
+  "pc-9x__warhammer-dark-omen": {
+    "gogSlug": "warhammer_dark_omen",
+    "title": "Warhammer: Dark Omen"
+  },
+  "pc-9x__warlords-battlecry-ii": {
+    "gogSlug": "warlords_battlecry_2",
+    "title": "Warlords Battlecry 2"
+  },
+  "pc-9x__warlords-iii-darklords-rising": {
+    "gogSlug": "warlords_iii_darklords_rising",
+    "title": "Warlords III: Darklords Rising"
+  },
+  "pc-9x__wizardry-8": {
+    "gogSlug": "wizardry_8",
+    "title": "Wizardry 8"
+  },
+  "pc-9x__worms-2": {
+    "gogSlug": "worms_2",
+    "title": "Worms 2"
+  },
+  "pc-9x__worms-armageddon": {
+    "gogSlug": "worms_armageddon",
+    "title": "Worms Armageddon"
+  },
+  "pc-9x__worms-world-party": {
+    "gogSlug": "worms_world_party_remastered",
+    "title": "Worms World Party Remastered"
+  },
+  "pc-9x__x-com-apocalypse": {
+    "gogSlug": "xcom_apocalypse",
+    "title": "X-Com: Apocalypse"
+  },
+  "pc-9x__x-com-enforcer": {
+    "gogSlug": "xcom_enforcer",
+    "title": "X-Com: Enforcer"
+  },
+  "pc-9x__x-com-interceptor": {
+    "gogSlug": "xcom_interceptor",
+    "title": "X-Com: Interceptor"
+  },
+  "pc-9x__xiii": {
+    "gogSlug": "xiii",
+    "title": "XIII"
+  },
+  "pc-9x__zeus-master-of-olympus": {
+    "gogSlug": "zeus_poseidon",
+    "title": "Zeus + Poseidon (Acropolis)"
+  },
+  "pc-9x__zork-grand-inquisitor": {
+    "gogSlug": "zork_grand_inquisitor",
+    "title": "Zork: Grand Inquisitor"
+  },
+  "pc-9x__zork-nemesis-forbidden-lands": {
+    "gogSlug": "zork_nemesis_the_forbidden_lands",
+    "title": "Zork Nemesis: The Forbidden Lands"
+  },
+  "pc-dos__albion": {
+    "gogSlug": "albion",
+    "title": "Albion"
+  },
+  "pc-dos__alone-in-dark": {
+    "gogSlug": "alone_in_the_dark",
+    "title": "Alone in the Dark"
+  },
+  "pc-dos__anvil-of-dawn": {
+    "gogSlug": "anvil_of_dawn",
+    "title": "Anvil of Dawn"
+  },
+  "pc-dos__beneath-steel-sky": {
+    "gogSlug": "beneath_a_steel_sky",
+    "title": "Beneath a Steel Sky (1994)"
+  },
+  "pc-dos__bio-menace": {
+    "gogSlug": "bio_menace",
+    "title": "Bio Menace"
+  },
+  "pc-dos__blake-stone-aliens-of-gold": {
+    "gogSlug": "blake_stone_aliens_of_gold",
+    "title": "Blake Stone: Aliens of Gold"
+  },
+  "pc-dos__caesar": {
+    "gogSlug": "caesar",
+    "title": "Caesar"
+  },
+  "pc-dos__cosmo-s-cosmic-adventure": {
+    "gogSlug": "cosmos_cosmic_adventure",
+    "title": "Cosmo's Cosmic Adventure"
+  },
+  "pc-dos__crusader-no-remorse": {
+    "gogSlug": "crusader_no_remorse",
+    "title": "Crusader: No Remorse™"
+  },
+  "pc-dos__crystal-caves": {
+    "gogSlug": "crystal_caves",
+    "title": "Crystal Caves"
+  },
+  "pc-dos__cyclones": {
+    "gogSlug": "cyclones",
+    "title": "CyClones"
+  },
+  "pc-dos__darklands": {
+    "gogSlug": "darklands",
+    "title": "Darklands"
+  },
+  "pc-dos__day-of-tentacle": {
+    "gogSlug": "day_of_the_tentacle_remastered",
+    "title": "Day of the Tentacle Remastered"
+  },
+  "pc-dos__descent": {
+    "gogSlug": "descent",
+    "title": "Descent"
+  },
+  "pc-dos__descent-ii": {
+    "gogSlug": "descent_2",
+    "title": "Descent 2"
+  },
+  "pc-dos__dig": {
+    "gogSlug": "the_dig",
+    "title": "The Dig®"
+  },
+  "pc-dos__doom": {
+    "gogSlug": "doom_doom_ii",
+    "title": "DOOM + DOOM II"
+  },
+  "pc-dos__doom-ii-hell-on-earth": {
+    "gogSlug": "doom_doom_ii",
+    "title": "DOOM + DOOM II"
+  },
+  "pc-dos__dragonsphere": {
+    "gogSlug": "dragonsphere",
+    "title": "Dragonsphere"
+  },
+  "pc-dos__elder-scrolls-adventures-redguard": {
+    "gogSlug": "the_elder_scrolls_adventures_redguard",
+    "title": "The Elder Scrolls Adventures: Redguard"
+  },
+  "pc-dos__elder-scrolls-arena": {
+    "gogSlug": "the_elder_scrolls_arena",
+    "title": "The Elder Scrolls: Arena"
+  },
+  "pc-dos__elder-scrolls-ii-daggerfall": {
+    "gogSlug": "the_elder_scrolls_chapter_ii_daggerfall",
+    "title": "The Elder Scrolls II: Daggerfall"
+  },
+  "pc-dos__elder-scrolls-legend-battlespire": {
+    "gogSlug": "an_elder_scrolls_legend_battlespire",
+    "title": "An Elder Scrolls Legend: Battlespire"
+  },
+  "pc-dos__f-19-stealth-fighter": {
+    "gogSlug": "f19_stealth_fighter",
+    "title": "F-19 Stealth Fighter"
+  },
+  "pc-dos__flight-of-amazon-queen": {
+    "gogSlug": "flight_of_the_amazon_queen",
+    "title": "Flight of the Amazon Queen"
+  },
+  "pc-dos__full-throttle": {
+    "gogSlug": "full_throttle_remastered",
+    "title": "Full Throttle Remastered"
+  },
+  "pc-dos__gabriel-knight-sins-of-fathers": {
+    "gogSlug": "gabriel_knight_sins_of_the_fathers",
+    "title": "Gabriel Knight: Sins of the Fathers"
+  },
+  "pc-dos__heretic": {
+    "gogSlug": "heretic_hexen",
+    "title": "Heretic + Hexen"
+  },
+  "pc-dos__heroes-of-might-and-magic": {
+    "gogSlug": "heroes_of_might_and_magic",
+    "title": "Heroes of Might and Magic®"
+  },
+  "pc-dos__hexen-beyond-heretic": {
+    "gogSlug": "heretic_hexen",
+    "title": "Heretic + Hexen"
+  },
+  "pc-dos__hocus-pocus": {
+    "gogSlug": "hocus_pocus",
+    "title": "Hocus Pocus"
+  },
+  "pc-dos__i-have-no-mouth-and-i-must-scream": {
+    "gogSlug": "i_have_no_mouth_and_i_must_scream",
+    "title": "I Have No Mouth And I Must Scream"
+  },
+  "pc-dos__indiana-jones-and-fate-of-atlantis": {
+    "gogSlug": "indiana_jones_and_the_fate_of_atlantis",
+    "title": "Indiana Jones® and the Fate of Atlantis™"
+  },
+  "pc-dos__jagged-alliance": {
+    "gogSlug": "jagged_alliance",
+    "title": "Jagged Alliance"
+  },
+  "pc-dos__jagged-alliance-deadly-games": {
+    "gogSlug": "jagged_alliance_deadly_games",
+    "title": "Jagged Alliance: Deadly Games"
+  },
+  "pc-dos__journeyman-project-2-buried-in-time": {
+    "gogSlug": "journeyman_project_2",
+    "title": "The Journeyman Project 2: Buried in Time"
+  },
+  "pc-dos__knights-of-sky": {
+    "gogSlug": "knights_of_the_sky",
+    "title": "Knights of the Sky"
+  },
+  "pc-dos__links-challenge-of-golf": {
+    "gogSlug": "links_the_challenge_of_golf",
+    "title": "Links: The Challenge of Golf"
+  },
+  "pc-dos__little-big-adventure": {
+    "gogSlug": "little_big_adventure",
+    "title": "Little Big Adventure"
+  },
+  "pc-dos__loom": {
+    "gogSlug": "loom",
+    "title": "LOOM™"
+  },
+  "pc-dos__lure-of-temptress": {
+    "gogSlug": "lure_of_the_temptress",
+    "title": "Lure of the Temptress (1992)"
+  },
+  "pc-dos__magic-carpet-2-netherworlds": {
+    "gogSlug": "magic_carpet_2_the_netherworlds",
+    "title": "Magic Carpet™ 2: The Netherworlds"
+  },
+  "pc-dos__maniac-mansion": {
+    "gogSlug": "maniac_mansion",
+    "title": "Maniac Mansion"
+  },
+  "pc-dos__master-of-magic": {
+    "gogSlug": "master_of_magic",
+    "title": "Master of Magic"
+  },
+  "pc-dos__master-of-orion": {
+    "gogSlug": "master_of_orion",
+    "title": "Master of Orion"
+  },
+  "pc-dos__monkey-island-2-lechuck-s-revenge": {
+    "gogSlug": "monkey_island_2_special_edition_lechucks_revenge",
+    "title": "Monkey Island™ 2 Special Edition: LeChuck’s Revenge™"
+  },
+  "pc-dos__monster-bash": {
+    "gogSlug": "monster_bash",
+    "title": "Monster Bash"
+  },
+  "pc-dos__normality": {
+    "gogSlug": "normality",
+    "title": "Normality"
+  },
+  "pc-dos__phantasmagoria": {
+    "gogSlug": "phantasmagoria",
+    "title": "Phantasmagoria"
+  },
+  "pc-dos__populous": {
+    "gogSlug": "populous",
+    "title": "Populous™"
+  },
+  "pc-dos__quake": {
+    "gogSlug": "quake_the_offering",
+    "title": "Quake"
+  },
+  "pc-dos__realms-of-arkania-star-trail": {
+    "gogSlug": "realms_of_arkania_star_trail_digital_deluxe_edition",
+    "title": "Realms of Arkania: Star Trail - Digital Deluxe Edition"
+  },
+  "pc-dos__return-to-zork": {
+    "gogSlug": "return_to_zork",
+    "title": "Return to Zork"
+  },
+  "pc-dos__rise-of-triad-dark-war": {
+    "gogSlug": "rise_of_the_triad_dark_war",
+    "title": "Rise of the Triad: Dark War"
+  },
+  "pc-dos__sam-and-max-hit-road": {
+    "gogSlug": "sam_max_hit_the_road",
+    "title": "Sam & Max Hit the Road"
+  },
+  "pc-dos__screamer": {
+    "gogSlug": "screamer",
+    "title": "Screamer"
+  },
+  "pc-dos__secret-of-monkey-island": {
+    "gogSlug": "the_secret_of_monkey_island_special_edition",
+    "title": "The Secret of Monkey Island™: Special Edition"
+  },
+  "pc-dos__septerra-core-legacy-of-creator": {
+    "gogSlug": "septerra_core_legacy_of_the_creator",
+    "title": "Septerra Core: Legacy of the Creator"
+  },
+  "pc-dos__shadow-warrior": {
+    "gogSlug": "shadow_warrior_complete",
+    "title": "Shadow Warrior Classic Complete"
+  },
+  "pc-dos__shivers": {
+    "gogSlug": "shivers",
+    "title": "Shivers"
+  },
+  "pc-dos__sid-meier-s-colonization": {
+    "gogSlug": "sid_meiers_colonization",
+    "title": "Sid Meier's Colonization"
+  },
+  "pc-dos__sid-meier-s-covert-action": {
+    "gogSlug": "sid_meiers_covert_action",
+    "title": "Sid Meier's Covert Action"
+  },
+  "pc-dos__simcity-2000": {
+    "gogSlug": "simcity_2000_special_edition",
+    "title": "SimCity™ 2000 Special Edition"
+  },
+  "pc-dos__star-wars-dark-forces": {
+    "gogSlug": "star_wars_dark_forces_remaster",
+    "title": "STAR WARS™: Dark Forces Remaster"
+  },
+  "pc-dos__star-wars-tie-fighter": {
+    "gogSlug": "star_wars_tie_fighter_special_edition",
+    "title": "STAR WARS™: TIE Fighter Special Edition"
+  },
+  "pc-dos__star-wars-x-wing": {
+    "gogSlug": "star_wars_xwing_special_edition",
+    "title": "STAR WARS™: X-Wing Special Edition"
+  },
+  "pc-dos__stonekeep": {
+    "gogSlug": "stonekeep",
+    "title": "Stonekeep"
+  },
+  "pc-dos__strike-commander": {
+    "gogSlug": "strike_commander",
+    "title": "Strike Commander™"
+  },
+  "pc-dos__system-shock": {
+    "gogSlug": "system_shock",
+    "title": "System Shock"
+  },
+  "pc-dos__teenagent": {
+    "gogSlug": "teenagent",
+    "title": "Teenagent"
+  },
+  "pc-dos__tex-murphy-under-killing-moon": {
+    "gogSlug": "tex_murphy_under_a_killing_moon",
+    "title": "Tex Murphy: Under a Killing Moon"
+  },
+  "pc-dos__theme-park": {
+    "gogSlug": "theme_park",
+    "title": "Theme Park"
+  },
+  "pc-dos__titus-fox-to-marrakech-and-back": {
+    "gogSlug": "titus_the_fox_to_marrakech_and_back",
+    "title": "Titus The Fox: To Marrakech and Back"
+  },
+  "pc-dos__torin-s-passage": {
+    "gogSlug": "torins_passage",
+    "title": "Torin's Passage"
+  },
+  "pc-dos__transport-tycoon": {
+    "gogSlug": "transport_tycoon_deluxe",
+    "title": "Transport Tycoon Deluxe"
+  },
+  "pc-dos__ultima-ii-revenge-of-enchantress": {
+    "gogSlug": "ultima_2",
+    "title": "Ultima™ II: The Revenge of the Enchantress"
+  },
+  "pc-dos__ultima-iii-exodus": {
+    "gogSlug": "ultima_3",
+    "title": "Ultima™ III: Exodus"
+  },
+  "pc-dos__ultima-v-warriors-of-destiny": {
+    "gogSlug": "ultima_v",
+    "title": "Ultima™ V: Warriors of Destiny"
+  },
+  "pc-dos__warhammer-shadow-of-horned-rat": {
+    "gogSlug": "warhammer_shadow_of_the_horned_rat",
+    "title": "Warhammer: Shadow of the Horned Rat"
+  },
+  "pc-dos__wasteland": {
+    "gogSlug": "wasteland_remastered",
+    "title": "Wasteland Remastered"
+  },
+  "pc-dos__wing-commander-academy": {
+    "gogSlug": "wing_commander_academy",
+    "title": "Wing Commander™: Academy"
+  },
+  "pc-dos__wing-commander-armada": {
+    "gogSlug": "wing_commander_armada",
+    "title": "Wing Commander™: Armada"
+  },
+  "pc-dos__wing-commander-privateer": {
+    "gogSlug": "wing_commander_privateer",
+    "title": "Wing Commander™: Privateer"
+  },
+  "pc-dos__wizardry-proving-grounds-of-mad-overlord": {
+    "gogSlug": "wizardry_proving_grounds_of_the_mad_overlord",
+    "title": "Wizardry: Proving Grounds of the Mad Overlord"
+  },
+  "pc-dos__wolfenstein-3d": {
+    "gogSlug": "wolfenstein_3d",
+    "title": "Wolfenstein 3D"
+  },
+  "pc-dos__worlds-of-ultima-savage-empire": {
+    "gogSlug": "worlds_of_ultima_the_savage_empire",
+    "title": "Worlds of Ultima™: The Savage Empire"
+  },
+  "pc-dos__x-com-terror-from-deep": {
+    "gogSlug": "xcom_terror_from_the_deep",
+    "title": "X-COM: Terror from the Deep"
+  },
+  "pc-dos__x-com-ufo-defense": {
+    "gogSlug": "xcom_ufo_defense",
+    "title": "X-Com: UFO Defense"
+  },
+  "pc-dos__zak-mckracken-and-alien-mindbenders": {
+    "gogSlug": "zak_mckracken_and_the_alien_mindbenders",
+    "title": "Zak McKracken and the Alien Mindbenders"
+  },
+  "pc-modern__advent-rising": {
+    "gogSlug": "advent_rising",
+    "title": "Advent Rising"
+  },
+  "pc-modern__age-of-wonders-shadow-magic": {
+    "gogSlug": "age_of_wonders_shadow_magic",
+    "title": "Age of Wonders: Shadow Magic"
+  },
+  "pc-modern__alan-wake": {
+    "gogSlug": "alan_wake",
+    "title": "Alan Wake"
+  },
+  "pc-modern__alien-isolation": {
+    "gogSlug": "alien_isolation",
+    "title": "Alien: Isolation"
+  },
+  "pc-modern__amnesia-dark-descent": {
+    "gogSlug": "amnesia_the_dark_descent",
+    "title": "Amnesia: The Dark Descent"
+  },
+  "pc-modern__arcanum-of-steamworks-and-magick-obscura": {
+    "gogSlug": "arcanum_of_steamworks_and_magick_obscura",
+    "title": "Arcanum: Of Steamworks and Magick Obscura"
+  },
+  "pc-modern__arkanoid-eternal-battle": {
+    "gogSlug": "arkanoid_eternal_battle",
+    "title": "Arkanoid - Eternal Battle"
+  },
+  "pc-modern__arx-fatalis": {
+    "gogSlug": "arx_fatalis",
+    "title": "Arx Fatalis"
+  },
+  "pc-modern__assassin-s-creed": {
+    "gogSlug": "assassins_creed_directors_cut",
+    "title": "Assassin's Creed®: Director's Cut"
+  },
+  "pc-modern__atlantic-fleet": {
+    "gogSlug": "atlantic_fleet",
+    "title": "Atlantic Fleet"
+  },
+  "pc-modern__attentat-1942": {
+    "gogSlug": "attentat_1942",
+    "title": "Attentat 1942"
+  },
+  "pc-modern__baldur-s-gate-3": {
+    "gogSlug": "baldurs_gate_iii",
+    "title": "Baldur's Gate 3"
+  },
+  "pc-modern__bastion": {
+    "gogSlug": "bastion",
+    "title": "Bastion"
+  },
+  "pc-modern__beyond-divinity": {
+    "gogSlug": "beyond_divinity",
+    "title": "Beyond Divinity"
+  },
+  "pc-modern__binding-of-isaac-rebirth": {
+    "gogSlug": "the_binding_of_isaac_rebirth",
+    "title": "The Binding of Isaac: Rebirth"
+  },
+  "pc-modern__bioshock": {
+    "gogSlug": "bioshock_remastered",
+    "title": "BioShock™ Remastered"
+  },
+  "pc-modern__bioshock-2": {
+    "gogSlug": "bioshock_2_remastered",
+    "title": "BioShock™ 2 Remastered"
+  },
+  "pc-modern__bioshock-infinite": {
+    "gogSlug": "bioshock_infinite",
+    "title": "BioShock Infinite Complete Edition"
+  },
+  "pc-modern__black-mirror": {
+    "gogSlug": "black_mirror",
+    "title": "Black Mirror"
+  },
+  "pc-modern__botanicula": {
+    "gogSlug": "botanicula",
+    "title": "Botanicula"
+  },
+  "pc-modern__bureau-xcom-declassified": {
+    "gogSlug": "the_bureau_xcom_declassified",
+    "title": "The Bureau: XCOM® Declassified™"
+  },
+  "pc-modern__chaser": {
+    "gogSlug": "chaser",
+    "title": "Chaser"
+  },
+  "pc-modern__chris-sawyer-s-locomotion": {
+    "gogSlug": "chris_sawyers_locomotion",
+    "title": "Chris Sawyer’s Locomotion"
+  },
+  "pc-modern__chuchel": {
+    "gogSlug": "chuchel",
+    "title": "CHUCHEL"
+  },
+  "pc-modern__cold-fear": {
+    "gogSlug": "cold_fear",
+    "title": "Cold Fear"
+  },
+  "pc-modern__cold-waters": {
+    "gogSlug": "cold_waters",
+    "title": "Cold Waters"
+  },
+  "pc-modern__contra-operation-galuga": {
+    "gogSlug": "contra_operation_galuga",
+    "title": "Contra: Operation Galuga"
+  },
+  "pc-modern__corpse-party-blood-drive": {
+    "gogSlug": "corpse_party_blood_drive",
+    "title": "Corpse Party: Blood Drive"
+  },
+  "pc-modern__creaks": {
+    "gogSlug": "creaks",
+    "title": "Creaks"
+  },
+  "pc-modern__creatures-exodus": {
+    "gogSlug": "creatures_exodus",
+    "title": "Creatures Exodus"
+  },
+  "pc-modern__crusader-kings-ii": {
+    "gogSlug": "crusader_kings_ii",
+    "title": "Crusader Kings II"
+  },
+  "pc-modern__crysis": {
+    "gogSlug": "crysis",
+    "title": "Crysis®"
+  },
+  "pc-modern__cult-of-lamb": {
+    "gogSlug": "cult_of_the_lamb",
+    "title": "Cult of the Lamb"
+  },
+  "pc-modern__cuphead": {
+    "gogSlug": "cuphead",
+    "title": "Cuphead"
+  },
+  "pc-modern__cyberpunk-2077": {
+    "gogSlug": "cyberpunk_2077",
+    "title": "Cyberpunk 2077"
+  },
+  "pc-modern__dangerous-waters": {
+    "gogSlug": "dangerous_waters",
+    "title": "Dangerous Waters"
+  },
+  "pc-modern__darkest-dungeon": {
+    "gogSlug": "darkest_dungeon",
+    "title": "Darkest Dungeon®"
+  },
+  "pc-modern__day-of-tentacle-remastered": {
+    "gogSlug": "day_of_the_tentacle_remastered",
+    "title": "Day of the Tentacle Remastered"
+  },
+  "pc-modern__days-gone": {
+    "gogSlug": "days_gone",
+    "title": "Days Gone"
+  },
+  "pc-modern__dead-cells": {
+    "gogSlug": "dead_cells",
+    "title": "Dead Cells"
+  },
+  "pc-modern__dead-space": {
+    "gogSlug": "dead_space",
+    "title": "Dead Space (2008)"
+  },
+  "pc-modern__deus-ex-human-revolution": {
+    "gogSlug": "deus_ex_human_revolution_directors_cut",
+    "title": "Deus Ex: Human Revolution - Director’s Cut"
+  },
+  "pc-modern__dishonored": {
+    "gogSlug": "dishonored_definitive_edition",
+    "title": "Dishonored - Definitive Edition"
+  },
+  "pc-modern__divine-divinity": {
+    "gogSlug": "divine_divinity",
+    "title": "Divine Divinity"
+  },
+  "pc-modern__divinity-dragon-commander": {
+    "gogSlug": "divinity_dragon_commander",
+    "title": "Divinity: Dragon Commander"
+  },
+  "pc-modern__divinity-original-sin-ii": {
+    "gogSlug": "divinity_original_sin_2",
+    "title": "Divinity: Original Sin 2 - Definitive Edition"
+  },
+  "pc-modern__doom": {
+    "gogSlug": "doom_2016",
+    "title": "DOOM (2016)"
+  },
+  "pc-modern__doom-3": {
+    "gogSlug": "doom_3",
+    "title": "DOOM 3"
+  },
+  "pc-modern__doom-eternal": {
+    "gogSlug": "doom_eternal",
+    "title": "DOOM Eternal"
+  },
+  "pc-modern__dragon-age-origins": {
+    "gogSlug": "dragon_age_origins",
+    "title": "Dragon Age™: Origins - Ultimate Edition"
+  },
+  "pc-modern__dreamfall-longest-journey": {
+    "gogSlug": "dreamfall_the_longest_journey",
+    "title": "Dreamfall: The Longest Journey"
+  },
+  "pc-modern__earth-2160": {
+    "gogSlug": "earth_2160",
+    "title": "Earth 2160"
+  },
+  "pc-modern__elder-scrolls-iii-morrowind": {
+    "gogSlug": "the_elder_scrolls_iii_morrowind_goty_edition",
+    "title": "The Elder Scrolls III: Morrowind GOTY Edition"
+  },
+  "pc-modern__elder-scrolls-iv-oblivion": {
+    "gogSlug": "elder_scrolls_iv_oblivion_game_of_the_year_edition_deluxe_the",
+    "title": "The Elder Scrolls IV: Oblivion - Game of the Year Edition Deluxe"
+  },
+  "pc-modern__elder-scrolls-v-skyrim": {
+    "gogSlug": "the_elder_scrolls_v_skyrim_special_edition",
+    "title": "The Elder Scrolls V: Skyrim Special Edition"
+  },
+  "pc-modern__elder-scrolls-v-skyrim-special-edition": {
+    "gogSlug": "the_elder_scrolls_v_skyrim_special_edition",
+    "title": "The Elder Scrolls V: Skyrim Special Edition"
+  },
+  "pc-modern__empire-earth-ii": {
+    "gogSlug": "empire_earth_2_gold",
+    "title": "Empire Earth 2 Gold Edition"
+  },
+  "pc-modern__etherlords-ii": {
+    "gogSlug": "etherlords_2",
+    "title": "Etherlords 2"
+  },
+  "pc-modern__europa-universalis-ii": {
+    "gogSlug": "europa_universalis_ii",
+    "title": "Europa Universalis II"
+  },
+  "pc-modern__europa-universalis-iii": {
+    "gogSlug": "europa_universalis_iii_complete",
+    "title": "Europa Universalis III Complete"
+  },
+  "pc-modern__europa-universalis-iv": {
+    "gogSlug": "europa_universalis_iv",
+    "title": "Europa Universalis IV"
+  },
+  "pc-modern__europa-universalis-rome": {
+    "gogSlug": "europa_universalis_rome_gold",
+    "title": "Europa Universalis: Rome Gold"
+  },
+  "pc-modern__evil-genius": {
+    "gogSlug": "evil_genius",
+    "title": "Evil Genius"
+  },
+  "pc-modern__f-e-r": {
+    "gogSlug": "fear_platinum",
+    "title": "F.E.A.R. Platinum"
+  },
+  "pc-modern__fallout-3": {
+    "gogSlug": "fallout_3_game_of_the_year_edition",
+    "title": "Fallout 3: Game of the Year Edition"
+  },
+  "pc-modern__fallout-4": {
+    "gogSlug": "fallout_4_game_of_the_year_edition",
+    "title": "Fallout 4: Game of the Year Edition"
+  },
+  "pc-modern__fallout-new-vegas": {
+    "gogSlug": "fallout_new_vegas_ultimate_edition",
+    "title": "Fallout: New Vegas Ultimate Edition"
+  },
+  "pc-modern__far-cry": {
+    "gogSlug": "far_cry",
+    "title": "Far Cry®"
+  },
+  "pc-modern__fate": {
+    "gogSlug": "fate",
+    "title": "FATE"
+  },
+  "pc-modern__flatout": {
+    "gogSlug": "flatout",
+    "title": "FlatOut"
+  },
+  "pc-modern__flower": {
+    "gogSlug": "flower",
+    "title": "Flower"
+  },
+  "pc-modern__forgotten-realms-demon-stone": {
+    "gogSlug": "forgotten_realms_demon_stone",
+    "title": "Forgotten Realms: Demon Stone"
+  },
+  "pc-modern__freedom-force-vs-3rd-reich": {
+    "gogSlug": "freedom_force_vs_the_3rd_reich",
+    "title": "Freedom Force vs. the 3rd Reich"
+  },
+  "pc-modern__frostpunk": {
+    "gogSlug": "frostpunk",
+    "title": "Frostpunk"
+  },
+  "pc-modern__gothic": {
+    "gogSlug": "gothic",
+    "title": "Gothic"
+  },
+  "pc-modern__gothic-ii": {
+    "gogSlug": "gothic_2_gold_edition",
+    "title": "Gothic 2 Gold Edition"
+  },
+  "pc-modern__ground-control-ii-operation-exodus": {
+    "gogSlug": "ground_control_2_operation_exodus",
+    "title": "Ground Control 2: Operation Exodus Special Edition"
+  },
+  "pc-modern__guacamelee": {
+    "gogSlug": "guacamelee_gold_edition",
+    "title": "Guacamelee! Gold Edition"
+  },
+  "pc-modern__gun": {
+    "gogSlug": "gun",
+    "title": "GUN™"
+  },
+  "pc-modern__gwent-witcher-card-game": {
+    "gogSlug": "gwent_the_witcher_card_game",
+    "title": "GWENT: The Witcher Card Game"
+  },
+  "pc-modern__happy-game": {
+    "gogSlug": "happy_game",
+    "title": "Happy Game"
+  },
+  "pc-modern__hearts-of-iron": {
+    "gogSlug": "hearts_of_iron",
+    "title": "Hearts of Iron"
+  },
+  "pc-modern__hearts-of-iron-ii": {
+    "gogSlug": "hearts_of_iron_ii_complete",
+    "title": "Hearts of Iron II: Complete"
+  },
+  "pc-modern__hearts-of-iron-iii": {
+    "gogSlug": "hearts_of_iron_iii",
+    "title": "Hearts of Iron III"
+  },
+  "pc-modern__heritage-of-kings-settlers": {
+    "gogSlug": "heritage_of_kings_the_settlers",
+    "title": "Heritage of Kings: The Settlers™"
+  },
+  "pc-modern__hitman-2-silent-assassin": {
+    "gogSlug": "hitman_2_silent_assassin",
+    "title": "Hitman 2: Silent Assassin"
+  },
+  "pc-modern__hitman-absolution": {
+    "gogSlug": "hitman_absolution",
+    "title": "Hitman: Absolution"
+  },
+  "pc-modern__hitman-blood-money": {
+    "gogSlug": "hitman_blood_money",
+    "title": "Hitman: Blood Money"
+  },
+  "pc-modern__hollow-knight-silksong": {
+    "gogSlug": "hollow_knight_silksong",
+    "title": "Hollow Knight: Silksong"
+  },
+  "pc-modern__homeworld-deserts-of-kharak": {
+    "gogSlug": "homeworld_deserts_of_kharak",
+    "title": "Homeworld: Deserts of Kharak"
+  },
+  "pc-modern__homeworld-remastered-collection": {
+    "gogSlug": "homeworld_remastered_collection",
+    "title": "Homeworld® Remastered Collection"
+  },
+  "pc-modern__horizon-zero-dawn-complete-edition": {
+    "gogSlug": "horizon_zero_dawn_complete_edition",
+    "title": "Horizon Zero Dawn™ Complete Edition"
+  },
+  "pc-modern__hyper-light-drifter": {
+    "gogSlug": "hyper_light_drifter",
+    "title": "Hyper Light Drifter"
+  },
+  "pc-modern__icewind-dale-ii": {
+    "gogSlug": "icewind_dale_2",
+    "title": "Icewind Dale 2 Complete"
+  },
+  "pc-modern__imperial-glory": {
+    "gogSlug": "imperial_glory",
+    "title": "Imperial Glory"
+  },
+  "pc-modern__inscryption": {
+    "gogSlug": "inscryption",
+    "title": "Inscryption"
+  },
+  "pc-modern__jade-empire-special-edition": {
+    "gogSlug": "jade_empire_special_edition",
+    "title": "Jade Empire: Special Edition"
+  },
+  "pc-modern__judge-dredd-dredd-vs-death": {
+    "gogSlug": "judge_dredd_dredd_vs_death",
+    "title": "Judge Dredd: Dredd vs Death"
+  },
+  "pc-modern__just-cause": {
+    "gogSlug": "just_cause",
+    "title": "Just Cause"
+  },
+  "pc-modern__just-cause-2": {
+    "gogSlug": "just_cause_2_complete_edition",
+    "title": "Just Cause 2 - Complete Edition"
+  },
+  "pc-modern__katana-zero": {
+    "gogSlug": "katana_zero",
+    "title": "Katana ZERO"
+  },
+  "pc-modern__kingdom-come-deliverance": {
+    "gogSlug": "kingdom_come_deliverance",
+    "title": "Kingdom Come: Deliverance"
+  },
+  "pc-modern__kingdom-come-deliverance-ii": {
+    "gogSlug": "kingdom_come_deliverance_ii",
+    "title": "Kingdom Come: Deliverance II"
+  },
+  "pc-modern__legend-of-grimrock": {
+    "gogSlug": "legend_of_grimrock",
+    "title": "Legend of Grimrock"
+  },
+  "pc-modern__legend-of-grimrock-ii": {
+    "gogSlug": "legend_of_grimrock_2",
+    "title": "Legend of Grimrock 2"
+  },
+  "pc-modern__legend-of-heroes-trails-of-cold-steel": {
+    "gogSlug": "the_legend_of_heroes_trails_of_cold_steel",
+    "title": "The Legend of Heroes: Trails of Cold Steel"
+  },
+  "pc-modern__legend-of-heroes-trails-of-cold-steel-ii": {
+    "gogSlug": "the_legend_of_heroes_trails_of_cold_steel_ii",
+    "title": "The Legend of Heroes: Trails of Cold Steel II"
+  },
+  "pc-modern__machinarium": {
+    "gogSlug": "machinarium_collectors_edition",
+    "title": "Machinarium Collector's Edition"
+  },
+  "pc-modern__mad-max": {
+    "gogSlug": "mad_max",
+    "title": "Mad Max"
+  },
+  "pc-modern__mafia-ii": {
+    "gogSlug": "mafia_ii_definitive_edition",
+    "title": "Mafia II: Definitive Edition"
+  },
+  "pc-modern__medal-of-honor-pacific-assault": {
+    "gogSlug": "medal_of_honor_pacific_assault",
+    "title": "Medal of Honor™: Pacific Assault"
+  },
+  "pc-modern__metal-slug-tactics": {
+    "gogSlug": "metal_slug_tactics",
+    "title": "Metal Slug Tactics"
+  },
+  "pc-modern__metro-2033": {
+    "gogSlug": "metro_2033",
+    "title": "Metro 2033"
+  },
+  "pc-modern__metro-2033-redux": {
+    "gogSlug": "metro_2033_redux",
+    "title": "METRO 2033 Redux"
+  },
+  "pc-modern__metro-exodus": {
+    "gogSlug": "metro_exodus",
+    "title": "Metro Exodus"
+  },
+  "pc-modern__metro-last-light": {
+    "gogSlug": "metro_last_light_complete_edition",
+    "title": "Metro: Last Light Complete Edition"
+  },
+  "pc-modern__metro-last-light-redux": {
+    "gogSlug": "metro_last_light_redux",
+    "title": "METRO Last Light Redux"
+  },
+  "pc-modern__monster-train": {
+    "gogSlug": "monster_train",
+    "title": "Monster Train"
+  },
+  "pc-modern__mx-vs-atv-unleashed": {
+    "gogSlug": "mx_vs_atv_unleashed",
+    "title": "MX vs. ATV Unleashed"
+  },
+  "pc-modern__neverwinter-nights": {
+    "gogSlug": "neverwinter_nights_enhanced_edition_pack",
+    "title": "Neverwinter Nights: Enhanced Edition"
+  },
+  "pc-modern__neverwinter-nights-2": {
+    "gogSlug": "neverwinter_nights_2_complete",
+    "title": "Neverwinter Nights 2 Complete"
+  },
+  "pc-modern__neverwinter-nights-enhanced-edition": {
+    "gogSlug": "neverwinter_nights_enhanced_edition_pack",
+    "title": "Neverwinter Nights: Enhanced Edition"
+  },
+  "pc-modern__nexus-jupiter-incident": {
+    "gogSlug": "nexus_the_jupiter_incident",
+    "title": "Nexus: The Jupiter Incident"
+  },
+  "pc-modern__no-man-s-sky": {
+    "gogSlug": "no_mans_sky",
+    "title": "No Man's Sky"
+  },
+  "pc-modern__octopath-traveler": {
+    "gogSlug": "octopath_traveler",
+    "title": "OCTOPATH TRAVELER™"
+  },
+  "pc-modern__openttd": {
+    "gogSlug": "openttd",
+    "title": "OpenTTD"
+  },
+  "pc-modern__ori-and-blind-forest": {
+    "gogSlug": "ori_and_the_blind_forest_definitive_edition",
+    "title": "Ori and the Blind Forest: Definitive Edition"
+  },
+  "pc-modern__outlast": {
+    "gogSlug": "outlast",
+    "title": "Outlast"
+  },
+  "pc-modern__papers-please": {
+    "gogSlug": "papers_please",
+    "title": "Papers, Please"
+  },
+  "pc-modern__perimeter": {
+    "gogSlug": "perimeter",
+    "title": "Perimeter"
+  },
+  "pc-modern__pilgrims": {
+    "gogSlug": "pilgrims",
+    "title": "Pilgrims"
+  },
+  "pc-modern__pillars-of-eternity": {
+    "gogSlug": "pillars_of_eternity_definitive_edition",
+    "title": "Pillars of Eternity: Definitive Edition"
+  },
+  "pc-modern__pillars-of-eternity-ii-deadfire": {
+    "gogSlug": "pillars_of_eternity_2_game",
+    "title": "Pillars of Eternity II: Deadfire"
+  },
+  "pc-modern__prince-of-persia": {
+    "gogSlug": "prince_of_persia",
+    "title": "Prince of Persia"
+  },
+  "pc-modern__prince-of-persia-two-thrones": {
+    "gogSlug": "prince_of_persia_the_two_thrones",
+    "title": "Prince of Persia: The Two Thrones"
+  },
+  "pc-modern__quake-4": {
+    "gogSlug": "quake_4",
+    "title": "Quake 4"
+  },
+  "pc-modern__rayman-raving-rabbids": {
+    "gogSlug": "rayman_raving_rabbids",
+    "title": "Rayman Raving Rabbids™"
+  },
+  "pc-modern__return-of-obra-dinn": {
+    "gogSlug": "return_of_the_obra_dinn",
+    "title": "Return of the Obra Dinn"
+  },
+  "pc-modern__return-to-monkey-island": {
+    "gogSlug": "return_to_monkey_island",
+    "title": "Return to Monkey Island"
+  },
+  "pc-modern__return-to-mysterious-island": {
+    "gogSlug": "return_to_mysterious_island",
+    "title": "Return to Mysterious Island"
+  },
+  "pc-modern__rimworld": {
+    "gogSlug": "rimworld",
+    "title": "RimWorld"
+  },
+  "pc-modern__risen": {
+    "gogSlug": "risen",
+    "title": "Risen"
+  },
+  "pc-modern__s-t-l-k-e-r-2-heart-of-chornobyl": {
+    "gogSlug": "stalker_2_heart_of_chornobyl_ultimate_edition",
+    "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Ultimate Edition"
+  },
+  "pc-modern__s-t-l-k-e-r-call-of-pripyat": {
+    "gogSlug": "stalker_call_of_pripyat",
+    "title": "S.T.A.L.K.E.R.: Call of Pripyat"
+  },
+  "pc-modern__s-t-l-k-e-r-clear-sky": {
+    "gogSlug": "stalker_clear_sky",
+    "title": "S.T.A.L.K.E.R.: Clear Sky"
+  },
+  "pc-modern__s-t-l-k-e-r-shadow-of-chernobyl": {
+    "gogSlug": "stalker_shadow_of_chernobyl",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl"
+  },
+  "pc-modern__sacred": {
+    "gogSlug": "sacred_gold",
+    "title": "Sacred Gold"
+  },
+  "pc-modern__saints-row-2": {
+    "gogSlug": "saints_row_2",
+    "title": "Saints Row 2"
+  },
+  "pc-modern__saints-row-gat-out-of-hell": {
+    "gogSlug": "saints_row_gat_out_of_hell",
+    "title": "Saints Row: Gat out of Hell"
+  },
+  "pc-modern__samorost-3": {
+    "gogSlug": "samorost_3",
+    "title": "Samorost 3"
+  },
+  "pc-modern__shadow-of-tomb-raider": {
+    "gogSlug": "shadow_of_the_tomb_raider_definitive_edition",
+    "title": "Shadow of the Tomb Raider: Definitive Edition"
+  },
+  "pc-modern__shadowgrounds": {
+    "gogSlug": "shadowgrounds",
+    "title": "Shadowgrounds"
+  },
+  "pc-modern__short-hike": {
+    "gogSlug": "a_short_hike",
+    "title": "A Short Hike"
+  },
+  "pc-modern__sid-meier-s-civilization-iii": {
+    "gogSlug": "sid_meiers_civilization_iii_complete",
+    "title": "Sid Meier's Civilization® III Complete"
+  },
+  "pc-modern__sid-meier-s-civilization-iv": {
+    "gogSlug": "sid_meiers_civilization_iv_the_complete_edition",
+    "title": "Sid Meier's Civilization IV®: The Complete Edition"
+  },
+  "pc-modern__sid-meier-s-pirates": {
+    "gogSlug": "sid_meiers_pirates",
+    "title": "Sid Meier’s Pirates!"
+  },
+  "pc-modern__simcity-4": {
+    "gogSlug": "simcity_4_deluxe_edition",
+    "title": "SimCity™ 4 Deluxe Edition"
+  },
+  "pc-modern__slay-spire": {
+    "gogSlug": "slay_the_spire",
+    "title": "Slay the Spire"
+  },
+  "pc-modern__sleeping-dogs": {
+    "gogSlug": "sleeping_dogs_definitive_edition",
+    "title": "Sleeping Dogs: Definitive Edition"
+  },
+  "pc-modern__soldiers-heroes-of-world-war-ii": {
+    "gogSlug": "soldiers_heroes_of_world_war_ii",
+    "title": "Soldiers: Heroes of World War II"
+  },
+  "pc-modern__spelunky": {
+    "gogSlug": "spelunky",
+    "title": "Spelunky"
+  },
+  "pc-modern__star-trek-bridge-commander": {
+    "gogSlug": "star_trek_bridge_commander",
+    "title": "Star Trek™: Bridge Commander"
+  },
+  "pc-modern__star-trek-elite-force-ii": {
+    "gogSlug": "star_trek_elite_force_ii",
+    "title": "Star Trek™: Elite Force II"
+  },
+  "pc-modern__star-wars-dark-forces-remaster": {
+    "gogSlug": "star_wars_dark_forces_remaster",
+    "title": "STAR WARS™: Dark Forces Remaster"
+  },
+  "pc-modern__star-wars-jedi-knight-ii-jedi-outcast": {
+    "gogSlug": "star_wars_jedi_knight_ii_jedi_outcast",
+    "title": "Star Wars™: Jedi Knight™ II - Jedi Outcast™"
+  },
+  "pc-modern__star-wars-jedi-knight-jedi-academy": {
+    "gogSlug": "star_wars_jedi_knight_jedi_academy",
+    "title": "Star Wars™: Jedi Knight™ - Jedi Academy™"
+  },
+  "pc-modern__star-wars-knights-of-old-republic": {
+    "gogSlug": "star_wars_knights_of_the_old_republic",
+    "title": "STAR WARS™: Knights of the Old Republic"
+  },
+  "pc-modern__star-wars-knights-of-old-republic-ii-sith-lords": {
+    "gogSlug": "star_wars_knights_of_the_old_republic_ii_the_sith_lords",
+    "title": "STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™"
+  },
+  "pc-modern__star-wars-republic-commando": {
+    "gogSlug": "star_wars_republic_commando",
+    "title": "STAR WARS™ Republic Commando"
+  },
+  "pc-modern__star-wolves": {
+    "gogSlug": "star_wolves",
+    "title": "Star Wolves"
+  },
+  "pc-modern__stardew-valley": {
+    "gogSlug": "stardew_valley",
+    "title": "Stardew Valley"
+  },
+  "pc-modern__stellaris": {
+    "gogSlug": "stellaris",
+    "title": "Stellaris"
+  },
+  "pc-modern__still-life": {
+    "gogSlug": "still_life",
+    "title": "Still Life"
+  },
+  "pc-modern__supreme-commander": {
+    "gogSlug": "supreme_commander_gold_edition",
+    "title": "Supreme Commander Gold Edition"
+  },
+  "pc-modern__svoboda-1945-liberation": {
+    "gogSlug": "svoboda_1945_liberation",
+    "title": "Svoboda 1945: Liberation"
+  },
+  "pc-modern__swat-4": {
+    "gogSlug": "swat_4_gold_edition",
+    "title": "SWAT 4: Gold Edition"
+  },
+  "pc-modern__syberia-ii": {
+    "gogSlug": "syberia_2",
+    "title": "Syberia II"
+  },
+  "pc-modern__terraria": {
+    "gogSlug": "terraria",
+    "title": "Terraria"
+  },
+  "pc-modern__thief": {
+    "gogSlug": "thief_definitive_edition",
+    "title": "THIEF: Definitive Edition"
+  },
+  "pc-modern__thronebreaker-witcher-tales": {
+    "gogSlug": "thronebreaker_the_witcher_tales",
+    "title": "Thronebreaker: The Witcher Tales"
+  },
+  "pc-modern__tom-clancy-s-ghost-recon": {
+    "gogSlug": "tom_clancys_ghost_recon",
+    "title": "Tom Clancy's Ghost Recon®"
+  },
+  "pc-modern__tom-clancy-s-splinter-cell": {
+    "gogSlug": "splinter_cell",
+    "title": "Tom Clancy's Splinter Cell®"
+  },
+  "pc-modern__torment-tides-of-numenera": {
+    "gogSlug": "torment_tides_of_numenera",
+    "title": "Torment: Tides of Numenera"
+  },
+  "pc-modern__total-overdose-gunslinger-s-tale-in-mexico": {
+    "gogSlug": "total_overdose_a_gunslingers_tale_in_mexico",
+    "title": "Total Overdose: A Gunslinger's Tale in Mexico"
+  },
+  "pc-modern__total-war-attila": {
+    "gogSlug": "total_war_attila",
+    "title": "Total War: ATTILA"
+  },
+  "pc-modern__total-war-rome-ii": {
+    "gogSlug": "total_war_rome_ii_ultimate_edition",
+    "title": "Total War: ROME II - Ultimate Edition"
+  },
+  "pc-modern__total-war-three-kingdoms": {
+    "gogSlug": "total_war_three_kingdoms",
+    "title": "Total War: THREE KINGDOMS"
+  },
+  "pc-modern__trine-3-artifacts-of-power": {
+    "gogSlug": "trine_3_the_artifacts_of_power",
+    "title": "Trine 3: The Artifacts of Power"
+  },
+  "pc-modern__trine-5-clockwork-conspiracy": {
+    "gogSlug": "trine_5",
+    "title": "Trine 5: A Clockwork Conspiracy"
+  },
+  "pc-modern__tropico-4": {
+    "gogSlug": "tropico_4",
+    "title": "Tropico 4"
+  },
+  "pc-modern__tropico-6": {
+    "gogSlug": "tropico_6",
+    "title": "Tropico 6"
+  },
+  "pc-modern__tyranny": {
+    "gogSlug": "tyranny_gold_edition",
+    "title": "Tyranny - Gold Edition"
+  },
+  "pc-modern__uboat": {
+    "gogSlug": "uboat",
+    "title": "UBOAT"
+  },
+  "pc-modern__ufo-aftermath": {
+    "gogSlug": "ufo_aftermath",
+    "title": "UFO: Aftermath"
+  },
+  "pc-modern__uncharted-legacy-of-thieves-collection": {
+    "gogSlug": "uncharted_legacy_of_thieves_collection",
+    "title": "UNCHARTED™: Legacy of Thieves Collection"
+  },
+  "pc-modern__undertale": {
+    "gogSlug": "undertale",
+    "title": "Undertale"
+  },
+  "pc-modern__vampire-masquerade-bloodlines": {
+    "gogSlug": "vampire_the_masquerade_bloodlines",
+    "title": "Vampire®: The Masquerade - Bloodlines™"
+  },
+  "pc-modern__vaporum": {
+    "gogSlug": "vaporum",
+    "title": "Vaporum"
+  },
+  "pc-modern__vaporum-lockdown": {
+    "gogSlug": "vaporum_lockdown",
+    "title": "Vaporum: Lockdown"
+  },
+  "pc-modern__walking-dead-new-frontier": {
+    "gogSlug": "walking_dead_a_new_frontier_the",
+    "title": "The Walking Dead: A New Frontier"
+  },
+  "pc-modern__walking-dead-season-two": {
+    "gogSlug": "walking_dead_season_2_the",
+    "title": "The Walking Dead: Season Two"
+  },
+  "pc-modern__warhammer-40-000-dawn-of-war": {
+    "gogSlug": "warhammer_40000_dawn_of_war_definitive_edition",
+    "title": "Warhammer 40,000: Dawn of War - Definitive Edition"
+  },
+  "pc-modern__warhammer-40-000-dawn-of-war-ii": {
+    "gogSlug": "warhammer_40000_dawn_of_war_ii_anniversary_edition",
+    "title": "Warhammer 40,000: Dawn of War II - Anniversary Edition"
+  },
+  "pc-modern__warhammer-40-000-space-marine": {
+    "gogSlug": "warhammer_40000_space_marine",
+    "title": "Warhammer 40,000: Space Marine"
+  },
+  "pc-modern__warlords-battlecry-iii": {
+    "gogSlug": "warlords_battlecry_3",
+    "title": "Warlords Battlecry 3"
+  },
+  "pc-modern__wasteland-2": {
+    "gogSlug": "wasteland_2_directors_cut_digital_deluxe_edition",
+    "title": "Wasteland 2 Director's Cut Digital Deluxe Edition"
+  },
+  "pc-modern__witcher": {
+    "gogSlug": "the_witcher",
+    "title": "The Witcher: Enhanced Edition"
+  },
+  "pc-modern__witcher-2-assassins-of-kings": {
+    "gogSlug": "the_witcher_2",
+    "title": "The Witcher 2: Assassins of Kings Enhanced Edition"
+  },
+  "pc-modern__witcher-3-wild-hunt": {
+    "gogSlug": "the_witcher_3_wild_hunt_game_of_the_year_edition",
+    "title": "The Witcher 3: Wild Hunt — Remastered"
+  },
+  "pc-modern__witcher-adventure-game": {
+    "gogSlug": "witcher_adventure_game",
+    "title": "The Witcher Adventure Game"
+  },
+  "pc-modern__witness": {
+    "gogSlug": "the_witness",
+    "title": "The Witness"
+  },
+  "pc-modern__wolfenstein-ii-new-colossus": {
+    "gogSlug": "wolfenstein_ii_the_new_colossus",
+    "title": "Wolfenstein II: The New Colossus"
+  },
+  "pc-modern__wolfenstein-new-order": {
+    "gogSlug": "wolfenstein_the_new_order",
+    "title": "Wolfenstein: The New Order"
+  },
+  "pc-modern__world-of-goo": {
+    "gogSlug": "world_of_goo",
+    "title": "World of Goo"
+  },
+  "pc-modern__worms-crazy-golf": {
+    "gogSlug": "worms_crazy_golf",
+    "title": "Worms Crazy Golf"
+  },
+  "pc-modern__worms-forts-under-siege": {
+    "gogSlug": "worms_forts_under_siege",
+    "title": "Worms Forts: Under Siege"
+  },
+  "pc-modern__worms-revolution": {
+    "gogSlug": "worms_revolution",
+    "title": "Worms Revolution Gold Edition"
+  },
+  "pc-modern__worms-w-m-d": {
+    "gogSlug": "worms_wmd",
+    "title": "Worms W.M.D"
+  },
+  "pc-modern__wreckfest": {
+    "gogSlug": "wreckfest",
+    "title": "Wreckfest"
+  },
+  "pc-modern__xcom-2": {
+    "gogSlug": "xcom_2",
+    "title": "XCOM® 2"
+  },
+  "pc-modern__xcom-chimera-squad": {
+    "gogSlug": "xcom_chimera_squad",
+    "title": "XCOM®: Chimera Squad"
+  },
+  "pc-modern__yakuza-0": {
+    "gogSlug": "yakuza_0",
+    "title": "Yakuza 0"
+  },
+  "pc-modern__ys-oath-in-felghana": {
+    "gogSlug": "ys_the_oath_in_felghana",
+    "title": "Ys: The Oath in Felghana"
+  },
+  "pc-modern__ys-origin": {
+    "gogSlug": "ys_origin",
+    "title": "Ys Origin"
+  },
+  "pc-modern__ys-vi-ark-of-napishtim": {
+    "gogSlug": "ys_vi_the_ark_of_napishtim",
+    "title": "Ys VI: The Ark of Napishtim"
+  }
+}

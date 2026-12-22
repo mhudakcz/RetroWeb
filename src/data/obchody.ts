@@ -1,3 +1,5 @@
+import { ALIEXPRESS_AFF_SHORT_KEY } from './affiliate';
+
 /**
  * Kde zařízení sehnat — partnerské odkazy.
  *
@@ -8,7 +10,7 @@
  *
  * Partnerská ID jsou zatím prázdná. Dokud jsou, odkazy vedou úplně normálně,
  * jen z nich neplyne provize — čtenář má užitek hned a po registraci se
- * doplní ID na JEDNOM místě tady, nikde jinde se nic měnit nemusí.
+ * doplní ID na JEDNOM místě. AliExpress klíč je v `affiliate.ts`.
  *
  * Odkazy míří na vyhledávání, ne na konkrétní nabídku. U těchhle zařízení se
  * nabídky protáčejí každých pár měsíců a napevno zadaná adresa by za půl roku
@@ -27,11 +29,10 @@ export const PARTNER = {
     com: '',
   },
   /**
-   * AliExpress Portals. Přesný tvar parametru se doplní podle dokumentace
-   * programu, až bude účet schválený — netipuju ho dopředu, protože špatný
-   * parametr se tváří, že funguje, a přitom se provize nikde nezapíše.
+   * AliExpress Portals. Hodnota žije v `ALIEXPRESS_AFF_SHORT_KEY`
+   * (`src/data/affiliate.ts`) — tady se jen čte, ať je klíč na jednom místě.
    */
-  ali: '',
+  ali: ALIEXPRESS_AFF_SHORT_KEY,
 };
 
 export interface OdkazNaObchod {
@@ -73,7 +74,15 @@ function hledanyVyraz(slug: string, name: string): string {
 function aliUrl(vyraz: string): string {
   const s = vyraz.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const zaklad = `https://www.aliexpress.com/w/wholesale-${s}.html`;
-  return PARTNER.ali ? `${zaklad}?aff_trace_key=${encodeURIComponent(PARTNER.ali)}` : zaklad;
+  const klic = PARTNER.ali.trim();
+  if (!klic) return zaklad;
+  // Deep link AliExpress Portals: short key + cílová adresa. I vyhledávací
+  // stránka `/w/wholesale-….html` se sem dá předat jako `dl_target_url`.
+  return (
+    'https://s.click.aliexpress.com/deep_link.htm' +
+    `?aff_short_key=${encodeURIComponent(klic)}` +
+    `&dl_target_url=${encodeURIComponent(zaklad)}`
+  );
 }
 
 /** Amazon má pro každou zemi vlastní web i vlastní partnerský účet. */
