@@ -1,47 +1,41 @@
-# Udrzuje projekt na Supabase probuzeny.
+# Udrzuje projekt RetroGame na Supabase probuzeny.
 #
-# Bezplatny tarif uspi projekt po sedmi dnech necinnosti a po delsim uspani ho
-# smaze. Na webu, kde se tydny nikdo neprihlasi, to znamena, ze prihlasovani
-# jednoho dne prestane fungovat — presne to se stalo v zari 2026, kdy se domena
-# projektu prestala prekladat.
-#
-# Staci jeden dotaz na databazi. Ten se pocita jako aktivita a odpocet se
-# resetuje. Bezi kazde tri dny, aby mel rezervu i kdyz jeden beh selze.
+# Bezplatny tarif uspi projekt zhruba po sedmi dnech bez aktivity. Jeden
+# uspesny dotaz na REST API se pocita jako aktivita a odpocet se resetuje.
+# Bezi automaticky kazde tri dny na vychozi vetvi a da se spustit rucne
+# z zalozky Actions. Publishable klic je verejny (stejny jako ve
+# src/lib/ucet.ts); secret SUPABASE_ANON_KEY ho pripadne prepise.
+# Servisni klic sem nepatri.
 name: Supabase keep-alive
 
 on:
   schedule:
-    - cron: '17 4 */3 * *'   # kazde tri dny v 4:17 UTC
-  workflow_dispatch:          # a kdykoli rucne
+    - cron: '17 6 */3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   ping:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Dotaz na databazi
+      - name: Dotaz na herni_znacky
         env:
-          URL: ${{ secrets.SUPABASE_URL }}
-          KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+          SUPABASE_URL: https://kcnfrihxmlvnhwroiriy.supabase.co
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY || 'sb_publishable_FXhCUUk79dd3BzYD0BcP5w_pvfqtr2G' }}
         run: |
-          if [ -z "$URL" ] || [ -z "$KEY" ]; then
-            echo "Chybi SUPABASE_URL nebo SUPABASE_PUBLISHABLE_KEY v Secrets."
-            echo "Nastav je v Settings -> Secrets and variables -> Actions."
-            exit 1
-          fi
-
-          # Ctení jednoho radku z tabulky znacek. Pro neprihlaseneho vrati RLS
-          # prazdny seznam — nam jde jen o to, ze dotaz probehl.
-          kod=$(curl -s -o /tmp/odpoved.txt -w '%{http_code}' \
-            -H "apikey: $KEY" \
-            -H "Authorization: Bearer $KEY" \
-            "$URL/rest/v1/herni_znacky?select=game_slug&limit=1")
-
-          echo "HTTP $kod"
-          head -c 300 /tmp/odpoved.txt; echo
-
-          # 200 i 401 znamenaji, ze server zije; 000 je nedostupna domena.
-          case "$kod" in
-            200|401|403) echo "Projekt bezi."; exit 0 ;;
-            000) echo "Server neodpovedel — projekt je nejspis pozastaveny nebo smazany."; exit 1 ;;
-            *) echo "Necekana odpoved."; exit 1 ;;
-          esac
+          set +e
+          kod=$(curl --fail --retry 3 --silent --show-error \
+            --request GET \
+            --output /tmp/odpoved.txt \
+            --write-out '%{http_code}' \
+            --header "apikey: ${SUPABASE_ANON_KEY}" \
+            "${SUPABASE_URL}/rest/v1/herni_znacky?select=game_slug&limit=1")
+          stav=$?
+          set -e
+          echo "HTTP ${kod}"
+          head -c 300 /tmp/odpoved.txt 2>/dev/null || true
+          echo
+          exit "${stav}"
