@@ -29,7 +29,7 @@ V PR větvi `cursor/contact-form-games-f061` je k 1. 1. 2027 po `parse_content.p
 
 | větev | z | obsah |
 |---|---|---|
-| `cursor/contact-form-games-f061` | 1. 1. 2027 | pět her z kontaktního formuláře: Wardrome (Classic), Foxík: Vánoční osmibitovka, Crownwatch, xFPS a Exaverse: Dinosaur Roguelite. Jen v PR, nenasazeno. Rok Wardrome je 2002 podle oficiálního webu; IndieDB uvádí 2003 a navrhovatel psal 2007. |
+| `cursor/contact-form-games-f061` | 1. 1. 2027 | pět her z kontaktního formuláře: Wardrome (Classic), Foxík: Vánoční osmibitovka, Crownwatch, xFPS a Exaverse: Dinosaur Roguelite. Jen v PR, nenasazeno. Rok Wardrome je 2002 podle oficiálního webu; IndieDB uvádí 2003 a navrhovatel psal 2007. České teasery a články přepsal 1. 1. 2027 večer majitel repa; překlady EN/DE/FR jsou srovnané s těmito texty. |
 
 Tři starší větve:
 
