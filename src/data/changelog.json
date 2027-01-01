@@ -1,5 +1,26 @@
 [
   {
+    "version": "2027.01.01",
+    "date": "2027-01-01",
+    "title": {
+      "cs": "Pět her z návrhů čtenářů",
+      "en": "Five games suggested by readers",
+      "de": "Fünf Spiele aus Leservorschlägen",
+      "fr": "Cinq jeux proposés par les lecteurs"
+    },
+    "entries": [
+      {
+        "tag": "games",
+        "text": {
+          "cs": "Do katalogu přibyly hry, které čtenáři navrhli přes kontaktní formulář: italská vesmírná browserovka Wardrome (Classic), česká vánoční plošinovka Foxík: Vánoční osmibitovka, středověká strategie Crownwatch, prohlížečová střílečka xFPS a mobilní roguelite Exaverse: Dinosaur Roguelite. U webových her vede odkaz na oficiální hraní, Exaverse je v mobilním katalogu.",
+          "en": "The catalogue gained games that readers suggested through the contact form: the Italian space browser game Wardrome (Classic), the Czech Christmas platformer Foxík: Vánoční osmibitovka, the medieval strategy Crownwatch, the browser shooter xFPS and the mobile roguelite Exaverse: Dinosaur Roguelite. Browser games link to official play, and Exaverse sits in the mobile catalogue.",
+          "de": "In den Katalog kamen Spiele, die Leser über das Kontaktformular vorgeschlagen haben: das italienische Weltraum-Browserspiel Wardrome (Classic), der tschechische Weihnachts-Platformer Foxík: Vánoční osmibitovka, die mittelalterliche Strategie Crownwatch, der Browser-Shooter xFPS und das mobile Roguelite Exaverse: Dinosaur Roguelite. Bei Browserspielen führt der Link zum offiziellen Spiel, Exaverse steht im mobilen Katalog.",
+          "fr": "Le catalogue accueille des jeux proposés par les lecteurs via le formulaire de contact : le jeu spatial italien dans le navigateur Wardrome (Classic), le jeu de plateforme de Noël tchèque Foxík: Vánoční osmibitovka, la stratégie médiévale Crownwatch, le shooter de navigateur xFPS et le roguelite mobile Exaverse: Dinosaur Roguelite. Les jeux de navigateur renvoient au jeu officiel, et Exaverse figure dans le catalogue mobile."
+        }
+      }
+    ]
+  },
+  {
     "version": "2026.12.05",
     "date": "2026-12-05",
     "title": {

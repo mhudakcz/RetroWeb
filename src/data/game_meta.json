@@ -7890,6 +7890,10 @@
   "studio": "Dodge Roll",
   "year": "2025"
  },
+ "mobil__exaverse-dinosaur-roguelite": {
+  "studio": "EXA Labs",
+  "year": "2026"
+ },
  "mobil__evoland": {
   "studio": "Shiro Games",
   "year": "2013"
@@ -25650,6 +25654,10 @@
   "studio": "Julien Thiennot",
   "year": "2013"
  },
+ "web__crownwatch": {
+  "studio": "Atlantic Game Development",
+  "year": "2026"
+ },
  "web__crush-castle": {
   "studio": "Armor Games",
   "year": "2009"
@@ -25709,6 +25717,10 @@
  "web__flight": {
   "studio": "Armor Games",
   "year": "2011"
+ },
+ "web__foxik-vanocni-osmibitovka": {
+  "studio": "Fox Garden",
+  "year": "2026"
  },
  "web__forge-of-empires": {
   "studio": "InnoGames",
@@ -25990,6 +26002,10 @@
   "studio": "Kevan Davis",
   "year": "2005"
  },
+ "web__wardrome": {
+  "studio": "Ricardo Antonio Piana",
+  "year": "2002"
+ },
  "web__warlords-call-to-arms": {
   "studio": "Ben Olding",
   "year": "2007"
@@ -25997,6 +26013,10 @@
  "web__wordle": {
   "studio": "Josh Wardle",
   "year": "2021"
+ },
+ "web__xfps": {
+  "studio": "Bink Online",
+  "year": "2026"
  },
  "web__you-have-to-burn-rope": {
   "studio": "Kian Bashiri",

@@ -3,7 +3,7 @@
 Živý popis toho, kde RetroWeb je. **Udržuj ho aktuální** — pravidla v `AGENTS.md`.
 Historické zápisy (`DALSI-KROKY.md`, `FRONTA.md`) sem nepatří a jsou zastaralé.
 
-Poslední aktualizace: **22. 12. 2026**
+Poslední aktualizace: **1. 1. 2027**
 
 ---
 
@@ -11,6 +11,9 @@ Poslední aktualizace: **22. 12. 2026**
 
 `main` = `1c68aa7`, a to je i to, co běží na <https://retroweb.eu>. Ověřeno
 22. 12. 2026: 7 690 her, 7 420 obrázků, 77 platforem.
+
+V PR větvi `cursor/contact-form-games-f061` je k 1. 1. 2027 po `parse_content.py`
+7 695 her a 7 425 her s obrázkem. To ještě není na produkci.
 
 | oblast | stav |
 |---|---|
@@ -22,7 +25,13 @@ Poslední aktualizace: **22. 12. 2026**
 
 ## Co je rozdělané a NENÍ nasazené
 
-Tři větve, žádná není v `main`. Před sloučením viz pravidlo o rebase v `AGENTS.md`.
+Čtyři větve, žádná není v `main`. Před sloučením viz pravidlo o rebase v `AGENTS.md`.
+
+| větev | z | obsah |
+|---|---|---|
+| `cursor/contact-form-games-f061` | 1. 1. 2027 | pět her z kontaktního formuláře: Wardrome (Classic), Foxík: Vánoční osmibitovka, Crownwatch, xFPS a Exaverse: Dinosaur Roguelite. Jen v PR, nenasazeno. Rok Wardrome je 2002 podle oficiálního webu; IndieDB uvádí 2003 a navrhovatel psal 2007. |
+
+Tři starší větve:
 
 | větev | z | obsah |
 |---|---|---|
