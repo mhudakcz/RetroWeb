@@ -9,9 +9,14 @@ const lp = (p: string) => localizePath(locale, p);
  * Zásady ochrany údajů.
  *
  * Psané podle toho, co web OPRAVDU dělá, ne podle vzoru staženého z internetu:
- * GA4 jen v produkci a jen po souhlasu, přihlášení přes Supabase, tři položky
- * v localStorage a logy hostingu. Když se přidá něco dalšího (reklamy,
- * affiliate), musí to přibýt i sem — jinak zásady lžou.
+ * GA4 jen v produkci a jen po souhlasu, souhlas přes certifikovanou CMP od
+ * Googlu, přihlášení přes Supabase, dvě položky v localStorage a logy
+ * hostingu. Když se přidá něco dalšího (reklamy, affiliate), musí to přibýt
+ * i sem — jinak zásady lžou.
+ *
+ * Odstavce o reklamních cookies Googlu a odkaz na Nastavení reklam tu nejsou
+ * navíc: vyžaduje je Google po vydavatelích AdSense (*Required content —
+ * Google advertising cookies*), takže je nelze vypustit ani při zkracování.
  */
 
 const T = {
@@ -24,13 +29,15 @@ const T = {
         p: [
           'Používám Google Analytics 4, a to <strong>jen po tvém souhlasu</strong>. Dokud nesouhlasíš, měřicí kód neukládá žádné cookies a neposílá o tobě nic — web funguje úplně stejně.',
           'Zajímá mě jediné: které stránky lidi čtou, odkud přišli a jestli jim web funguje na mobilu. Podle toho se rozhoduju, co psát dál. Nepotřebuju vědět, kdo jsi.',
-          'Rozhodnutí jde kdykoli změnit odkazem <em>Nastavení soukromí</em> v patičce.',
+          'Rozhodnutí jde kdykoli změnit odkazem <em>Nastavení soukromí</em> v patičce. Souhlas spravuje nástroj certifikovaný Googlem (CMP). Komu se jeho zpráva nezobrazí — typicky mimo Evropský hospodářský prostor — tomu platí výchozí stav, tedy měření vypnuté.',
         ],
       },
       {
         nad: 'Reklamy a odkazy do obchodů',
         p: [
           'Na webu je reklamní systém Google AdSense. Platí pro něj to samé co pro měření: <strong>dokud nesouhlasíš, neukládá žádné cookies</strong> a reklamy se ti nepřizpůsobují. Provoz webu něco stojí a tohle je způsob, jak ho zaplatit, aniž bych si účtoval vstupné.',
+          'Google a další dodavatelé používají k zobrazování reklam cookies. Díky nim ti můžou nabídnout reklamu podle toho, co jsi dřív navštívil na tomhle webu i na jiných webech.',
+          'Personalizovanou reklamu si můžeš kdykoli vypnout v <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Nastavení reklam Google</a>. Reklamy tím nezmizí, jen se ti přestanou přizpůsobovat. Cookies dalších dodavatelů jdou odmítnout na <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>.',
           'U hardwaru najdeš odkazy na obchody, kde se dá zařízení koupit. Některé z nich mohou být partnerské — když přes ně něco koupíš, obchod mi pošle malou provizi. Ty nezaplatíš nic navíc. Kde to tak je, je to u odkazů napsané, a na to, co o zařízení píšu, to nemá vliv.',
         ],
       },
@@ -44,7 +51,8 @@ const T = {
       {
         nad: 'Co se ukládá v prohlížeči',
         p: [
-          'Web si do prohlížeče ukládá tři věci, a žádná z nich se nikam neposílá: zvolený světlý nebo tmavý režim, rozečtené číslo magazínu a tvoje rozhodnutí o souhlasu. Po přihlášení k tomu přibude přihlašovací údaj.',
+          'Web si do prohlížeče ukládá dvě věci, a žádná z nich se nikam neposílá: zvolený světlý nebo tmavý režim a rozečtené číslo magazínu. Po přihlášení k tomu přibude přihlašovací údaj.',
+          'Tvoje rozhodnutí o souhlasu si odděleně ukládá nástroj pro správu souhlasu (CMP) od Googlu — jinak by se tě ptal při každé návštěvě znovu.',
         ],
       },
       {
@@ -60,7 +68,7 @@ const T = {
         ],
       },
     ],
-    zmena: 'Poslední změna: prosinec 2026.',
+    zmena: 'Poslední změna: leden 2027.',
   },
   en: {
     h1: 'Privacy',
@@ -71,13 +79,15 @@ const T = {
         p: [
           'I use Google Analytics 4, and <strong>only once you agree</strong>. Until then the measurement code stores no cookies and sends nothing about you — the site works exactly the same.',
           'One thing interests me: which pages people read, where they came from and whether the site works on their phone. That is how I decide what to write next. I do not need to know who you are.',
-          'You can change your mind any time through <em>Privacy settings</em> in the footer.',
+          'You can change your mind any time through <em>Privacy settings</em> in the footer. Consent is handled by a consent management platform (CMP) certified by Google. Anyone who is not shown its message — typically outside the European Economic Area — stays on the default, which means measurement stays off.',
         ],
       },
       {
         nad: 'Advertising and shop links',
         p: [
           'The site carries Google AdSense. The same rule applies as for analytics: <strong>until you agree, it stores no cookies</strong> and ads are not personalised to you. Running the site costs money, and this is how it gets paid for without charging you to read it.',
+          'Third-party vendors, Google among them, use cookies to serve ads. They let Google and its partners show you ads based on your earlier visits to this site and to other sites.',
+          'You can turn personalised advertising off at any time in <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>. The ads do not disappear, they just stop adapting to you. Cookies from other vendors can be declined at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>.',
           'On hardware pages you will find links to shops that sell the device. Some may be affiliate links — if you buy through one, the shop sends me a small commission. You pay nothing extra. Where that applies it is stated next to the links, and it does not change what I write about the device.',
         ],
       },
@@ -91,7 +101,8 @@ const T = {
       {
         nad: 'What is kept in your browser',
         p: [
-          'The site keeps three things in your browser, none of which go anywhere: light or dark mode, the magazine issue you were reading, and your consent decision. Once signed in, a sign-in token is added.',
+          'The site keeps two things in your browser, neither of which goes anywhere: light or dark mode and the magazine issue you were reading. Once signed in, a sign-in token is added.',
+          'Your consent decision is stored separately by Google&rsquo;s consent management platform (CMP) — otherwise it would have to ask you on every visit.',
         ],
       },
       {
@@ -107,7 +118,7 @@ const T = {
         ],
       },
     ],
-    zmena: 'Last updated: December 2026.',
+    zmena: 'Last updated: January 2027.',
   },
   de: {
     h1: 'Datenschutz',
@@ -118,13 +129,15 @@ const T = {
         p: [
           'Ich nutze Google Analytics 4, und zwar <strong>erst nach deiner Zustimmung</strong>. Bis dahin speichert der Messcode keine Cookies und sendet nichts über dich — die Seite funktioniert genauso.',
           'Mich interessiert nur eines: welche Seiten gelesen werden, woher die Leute kommen und ob die Seite auf dem Handy läuft. Danach entscheide ich, was ich als Nächstes schreibe. Wer du bist, muss ich nicht wissen.',
-          'Die Entscheidung lässt sich jederzeit über <em>Datenschutz-Einstellungen</em> in der Fußzeile ändern.',
+          'Die Entscheidung lässt sich jederzeit über <em>Datenschutz-Einstellungen</em> in der Fußzeile ändern. Die Einwilligung verwaltet eine von Google zertifizierte Consent-Management-Plattform (CMP). Wem ihre Meldung nicht angezeigt wird — in der Regel außerhalb des Europäischen Wirtschaftsraums —, für den gilt der Standard, also keine Messung.',
         ],
       },
       {
         nad: 'Werbung und Shop-Links',
         p: [
           'Auf der Seite läuft Google AdSense. Dafür gilt dasselbe wie für die Messung: <strong>bis du zustimmst, werden keine Cookies gespeichert</strong> und die Werbung wird dir nicht angepasst. Der Betrieb kostet Geld, und so wird er bezahlt, ohne dass du fürs Lesen zahlen musst.',
+          'Google und weitere Anbieter verwenden Cookies, um Anzeigen auszuliefern. Damit können sie dir Werbung auf Grundlage deiner früheren Besuche auf dieser und auf anderen Websites zeigen.',
+          'Personalisierte Werbung kannst du jederzeit in den <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Anzeigeneinstellungen</a> abschalten. Die Anzeigen verschwinden dadurch nicht, sie passen sich dir nur nicht mehr an. Cookies weiterer Anbieter lassen sich unter <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a> ablehnen.',
           'Auf den Hardware-Seiten findest du Links zu Shops, die das Gerät verkaufen. Manche davon können Partnerlinks sein — kaufst du darüber, erhalte ich eine kleine Provision. Für dich kostet es nichts extra. Wo das zutrifft, steht es bei den Links, und auf das, was ich über das Gerät schreibe, hat es keinen Einfluss.',
         ],
       },
@@ -138,7 +151,8 @@ const T = {
       {
         nad: 'Was im Browser bleibt',
         p: [
-          'Die Seite legt drei Dinge im Browser ab, von denen nichts irgendwohin geht: heller oder dunkler Modus, die zuletzt geöffnete Magazinausgabe und deine Entscheidung zur Zustimmung. Nach der Anmeldung kommt ein Anmelde-Token dazu.',
+          'Die Seite legt zwei Dinge im Browser ab, von denen nichts irgendwohin geht: heller oder dunkler Modus und die zuletzt geöffnete Magazinausgabe. Nach der Anmeldung kommt ein Anmelde-Token dazu.',
+          'Deine Entscheidung zur Zustimmung speichert die Consent-Management-Plattform (CMP) von Google gesondert — sonst müsste sie bei jedem Besuch erneut fragen.',
         ],
       },
       {
@@ -154,7 +168,7 @@ const T = {
         ],
       },
     ],
-    zmena: 'Zuletzt geändert: Dezember 2026.',
+    zmena: 'Zuletzt geändert: Januar 2027.',
   },
   fr: {
     h1: 'Confidentialité',
@@ -165,13 +179,15 @@ const T = {
         p: [
           'J’utilise Google Analytics 4, et <strong>seulement après votre accord</strong>. Jusque-là, le code de mesure n’enregistre aucun cookie et n’envoie rien vous concernant — le site fonctionne exactement pareil.',
           'Une seule chose m’intéresse : quelles pages sont lues, d’où viennent les visiteurs et si le site fonctionne sur leur téléphone. C’est ainsi que je décide quoi écrire ensuite. Je n’ai pas besoin de savoir qui vous êtes.',
-          'Vous pouvez changer d’avis à tout moment via <em>Paramètres de confidentialité</em> en pied de page.',
+          'Vous pouvez changer d’avis à tout moment via <em>Paramètres de confidentialité</em> en pied de page. Le consentement est géré par une plateforme de gestion du consentement (CMP) certifiée par Google. Si son message ne vous est pas présenté — en général hors de l’Espace économique européen —, c’est le réglage par défaut qui s’applique : aucune mesure.',
         ],
       },
       {
         nad: 'Publicité et liens vers les boutiques',
         p: [
           'Le site utilise Google AdSense. La même règle s’applique que pour la mesure : <strong>tant que vous n’avez pas accepté, aucun cookie n’est enregistré</strong> et la publicité ne vous est pas personnalisée. Faire tourner le site coûte de l’argent, et c’est ainsi qu’il est financé sans vous faire payer la lecture.',
+          'Google et d’autres fournisseurs utilisent des cookies pour diffuser des annonces. Ils peuvent ainsi vous proposer de la publicité en fonction de vos visites antérieures sur ce site et sur d’autres sites.',
+          'Vous pouvez désactiver à tout moment la publicité personnalisée dans les <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Paramètres des annonces Google</a>. Les annonces ne disparaissent pas, elles cessent simplement de s’adapter à vous. Les cookies des autres fournisseurs peuvent être refusés sur <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>.',
           'Sur les pages matériel, vous trouverez des liens vers des boutiques qui vendent l’appareil. Certains peuvent être des liens affiliés — si vous achetez par leur intermédiaire, la boutique me verse une petite commission. Cela ne vous coûte rien de plus. Lorsque c’est le cas, c’est indiqué à côté des liens, et cela ne change rien à ce que j’écris sur l’appareil.',
         ],
       },
@@ -185,7 +201,8 @@ const T = {
       {
         nad: 'Ce qui reste dans le navigateur',
         p: [
-          'Le site conserve trois choses dans votre navigateur, dont aucune ne part ailleurs : le mode clair ou sombre, le numéro du magazine en cours de lecture et votre décision sur le consentement. Une fois connecté, un jeton de connexion s’y ajoute.',
+          'Le site conserve deux choses dans votre navigateur, dont aucune ne part ailleurs : le mode clair ou sombre et le numéro du magazine en cours de lecture. Une fois connecté, un jeton de connexion s’y ajoute.',
+          'Votre décision sur le consentement est conservée à part par la plateforme de gestion du consentement (CMP) de Google — sans quoi elle devrait vous la redemander à chaque visite.',
         ],
       },
       {
@@ -201,7 +218,7 @@ const T = {
         ],
       },
     ],
-    zmena: 'Dernière mise à jour : décembre 2026.',
+    zmena: 'Dernière mise à jour : janvier 2027.',
   },
 }[locale];
 

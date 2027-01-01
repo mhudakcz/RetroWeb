@@ -1,0 +1,131 @@
+# === GENEROVANY SOUBOR — needituj ===
+# Vznika z src/data/slug_remap.json skriptem tools/gen_redirects.py.
+# Po zmene slug_remap.json pust `npm run data` (nebo skript primo).
+#
+# Netlify cte pravidla shora dolu, prvni shoda vyhrava. Pravidla z
+# netlify.toml se vyhodnocuji driv nez tenhle soubor; ta resi jen presun ze
+# stare netlify.app domeny, takze si nepreka.
+
+
+# Hry prerazene na jinou platformu (slug_remap.json).
+/hry/arcade__aero-fighters-2/   /hry/neogeo__aero-fighters-2/   301
+/en/hry/arcade__aero-fighters-2/   /en/hry/neogeo__aero-fighters-2/   301
+/de/hry/arcade__aero-fighters-2/   /de/hry/neogeo__aero-fighters-2/   301
+/fr/hry/arcade__aero-fighters-2/   /fr/hry/neogeo__aero-fighters-2/   301
+/hry/arcade__alien-progear/   /hry/cps__alien-progear/   301
+/en/hry/arcade__alien-progear/   /en/hry/cps__alien-progear/   301
+/de/hry/arcade__alien-progear/   /de/hry/cps__alien-progear/   301
+/fr/hry/arcade__alien-progear/   /fr/hry/cps__alien-progear/   301
+/hry/arcade__alien-vs-predator/   /hry/cps__alien-vs-predator/   301
+/en/hry/arcade__alien-vs-predator/   /en/hry/cps__alien-vs-predator/   301
+/de/hry/arcade__alien-vs-predator/   /de/hry/cps__alien-vs-predator/   301
+/fr/hry/arcade__alien-vs-predator/   /fr/hry/cps__alien-vs-predator/   301
+/hry/arcade__cadillacs-and-dinosaurs/   /hry/cps__cadillacs-and-dinosaurs/   301
+/en/hry/arcade__cadillacs-and-dinosaurs/   /en/hry/cps__cadillacs-and-dinosaurs/   301
+/de/hry/arcade__cadillacs-and-dinosaurs/   /de/hry/cps__cadillacs-and-dinosaurs/   301
+/fr/hry/arcade__cadillacs-and-dinosaurs/   /fr/hry/cps__cadillacs-and-dinosaurs/   301
+/hry/arcade__capcom-vs-snk-2/   /hry/cps__capcom-vs-snk-2/   301
+/en/hry/arcade__capcom-vs-snk-2/   /en/hry/cps__capcom-vs-snk-2/   301
+/de/hry/arcade__capcom-vs-snk-2/   /de/hry/cps__capcom-vs-snk-2/   301
+/fr/hry/arcade__capcom-vs-snk-2/   /fr/hry/cps__capcom-vs-snk-2/   301
+/hry/arcade__captain-commando/   /hry/cps__captain-commando/   301
+/en/hry/arcade__captain-commando/   /en/hry/cps__captain-commando/   301
+/de/hry/arcade__captain-commando/   /de/hry/cps__captain-commando/   301
+/fr/hry/arcade__captain-commando/   /fr/hry/cps__captain-commando/   301
+/hry/arcade__dungeons-and-dragons-shadow-over-mystara/   /hry/cps__dungeons-and-dragons-shadow-over-mystara/   301
+/en/hry/arcade__dungeons-and-dragons-shadow-over-mystara/   /en/hry/cps__dungeons-and-dragons-shadow-over-mystara/   301
+/de/hry/arcade__dungeons-and-dragons-shadow-over-mystara/   /de/hry/cps__dungeons-and-dragons-shadow-over-mystara/   301
+/fr/hry/arcade__dungeons-and-dragons-shadow-over-mystara/   /fr/hry/cps__dungeons-and-dragons-shadow-over-mystara/   301
+/hry/arcade__final-fight/   /hry/cps__final-fight/   301
+/en/hry/arcade__final-fight/   /en/hry/cps__final-fight/   301
+/de/hry/arcade__final-fight/   /de/hry/cps__final-fight/   301
+/fr/hry/arcade__final-fight/   /fr/hry/cps__final-fight/   301
+/hry/arcade__garou-mark-of-wolves/   /hry/neogeo__garou-mark-of-wolves/   301
+/en/hry/arcade__garou-mark-of-wolves/   /en/hry/neogeo__garou-mark-of-wolves/   301
+/de/hry/arcade__garou-mark-of-wolves/   /de/hry/neogeo__garou-mark-of-wolves/   301
+/fr/hry/arcade__garou-mark-of-wolves/   /fr/hry/neogeo__garou-mark-of-wolves/   301
+/hry/arcade__king-of-fighters-98-2002/   /hry/neogeo__king-of-fighters-98-2002/   301
+/en/hry/arcade__king-of-fighters-98-2002/   /en/hry/neogeo__king-of-fighters-98-2002/   301
+/de/hry/arcade__king-of-fighters-98-2002/   /de/hry/neogeo__king-of-fighters-98-2002/   301
+/fr/hry/arcade__king-of-fighters-98-2002/   /fr/hry/neogeo__king-of-fighters-98-2002/   301
+/hry/arcade__knights-of-round/   /hry/cps__knights-of-round/   301
+/en/hry/arcade__knights-of-round/   /en/hry/cps__knights-of-round/   301
+/de/hry/arcade__knights-of-round/   /de/hry/cps__knights-of-round/   301
+/fr/hry/arcade__knights-of-round/   /fr/hry/cps__knights-of-round/   301
+/hry/arcade__last-blade-2/   /hry/neogeo__last-blade-2/   301
+/en/hry/arcade__last-blade-2/   /en/hry/neogeo__last-blade-2/   301
+/de/hry/arcade__last-blade-2/   /de/hry/neogeo__last-blade-2/   301
+/fr/hry/arcade__last-blade-2/   /fr/hry/neogeo__last-blade-2/   301
+/hry/arcade__magical-drop-ii-iii/   /hry/neogeo__magical-drop-ii-iii/   301
+/en/hry/arcade__magical-drop-ii-iii/   /en/hry/neogeo__magical-drop-ii-iii/   301
+/de/hry/arcade__magical-drop-ii-iii/   /de/hry/neogeo__magical-drop-ii-iii/   301
+/fr/hry/arcade__magical-drop-ii-iii/   /fr/hry/neogeo__magical-drop-ii-iii/   301
+/hry/arcade__marvel-vs-capcom/   /hry/cps__marvel-vs-capcom/   301
+/en/hry/arcade__marvel-vs-capcom/   /en/hry/cps__marvel-vs-capcom/   301
+/de/hry/arcade__marvel-vs-capcom/   /de/hry/cps__marvel-vs-capcom/   301
+/fr/hry/arcade__marvel-vs-capcom/   /fr/hry/cps__marvel-vs-capcom/   301
+/hry/arcade__metal-slug-1-x-3/   /hry/neogeo__metal-slug-1-x-3/   301
+/en/hry/arcade__metal-slug-1-x-3/   /en/hry/neogeo__metal-slug-1-x-3/   301
+/de/hry/arcade__metal-slug-1-x-3/   /de/hry/neogeo__metal-slug-1-x-3/   301
+/fr/hry/arcade__metal-slug-1-x-3/   /fr/hry/neogeo__metal-slug-1-x-3/   301
+/hry/arcade__money-puzzle-exchanger/   /hry/neogeo__money-puzzle-exchanger/   301
+/en/hry/arcade__money-puzzle-exchanger/   /en/hry/neogeo__money-puzzle-exchanger/   301
+/de/hry/arcade__money-puzzle-exchanger/   /de/hry/neogeo__money-puzzle-exchanger/   301
+/fr/hry/arcade__money-puzzle-exchanger/   /fr/hry/neogeo__money-puzzle-exchanger/   301
+/hry/arcade__neo-turf-masters/   /hry/neogeo__neo-turf-masters/   301
+/en/hry/arcade__neo-turf-masters/   /en/hry/neogeo__neo-turf-masters/   301
+/de/hry/arcade__neo-turf-masters/   /de/hry/neogeo__neo-turf-masters/   301
+/fr/hry/arcade__neo-turf-masters/   /fr/hry/neogeo__neo-turf-masters/   301
+/hry/arcade__punisher/   /hry/cps__punisher/   301
+/en/hry/arcade__punisher/   /en/hry/cps__punisher/   301
+/de/hry/arcade__punisher/   /de/hry/cps__punisher/   301
+/fr/hry/arcade__punisher/   /fr/hry/cps__punisher/   301
+/hry/arcade__puzzle-bobble-bust-move/   /hry/neogeo__puzzle-bobble-bust-move/   301
+/en/hry/arcade__puzzle-bobble-bust-move/   /en/hry/neogeo__puzzle-bobble-bust-move/   301
+/de/hry/arcade__puzzle-bobble-bust-move/   /de/hry/neogeo__puzzle-bobble-bust-move/   301
+/fr/hry/arcade__puzzle-bobble-bust-move/   /fr/hry/neogeo__puzzle-bobble-bust-move/   301
+/hry/arcade__samurai-shodown-ii/   /hry/neogeo__samurai-shodown-ii/   301
+/en/hry/arcade__samurai-shodown-ii/   /en/hry/neogeo__samurai-shodown-ii/   301
+/de/hry/arcade__samurai-shodown-ii/   /de/hry/neogeo__samurai-shodown-ii/   301
+/fr/hry/arcade__samurai-shodown-ii/   /fr/hry/neogeo__samurai-shodown-ii/   301
+/hry/arcade__shock-troopers/   /hry/neogeo__shock-troopers/   301
+/en/hry/arcade__shock-troopers/   /en/hry/neogeo__shock-troopers/   301
+/de/hry/arcade__shock-troopers/   /de/hry/neogeo__shock-troopers/   301
+/fr/hry/arcade__shock-troopers/   /fr/hry/neogeo__shock-troopers/   301
+/hry/arcade__street-fighter-alpha-3/   /hry/cps__street-fighter-alpha-3/   301
+/en/hry/arcade__street-fighter-alpha-3/   /en/hry/cps__street-fighter-alpha-3/   301
+/de/hry/arcade__street-fighter-alpha-3/   /de/hry/cps__street-fighter-alpha-3/   301
+/fr/hry/arcade__street-fighter-alpha-3/   /fr/hry/cps__street-fighter-alpha-3/   301
+/hry/arcade__street-fighter-ii-hyper-fighting/   /hry/cps__street-fighter-ii-hyper-fighting/   301
+/en/hry/arcade__street-fighter-ii-hyper-fighting/   /en/hry/cps__street-fighter-ii-hyper-fighting/   301
+/de/hry/arcade__street-fighter-ii-hyper-fighting/   /de/hry/cps__street-fighter-ii-hyper-fighting/   301
+/fr/hry/arcade__street-fighter-ii-hyper-fighting/   /fr/hry/cps__street-fighter-ii-hyper-fighting/   301
+/hry/arcade__street-fighter-iii-3rd-strike/   /hry/cps__street-fighter-iii-3rd-strike/   301
+/en/hry/arcade__street-fighter-iii-3rd-strike/   /en/hry/cps__street-fighter-iii-3rd-strike/   301
+/de/hry/arcade__street-fighter-iii-3rd-strike/   /de/hry/cps__street-fighter-iii-3rd-strike/   301
+/fr/hry/arcade__street-fighter-iii-3rd-strike/   /fr/hry/cps__street-fighter-iii-3rd-strike/   301
+/hry/arcade__windjammers/   /hry/neogeo__windjammers/   301
+/en/hry/arcade__windjammers/   /en/hry/neogeo__windjammers/   301
+/de/hry/arcade__windjammers/   /de/hry/neogeo__windjammers/   301
+/fr/hry/arcade__windjammers/   /fr/hry/neogeo__windjammers/   301
+/hry/arcade__x-men-children-of-atom/   /hry/cps__x-men-children-of-atom/   301
+/en/hry/arcade__x-men-children-of-atom/   /en/hry/cps__x-men-children-of-atom/   301
+/de/hry/arcade__x-men-children-of-atom/   /de/hry/cps__x-men-children-of-atom/   301
+/fr/hry/arcade__x-men-children-of-atom/   /fr/hry/cps__x-men-children-of-atom/   301
+/hry/atari-2600__food-fight/   /hry/atari-7800__food-fight/   301
+/en/hry/atari-2600__food-fight/   /en/hry/atari-7800__food-fight/   301
+/de/hry/atari-2600__food-fight/   /de/hry/atari-7800__food-fight/   301
+/fr/hry/atari-2600__food-fight/   /fr/hry/atari-7800__food-fight/   301
+/hry/atari-2600__galaga/   /hry/atari-7800__galaga/   301
+/en/hry/atari-2600__galaga/   /en/hry/atari-7800__galaga/   301
+/de/hry/atari-2600__galaga/   /de/hry/atari-7800__galaga/   301
+/fr/hry/atari-2600__galaga/   /fr/hry/atari-7800__galaga/   301
+/hry/atari-2600__ninja-golf/   /hry/atari-7800__ninja-golf/   301
+/en/hry/atari-2600__ninja-golf/   /en/hry/atari-7800__ninja-golf/   301
+/de/hry/atari-2600__ninja-golf/   /de/hry/atari-7800__ninja-golf/   301
+/fr/hry/atari-2600__ninja-golf/   /fr/hry/atari-7800__ninja-golf/   301
+
+# Stare sitemapy. Nikdy nebyly v tomhle repu, ale Google je zna
+# z drivejska a dnes na nich dostava 404.
+/sitemap-0.xml   /sitemap-index.xml   301
+/sitemap-2.xml   /sitemap-index.xml   301

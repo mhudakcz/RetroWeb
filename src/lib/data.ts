@@ -385,12 +385,19 @@ export const genreCats = (genre: string | null): string[] =>
   genre ? GENRE_CATS.filter(([, , re]) => re.test(genre)).map(([k]) => k) : [];
 
 // Pořadí platforem pro „postupné čtení" (dle skupin a roku) + sousedé
-export function orderedPlatforms(): Platform[] {
-  return platformsByType().flatMap((g) => g.items);
+//
+// Jazyk se předává kvůli názvu platformy: stránkovač na konci stránky
+// vypisoval jméno souseda, a to bralo z českých dat — na anglické stránce
+// pak stálo „PC / Pentium a Windows 9x".
+export function orderedPlatforms(locale: string = DEFAULT_LOCALE): Platform[] {
+  return platformsByTypeLoc(locale).flatMap((g) => g.items);
 }
 
-export function platformNeighbors(slug: string): { prev: Platform | null; next: Platform | null } {
-  const arr = orderedPlatforms();
+export function platformNeighbors(
+  slug: string,
+  locale: string = DEFAULT_LOCALE,
+): { prev: Platform | null; next: Platform | null } {
+  const arr = orderedPlatforms(locale);
   const i = arr.findIndex((p) => p.slug === slug);
   return {
     prev: i > 0 ? arr[i - 1] : null,
@@ -605,7 +612,19 @@ export function localeData(locale: string): LocaleBundle {
         ? { ...g, teaser: o.teaser ?? g.teaser, detail: o.detail ?? g.detail, article: o.article ?? g.article, dlc, fallback }
         : { ...g, dlc, fallback };
     });
-    return { ...p, history: ph?.history ?? p.history, historyFallback: !!p.history && !ph?.history, games };
+    // Nazev, zkratka a vyrobce se prekladaji jen tam, kde je v nich ceske
+    // slovo — „PC / DOS (XT az 486)" nebo „Webove hry (prohlizec)" stalo
+    // i na anglicke strance. Vetsina platforem zadny preklad nema a necha
+    // si cesky original, ktery je stejne vlastni jmeno (Nintendo NES).
+    return {
+      ...p,
+      name: ph?.name ?? p.name,
+      short: ph?.short ?? p.short,
+      maker: ph?.maker ?? p.maker,
+      history: ph?.history ?? p.history,
+      historyFallback: !!p.history && !ph?.history,
+      games,
+    };
   });
 
   const pMap = new Map(locPlatforms.map((p) => [p.slug, p]));

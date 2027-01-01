@@ -3,6 +3,7 @@ import { platforms, series, studios, allGames, magazineIssues } from '../lib/dat
 import { hardware } from '../data/hardware';
 import { zanry } from '../lib/zanry';
 import { JAZYKY_SITEMAP, urlset } from '../lib/sitemap';
+import { hraMaObsah, studioMaObsah } from '../lib/indexace';
 
 /**
  * Prioritni sitemapa — rozcestniky a nejlepsi hry, cesky, anglicky a nemecky.
@@ -45,14 +46,18 @@ export function prioritniAdresy(): string[] {
   pridej('platformy', platforms.map((p) => p.slug));
   pridej('zanry', zanry('cs').map((z) => z.slug));
   pridej('serie', series.map((s) => s.slug));
-  pridej('studia', studios.map((s) => s.slug));
+  // Studia bez medailonku maji noindex (viz src/lib/indexace.ts), takze do
+  // sitemapy nepatri — predkladat Googlu adresu a zaroven mu rikat, ze ji
+  // nema indexovat, je rozpor. Rozcestnik /studia/ zustava.
+  pridej('studia', studios.filter(studioMaObsah).map((s) => s.slug));
   pridej('hardware', hardware.map((h) => h.slug));
-  pridej('magazin', magazineIssues.map((v) => v.id));
 
-  // Vypis her a tituly, ktere web sam oznacuje za to nejlepsi.
+  // Vypis her a tituly, ktere web sam oznacuje za to nejlepsi. Hry bez
+  // vlastniho textu maji noindex, a par takovych je i mezi must-play
+  // (k 1. 1. 2027 tri) — do sitemapy tedy nejdou.
   a.push('/hry/');
   for (const g of allGames) {
-    if (g.flags.includes('mustplay')) a.push(`/hry/${g.slug}/`);
+    if (g.flags.includes('mustplay') && hraMaObsah(g)) a.push(`/hry/${g.slug}/`);
   }
 
   for (const s of ['o-projektu', 'kontakt', 'podporit', 'zmeny']) a.push(`/${s}/`);
@@ -61,7 +66,16 @@ export function prioritniAdresy(): string[] {
   // ukazal, ze z 172 zaindexovanych je 85 anglickych a 43 nemeckych, zatimco
   // francouzskych nula — a kostra webu (vcetne homepage) neni v indexu v
   // zadnem jazyce. Nema tedy smysl tlacit jen ceskou verzi.
-  return [...new Set(a.flatMap((u) => JAZYKY_SITEMAP.map((j) => `${j}${u}`)))];
+  const vsemiJazyky = a.flatMap((u) => JAZYKY_SITEMAP.map((j) => `${j}${u}`));
+
+  // Magazin je jen cesky. V navigaci se ukazuje jen pro `cs` (Header.astro)
+  // a stranky /en/magazin/ ani /de/magazin/ se vubec negeneruji — sitemapa je
+  // presto nabizela a Search Console za ne od 27. 12. 2026 hlasila 404
+  // (16 adres, overeno na produkci 1. 1. 2027). Pridavaji se proto az tady,
+  // mimo JAZYKY_SITEMAP.
+  const jenCesky = ['/magazin/', ...magazineIssues.map((v) => `/magazin/${v.id}/`)];
+
+  return [...new Set([...vsemiJazyky, ...jenCesky])];
 }
 
 export const GET: APIRoute = () => urlset(prioritniAdresy());

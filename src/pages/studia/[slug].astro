@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import StudioDetail from '../../components/StudioDetail.astro';
 import { studios, getStudio } from '../../lib/data';
+import { studioMaObsah } from '../../lib/indexace';
 
 export function getStaticPaths() {
   return studios.map((s) => ({ params: { slug: s.slug } }));
@@ -10,6 +11,6 @@ const { slug } = Astro.params;
 const studio = getStudio(slug!)!;
 ---
 
-<Base title={studio.name} description={`${studio.name} — historie, klíčové hry a osobnosti. ${studio.gameCount} her v katalogu RetroWeb.`} locale="cs" localized>
+<Base title={studio.name} description={`${studio.name} — historie, klíčové hry a osobnosti. ${studio.gameCount} her v katalogu RetroWeb.`} locale="cs" localized noindexFollow={!studioMaObsah(studio)}>
   <StudioDetail slug={slug!} locale="cs" />
 </Base>

@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "data": "python tools/parse_content.py",
+    "data": "python tools/parse_content.py && python tools/gen_redirects.py",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
