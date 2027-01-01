@@ -125,7 +125,7 @@
 /de/hry/atari-2600__ninja-golf/   /de/hry/atari-7800__ninja-golf/   301
 /fr/hry/atari-2600__ninja-golf/   /fr/hry/atari-7800__ninja-golf/   301
 
-# Stare sitemapy. Nikdy nebyly v tomhle repu, ale Google je zna
-# z drivejska a dnes na nich dostava 404.
+# Stare sitemapy. Generovala je integrace @astrojs/sitemap, nez ji web
+# nahradil vlastnimi; Google je zna z drivejska a dostava na nich 404.
 /sitemap-0.xml   /sitemap-index.xml   301
 /sitemap-2.xml   /sitemap-index.xml   301

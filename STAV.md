@@ -32,7 +32,7 @@ Před sloučením jakékoli větve viz pravidlo o rebase v `AGENTS.md`.
 | větev | z | obsah |
 |---|---|---|
 | `cursor/adsense-technicke-opravy` | 1. 1. 2027 | technické body z rozboru AdSense: sitemapy, 301 na staré slugy, `noindex, follow`, překlady názvů platforem, CMP, „O projektu“. Staví na aktuálním main. Viz níž. |
-| `cursor/contact-form-games-f061` | 12/2026 | pět her z kontaktního formuláře, PR #8 |
+| `cursor/contact-form-games-f061` | — | pět her z kontaktního formuláře, PR #8 |
 | `cursor/aliexpress-gog-affiliate-203f` | 22. 12. | partnerské odkazy AliExpress + GOG, 2 078 ověřených odkazů na GOG u PC her. Staví na aktuálním main. |
 | `cursor/supabase-keepalive-e169` | 15. 12. | ping Supabase každé 3 dny. Staví na aktuálním main. |
 | `cursor/ga4-bot-filter-d5e5` | 8. 12. | GA4 jen pro živé návštěvy. **Desítky commitů pozadu — sloučit jen po přepsání, odstranilo by souhlas.** |
@@ -80,6 +80,7 @@ už přeložené jsou (větev výš), tohle je zbylý zdroj míchaných jazyků.
   dobře na pravdivý článek. Seznam je v `tools/gog_chybejici.json`.
 - **32 PC her bez obrázku** — nemá je GOG ani Wikipedie.
 - **Zpráva CMP v AdSense** — publikuje Michal (*Ochrana soukromí a zprávy*).
-  Až potom se v EHP zase objeví dialog souhlasu; do té doby je výchozí stav
-  `denied` a neměří se nic.
+  Až potom se v EHP zase objeví dialog souhlasu; po nasazení větve výš a do publikování
+  zprávy platí pro všechny výchozí `denied` (žádné cookies, GA4 posílá jen
+  bezcookie signály). Mimo EHP to platí i potom, pokud zpráva necílí i tam.
 - **Amazon Associates** — čeká na schválení, pak doplnit do `src/data/obchody.ts`.

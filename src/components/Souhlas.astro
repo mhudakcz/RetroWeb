@@ -40,10 +40,11 @@
 
     window.googlefc = window.googlefc || {};
     window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-    // Zavolá se, až je CMP načtená a zná rozhodnutí návštěvníka. Když zpráva
-    // pro tuhle zemi neexistuje, nezavolá se vůbec a odkaz zůstane schovaný.
+    // CONSENT_API_READY je klíč, na který zobrazení odkazu váže dokumentace
+    // Googlu (developers.google.com/funding-choices/fc-api-docs). Dokud se
+    // CMP na stránce nenačte, nezavolá se a odkaz zůstane schovaný.
     window.googlefc.callbackQueue.push({
-      CONSENT_DATA_READY: function () {
+      CONSENT_API_READY: function () {
         odkazy.forEach(function (el) { el.hidden = false; });
       },
     });
@@ -53,7 +54,8 @@
       if (!cil) return;
       e.preventDefault();
       if (window.googlefc && typeof window.googlefc.showRevocationMessage === 'function') {
-        window.googlefc.showRevocationMessage();
+        // Přes frontu: přímé volání Google oficiálně nepodporuje.
+        window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage);
       }
     });
   })();

@@ -42,8 +42,8 @@ def radky() -> list[str]:
             out.append(f"{p}/hry/{stary}/   {p}/hry/{novy}/   301")
     out += [
         "",
-        "# Stare sitemapy. Nikdy nebyly v tomhle repu, ale Google je zna",
-        "# z drivejska a dnes na nich dostava 404.",
+        "# Stare sitemapy. Generovala je integrace @astrojs/sitemap, nez ji web",
+        "# nahradil vlastnimi; Google je zna z drivejska a dostava na nich 404.",
         "/sitemap-0.xml   /sitemap-index.xml   301",
         "/sitemap-2.xml   /sitemap-index.xml   301",
         "",
