@@ -30,7 +30,7 @@ V PR větvi `cursor/contact-form-games-f061` je k 1. 1. 2027 po `parse_content.p
 
 | větev | z | obsah |
 |---|---|---|
-| `cursor/contact-form-games-f061` | 1. 1. 2027 | pět her z kontaktního formuláře: Wardrome (Classic), Foxík: Vánoční osmibitovka, Crownwatch, xFPS a Exaverse: Dinosaur Roguelite. Jen v PR, nenasazeno. Rok Wardrome je 2002 podle oficiálního webu; IndieDB uvádí 2003 a navrhovatel psal 2007. České teasery a články byly 1. 1. 2027 přepsané od základu — první verze se nelíbily, poznaly se podle šablony „… z roku 2026;" u všech pěti teaserů. Překlady EN/DE/FR jsou s nimi srovnané. Ve studiu u Wardrome je „Ricardo Antonio Piana", což je podle podkladů správce hry, ne vývojář — čeká na rozhodnutí. |
+| `cursor/contact-form-games-f061` | 1. 1. 2027 | pět her z kontaktního formuláře: Wardrome (Classic), Foxík: Vánoční osmibitovka, Crownwatch, xFPS a Exaverse: Dinosaur Roguelite. Jen v PR, nenasazeno. Rok Wardrome je 2002 podle oficiálního webu; IndieDB uvádí 2003 a navrhovatel psal 2007. České teasery a články byly 1. 1. 2027 přepsané od základu — první verze se nelíbily, poznaly se podle šablony „… z roku 2026;" u všech pěti teaserů. Překlady EN/DE/FR jsou s nimi srovnané. Ve studiu u Wardrome je „Wardrome / Ricardo Antonio Piana" — tým i jeho správce, protože samostatného vydavatele se nedohledal. |
 
 Tři starší větve:
 
@@ -57,10 +57,11 @@ v účtu AdSense pod *Privacy & messaging*, ne v kódu.
 **Cloudflare není vidět z gitu.** Stojí před Netlify a jeho konfigurace v repu
 není. Když se web chová jinak, než odpovídá kódu, podezřívej napřed CF.
 
-**Nasazení DLC (23. 12. 2026) nedostalo záznam v changelogu.** `PRAVIDLA-HER.md`
-bod 13 ho přitom vyžaduje u každého nasazení, a to ve všech čtyřech jazycích.
-Poslední záznam v `src/data/changelog.json` před větví s hrami z formuláře je
-z 5. 12. 2026. Kdo bude nasazovat další várku DLC, ať to doplní zároveň.
+**Changelog u DLC se doplňoval zpětně.** Nasazení z 23. 12. 2026 záznam
+nedostalo, ač ho `PRAVIDLA-HER.md` bod 13 vyžaduje u každého nasazení. Doplnil
+se 1. 1. 2027 ve větvi `cursor/contact-form-games-f061` pod datem 23. 12. 2026,
+tedy datem skutečného nasazení. **Další várka DLC si musí přidat vlastní
+záznam** — tenhle pokrývá jen prvních 197 her a 355 rozšíření.
 
 **Na větvi může pracovat víc agentů najednou.** 1. 1. 2027 vznikly k těmhle pěti
 hrám dvoje překlady nezávisle na sobě, protože dvě relace sáhly na tutéž větev.
