@@ -2,15 +2,15 @@
 import PlatformCard from './PlatformCard.astro';
 import GameCard from './GameCard.astro';
 import HardwareArt from './HardwareArt.astro';
-import { platformsByType, allGames, stats } from '../lib/data';
+import { platformsByTypeLoc, localeData, stats } from '../lib/data';
 import { hardware } from '../data/hardware';
 import { t, navHref, DEFAULT_LOCALE } from '../lib/i18n';
 import type { Locale } from '../lib/i18n';
 
 const { locale = DEFAULT_LOCALE } = Astro.props as { locale?: Locale };
 const lp = (p: string) => navHref(locale, p);
-const groups = platformsByType();
-const featured = allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6);
+const groups = platformsByTypeLoc(locale);
+const featured = localeData(locale).allGames.filter((g) => g.flags.includes('mustplay')).slice(0, 6);
 
 // Oddelovac radu po ceskem zvyku, ale vlastni misto toLocaleString: skript
 // u pocitadel musi cisla formatovat uplne stejne, jinak by se pri rozjezdu
