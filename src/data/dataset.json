@@ -318836,7 +318836,7 @@
       "image": "/images/platforms/web.webp",
       "photoBg": "dark",
       "history": "Webové hry jsou zvláštní kapitola v tom, jak nenápadně obrovské byly. Neměly krabici, neprodávaly se, nikdo je nesbíral — a přesto na nich vyrostla celá jedna generace hráčů. Stačil prohlížeč, klik na odkaz a hrálo se. Ve škole, v práci, na cizím počítači. Bez instalace, bez placení, bez ptaní.\n\nZačalo to nesměle. Java applety a Shockwave v druhé polovině devadesátek uměly rozhýbat pár pixelů v okně, ale skutečný zlom přinesl **Flash**. Původně animační nástroj pro webové bannery se v rukou tvůrců proměnil v herní platformu, protože měl tři věci najednou: běžel prakticky všude, uměl zvuk i vektorovou grafiku a naučit se ho zvládl kdokoli. To poslední bylo důležitější, než se zdá — Flash nebyl profesionální nástroj s licencí za desetitisíce, ale něco, s čím si po večerech hrál patnáctiletý kluk.\n\n## Portály, které z toho udělaly scénu\n\nHry samotné by nestačily. Co Flash proměnilo v kulturu, byly stránky, kam se nahrávaly. **Newgrounds** (1995) byl anarchistickým srdcem celé věci — místo, kde vedle sebe stály geniální hry, tupé vtipy a věci, které by na žádné jiné platformě neprošly. **Kongregate** (2007) přidal žebříčky a achievementy napříč hrami, **Armor Games** vydavatelskou ruku a **Miniclip** dosah k milionům lidí, kteří o „indie scéně\" nikdy neslyšeli.\n\nZ téhle líhně vyšla jména, která znáte odjinud. *Meat Boy* byl flashovka, než se z něj stal Super Meat Boy. *Kingdom Rush* začal v prohlížeči, než ovládl mobily. *Canabalt* tady vynalezl nekonečné běhání, ze kterého později vyrostly Temple Run i Subway Surfers. *Crush the Castle* je hra, ze které si Rovio půjčilo nápad pro Angry Birds. A *Alien Hominid* se z Newgrounds dostal až na PlayStation 2.\n\nFlash byl zároveň prostředím, kde se dalo experimentovat bez rizika. Vznikly tu drobné umělecké hry, které by komerčně neobstály — *Don't Look Back*, *Loved*, *Every Day the Same Dream*, *One Chance*. Krátké, nepříjemné, nezapomenutelné. Něco takového se dnes dělá v itch.io, ale první to zkoušel Flash.\n\n## Prohlížeč jako trvalý svět\n\nVedle rychlých her běžela druhá linka: **hry, které se nikdy nevypínaly**. *RuneScape* (2001) v Javě, *Neopets*, *Habbo Hotel*, *Travian*, *OGame*, *Tribal Wars*, *Kingdom of Loathing*. Přihlásíte se, něco zadáte, zavřete okno — a ono to běží dál. Byl to předobraz mobilních free-to-play mechanik o dobrou dekádu dřív, jen bez mikrotransakcí na každém rohu.\n\nSem patří i **idle hry**, které z čekání udělaly žánr. *Cookie Clicker* (2013) vypadá jako vtip a je to jeden z nejchytřejších návrhů své doby; *Candy Box!* a *A Dark Room* zase ukázaly, že textová hra v prohlížeči dokáže překvapit líp než leckterá velká produkce.\n\n## Konec Flashe a co přišlo po něm\n\n**31. prosince 2020 Adobe Flash oficiálně skončil** a prohlížeče ho přestaly spouštět. Ze dne na den zmizelo dvacet let tvorby — desítky tisíc her, které nikdy nikdo neprodával, takže je nebylo kde koupit.\n\nZachránily je dva projekty. **Flashpoint** archivoval přes sto tisíc flashových her a animací a nabízí je ke stažení i k hraní; **Ruffle** je emulátor Flashe napsaný v Rustu, který běží přímo v prohlížeči, takže se řada her dá spustit tak, jak byly. Bez těchhle dvou by celá éra byla dnes nedostupná.\n\nMezitím web pokračoval dál v HTML5 a WebGL. Vlna **`.io` her** — *Agar.io*, *Slither.io*, *Diep.io*, *Krunker* — vrátila prohlížeči multiplayer na jedno kliknutí. *Wordle* v roce 2021 dokázal, že jednoduchá webová stránka bez reklam a bez aplikace pořád umí ovládnout svět. A *GeoGuessr* nebo *Gartic Phone* patří k tomu nejlepšímu, co se dá pustit společnosti u jednoho stolu.\n\n## Jak jsme to tady pojali\n\nVýběr míří na tituly, které měly vliv nebo se dodnes dají hrát. U flashových her stojí za to vědět, že se k nim dostanete přes **Flashpoint** nebo **Ruffle**; moderní webovky běží prostě v prohlížeči.\n\nČást her je v katalogu i na jiných platformách — *2048*, *A Dark Room*, *Slither.io* nebo *Kingdom Rush* začaly na webu a na mobil se dostaly až potom. U takových najdete odkaz v sekci „Také na\", ať je vidět, kde vznikly a kam doputovaly.",
-      "gameCount": 111,
+      "gameCount": 115,
       "games": [
         {
           "slug": "web__neopets",
@@ -322843,6 +322843,174 @@
           "os": null,
           "rating": null,
           "dlc": null
+        },
+        {
+          "slug": "web__wardrome",
+          "name": "Wardrome",
+          "genre": "Strategie",
+          "length": "XL",
+          "flags": [],
+          "year": "2002",
+          "studio": "Wardrome / Ricardo Antonio Piana",
+          "est": null,
+          "teaser": "Italská vesmírná strategie běžící od roku 2002; čtyři rasy a kariéra od horníka po piráta.",
+          "detail": null,
+          "article": "**Wardrome** je italská prohlížečová hra o velení ve vesmíru, která běží od roku 2002. Oficiální web uvádí, že vznikla v HTML a PHP — přesně v té technice, na které tehdy stála celá generace browserovek; OGame odstartoval v témže roce. Hráč si vybírá jednu ze čtyř ras: lidi, androidy, cyborgy nebo klony. K tomu patří volba kariéry a ta mění, co na něj ve vesmíru čeká: pirát žije z přepadů, průmyslník ze stavby a prodeje, horník z těžby a lovec odměn z cizích hlav.\n\nVšechno ostatní stojí na lodích. Získávají se, vybavují a posílají do hvězdných soustav zkoumat okolí, těžit suroviny, obchodovat nebo se utkat s ostatními hráči. Vedle číselné stránky má hra i vrstvu rolí: hráči vystupují jako postavy a část dění vzniká mezi nimi, ne jen v tabulkách. Hraje se zdarma a spustí se přímo v prohlížeči; na mobilu je potřeba nainstalovaná PWA a účet. Původní linie dnes pokračuje pod jménem Wardrome Classic a její současná podoba je 3D voxelová — kostičkový svět, ve kterém je ale pořád poznat stará hra.\n\nVedle Classicu mezitím vznikl samostatný nástupce Wardrome Technocracy, od listopadu 2026 v otevřené betě. Je to jiná hra: 3D sci-fi s příběhem, kde se velí osmi lodím a mluví s důstojníky. Původní Wardrome tím neskončil, obě linie běží vedle sebe, každá na vlastní adrese. Rok vzniku se v pramenech rozchází — IndieDB uvádí 2003, od správce hry Ricarda Antonia Piany zaznělo i 2007 — ale 2002 je letopočet, který stojí na oficiálním webu hry, a sedí i na italskou recenzi z roku 2016, která psala o čtrnáctém výročí.\n\n**Proč hrát:** Kdo si pamatuje OGame nebo Tribal Wars a zajímá ho, jak taková hra vypadá po víc než dvaceti letech nepřetržitého provozu, najde tu přesně to. Účet je zdarma a startuje se rovnou v prohlížeči.",
+          "image": "/images/games/web/web__wardrome.webp",
+          "gallery": [
+            {
+              "src": "/images/games/web/web__wardrome.webp",
+              "label": "Obal",
+              "kind": "box"
+            },
+            {
+              "src": "/images/games/web/web__wardrome-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__wardrome-snap@big.webp"
+            },
+            {
+              "src": "/images/games/web/web__wardrome-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__wardrome-snap2@big.webp"
+            },
+            {
+              "src": "/images/games/web/web__wardrome-snap3.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__wardrome-snap3@big.webp"
+            }
+          ],
+          "link": null,
+          "playUrl": "https://wardrome.com/play/",
+          "czUrl": null,
+          "players": null,
+          "os": null,
+          "rating": null,
+          "dlc": null
+        },
+        {
+          "slug": "web__foxik-vanocni-osmibitovka",
+          "name": "Foxík: Vánoční osmibitovka",
+          "genre": "Plošinovka",
+          "length": "S",
+          "flags": [],
+          "year": "2026",
+          "studio": "Fox Garden",
+          "est": null,
+          "teaser": "Česká vánoční plošinovka zdarma; lišák sbírá hvězdy v osmi zimních úrovních.",
+          "detail": null,
+          "article": "**Foxík: Vánoční osmibitovka** je malá česká plošinovka, kterou v roce 2026 vydalo studio Fox Garden. Hraje se zdarma v prohlížeči a celá se vejde do osmi zimních úrovní: lišák v nich sbírá hvězdy, přeskakuje rampouchy a na konci rozsvítí vánoční strom. Obtížnost stoupá level po levelu, hráč má tři srdíčka a nikam ho nehoní čas — časový limit ve hře není, takže skok jde v klidu rozmyslet.\n\nOvládá se šipkami nebo klávesami A a D, skáče se mezerníkem nebo šipkou nahoru, P dává pauzu. Rozhraní je celé české, hra se hlásí jako verze 1.1 a rámuje se jako pořad „Foxík TV\", včetně vypínatelného zvuku. Postup se ukládá přímo v prohlížeči — ale jen v tom, ve kterém se hrálo, takže na jiném počítači nebo po vymazání dat se začíná znovu. Běží na počítači i na mobilu a nevyžaduje účet ani instalaci; stačí otevřít stránku a zmáčknout Hrát. Na mobilu se ovládá dotykovými tlačítky, takže se obejde bez klávesnice.\n\nNa rozdíl od většiny her v téhle části katalogu nejde o dobový titul. Je to nová hra z roku 2026, která si osmibitový vzhled půjčuje záměrně — není to ROM ani port na historický hardware a autoři otevřeně uvádějí, že ji vytvořili s pomocí ChatGPT. Fox Garden má pod jménem Foxík i další vánoční hry, „Foxík a ztracené kouzlo Vánoc\" a „Foxík a tajemství vánoční hvězdy\"; jsou to jiné tituly, ne verze téhle. Studio si pro ně drží heslo „Little Stories. Big Magic.\", což rozsah docela přesně vystihuje.\n\n**Proč hrát:** Na půl hodiny u stromku. Osm krátkých úrovní česky, zdarma, bez instalace a bez účtu — a když to nebaví, stačí zavřít kartu.",
+          "image": "/images/games/web/web__foxik-vanocni-osmibitovka.webp",
+          "gallery": [
+            {
+              "src": "/images/games/web/web__foxik-vanocni-osmibitovka.webp",
+              "label": "Obal",
+              "kind": "box"
+            },
+            {
+              "src": "/images/games/web/web__foxik-vanocni-osmibitovka-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__foxik-vanocni-osmibitovka-snap@big.webp"
+            },
+            {
+              "src": "/images/games/web/web__foxik-vanocni-osmibitovka-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__foxik-vanocni-osmibitovka-snap2@big.webp"
+            }
+          ],
+          "link": null,
+          "playUrl": "https://foxik-vanocni-8bit.obnovalesa1.chatgpt.site/",
+          "czUrl": null,
+          "players": null,
+          "os": null,
+          "rating": null,
+          "dlc": null
+        },
+        {
+          "slug": "web__crownwatch",
+          "name": "Crownwatch",
+          "genre": "Strategie",
+          "length": "XL",
+          "flags": [
+            "mature"
+          ],
+          "year": "2026",
+          "studio": "Atlantic Game Development",
+          "est": null,
+          "teaser": "Středověká strategie, kde vůz jede dál i po zavření prohlížeče; bitvu si přehrajete ve 3D.",
+          "detail": null,
+          "article": "**Crownwatch** je středověká strategie pro více hráčů, kterou v roce 2026 vydalo nezávislé studio Atlantic Game Development z portugalské Madeiry. Hráč začíná s jednou vesnicí, rozvíjí ji, obchoduje a spolu s gildou soupeří o vládu nad sdíleným údolím. Studio to samo shrnuje jednou větou: veďte vesnici, založte gildu a bojujte o živé království.\n\nZajímavé je hlavně to, co se děje, když u hry zrovna nesedíte. Vyšlete kupce pro suroviny a zavřete prohlížeč — vůz mezitím pokračuje v cestě a po návratu je na mapě vidět, kde zrovna je. Zprávu o bitvě si navíc lze přehrát jako střet ve 3D, ne jen přečíst jako tabulku čísel; to je proti klasickým browserovým strategiím, kde boj končí výpisem ztrát, nejviditelnější rozdíl. Hraje se zdarma, s volitelným placeným členstvím Lord. Hra vyžaduje účet i připojení a je určená hráčům od osmnácti let — je to ale údaj provozovatele, žádné oficiální hodnocení PEGI z toho neplyne.\n\nAtlantic Game Development není nováček: provozuje i hry Eclesiar a Crime.Life a Crownwatch je z nich nejnovější. První veřejné zmínky pocházejí z konce prosince 2026 a 31. prosince se otevřel nový serverový svět Thornfell, což je u her tohohle typu obvyklý způsob, jak pustit nové hráče na rovný start. Do katalogu patří jako dnešní pokračovatel tradice, kterou tu zastupují Travian a OGame, ne jako historická hra.\n\n**Proč hrát:** Pro ty, komu chybí budovatelské strategie typu Travianu, ale nechtějí hru, která po zavření okna usne. Tady vůz jede dál a bitvu si pak přehrajete.",
+          "image": "/images/games/web/web__crownwatch.webp",
+          "gallery": [
+            {
+              "src": "/images/games/web/web__crownwatch.webp",
+              "label": "Obal",
+              "kind": "box"
+            },
+            {
+              "src": "/images/games/web/web__crownwatch-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__crownwatch-snap@big.webp"
+            },
+            {
+              "src": "/images/games/web/web__crownwatch-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__crownwatch-snap2@big.webp"
+            }
+          ],
+          "link": null,
+          "playUrl": "https://crownwatch.io/",
+          "czUrl": null,
+          "players": null,
+          "os": null,
+          "rating": null,
+          "dlc": null
+        },
+        {
+          "slug": "web__xfps",
+          "name": "xFPS",
+          "genre": "FPS",
+          "length": "M",
+          "flags": [],
+          "year": "2026",
+          "studio": "Bink Online",
+          "est": null,
+          "teaser": "Multiplayerová střílečka rovnou v prohlížeči — bez stahování, bez účtu, bez čekání.",
+          "detail": null,
+          "article": "**xFPS** je multiplayerová střílečka od Bink Online, která se hraje zdarma přímo v prohlížeči. Vyšla v roce 2026 a její hlavní devíza je, jak rychle se do ní dá dostat: běžný zápas jde hrát jako host, bez stahování, instalace i registrace. Účet je potřeba až na hodnocené hry a ukládání postupu.\n\nRežimů je šestice a pokrývá to, co se od žánru čeká: Team Deathmatch, Free for All, Search & Destroy s pokládáním a zneškodňováním nálože, souboj jeden na jednoho, Zombies a Prop Hunt. Týmy vystupují jako Spectre a Reaper, třída se mění mezi životy a v Search & Destroy se po smrti do konce kola nerespawnuje — kolo se tím hraje opatrně, protože jedna chyba znamená dívat se na zbytek. V režimu se zombiemi se mezi vlnami nakupuje z bedny pancíř, munice a vylepšení a sražený spoluhráč vykrvácí, pokud ho někdo nezvedne. Po zápase je k dispozici tabulka se zásahy, smrtmi a přesností střelby — přesnost je u prohlížečové střílečky údaj, který rychle ukáže, jestli za výsledkem stojí mířidla, nebo jen počet vystřílených nábojů.\n\nSoukromé místnosti se otevírají kódem pozvánky, takže se dá hrát jen s kamarády, a k tréninku slouží offline boti. Několik webů hru v roce 2026 označovalo za veřejnou betu a oficiální přehled aktualizací začíná vývojem v září téhož roku; vedle vlastní adresy je xFPS k nalezení i na portálech jako Y8. Do katalogu patří ze stejného důvodu jako starší prohlížečové střílečky: ukazuje, kam se žánr posunul, když odpadlo čekání na stažení i plugin v prohlížeči.\n\n**Proč hrát:** Když chcete deset minut střílet a nemáte náladu na instalaci, účet ani launcher. Kliknout, naskočit do zápasu, zavřít kartu.",
+          "image": "/images/games/web/web__xfps.webp",
+          "gallery": [
+            {
+              "src": "/images/games/web/web__xfps.webp",
+              "label": "Obal",
+              "kind": "box"
+            },
+            {
+              "src": "/images/games/web/web__xfps-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__xfps-snap@big.webp"
+            },
+            {
+              "src": "/images/games/web/web__xfps-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/web/web__xfps-snap2@big.webp"
+            }
+          ],
+          "link": null,
+          "playUrl": "https://xfps.io/",
+          "czUrl": null,
+          "players": null,
+          "os": null,
+          "rating": null,
+          "dlc": null
         }
       ]
     },
@@ -322858,7 +323026,7 @@
       "image": "/images/platforms/mobil.webp",
       "photoBg": "dark",
       "history": "Mobilní hraní je v tomhle průvodci zvláštní kapitola. Není to hardware, který by se dal postavit na poličku vedle Mega Drivu, není to ani jedna konzole s jasným začátkem a koncem — a přesto je to od roku 2008 největší herní platforma na světě. Pro celou jednu generaci to navíc byla platforma **první**: než někdo poprvé vzal do ruky ovladač, měl už za sebou stovky hodin v Angry Birds nebo Subway Surfers.\n\nZačalo to nenápadně. Když Apple v červenci 2008 otevřel **App Store**, hry v něm byly spíš vedlejší produkt — telefon se prodával jako komunikační a hudební zařízení. Jenže dotykový displej, akcelerometr a hlavně distribuce, ve které mohl dvoučlenný tým prodávat celému světu bez vydavatele, spustily něco, co si nikdo nenaplánoval. Během dvou let se z „aplikací\" staly hry a z her byznys, který během dekády přerostl konzole i počítače dohromady.\n\n## Éra, kdy se všechno vymýšlelo znovu\n\nPrvní roky App Storu jsou dodnes fascinující, protože **nikdo netušil, jak se na dotykové obrazovce vlastně hraje**. Klasické ovládání odpadlo, a tak se hledalo od nuly. *Trism* (2008) stavěl na naklánění telefonu, *Flight Control* (2009) vymyslel kreslení tras prstem a rozjel celý žánr, *Canabalt* (2009) zredukoval hru na jediné tlačítko a založil tím nekonečné běhání, ze kterého později vyrostly *Temple Run* i *Subway Surfers*. *Tiny Wings* a *Cut the Rope* dokázaly, že jednoduchá fyzika a hezká grafika stačí na světový hit.\n\nCeny byly přitom směšné — dolar, dva. To zpětně vypadá jako detail, ale byla to tektonická změna: hráči si zvykli, že hra stojí míň než káva, a vývojáři museli objem dohnat množstvím. Tahle rovnice později porodila mikrotransakce a free-to-play, ale nejdřív z ní vytěžila celá vlna malých studií. **Rovio** udělalo *Angry Birds* jako svou dvaapadesátou hru — těch předchozích jedenapadesát nikdo nezná.\n\nUkázalo se taky, že telefon není jen na kratochvíli v tramvaji. *Infinity Blade* (2010) běžel na Unreal Enginu a vypadal líp než leckterá hra na tehdejších konzolích. *Superbrothers: Sword & Sworcery EP* (2011) dokázal, že mobilní hra může být umělecké dílo. A *The Room* (2012) s *Monument Valley* (2014) otevřely žánr „prémiové hry na dotyk\", který dodnes patří k tomu nejlepšímu, co na telefonu je.\n\n## Když se z her stal průmysl\n\nKolem roku 2012 se všechno zlomilo. **Free-to-play** přestal být experiment a stal se normou: *Candy Crush Saga*, *Clash of Clans*, *Puzzle & Dragons*. Hra už se neprodávala, hra se provozovala — s denními odměnami, energií, která se dobíjí, a nabídkami, které vyprší za dvě hodiny. Studia jako **Supercell** nebo **King** vydělávala víc než velké konzolové značky.\n\nJe snadné tuhle éru odsoudit a leccos si to zaslouží. Ale bylo by nepoctivé předstírat, že v ní nevznikly dobré hry. *Clash Royale* je mimořádně chytrý návrh, *Kingdom Rush* patří ke špičce žánru tower defense a *Plague Inc.* je malý designérský klenot. A z japonské větve žánru — **gacha** — vyrostly věci jako *Genshin Impact*, který je bez debat velká hra, jen se platí jinak, než jsme zvyklí.\n\nZároveň běžela druhá linka, tišší a pro retrohráče zajímavější: **porty**. Na telefon se dostaly *GTA III*, *Vice City* i *San Andreas*, celý *Knights of the Old Republic*, *Baldur's Gate*, *Chrono Trigger*, *Final Fantasy IX*, *Monkey Island*, *Grim Fandango*. Kus herní historie, který by jinak zůstal na starých discích, se najednou vešel do kapsy — a s dotykovým ovládáním, které u point-and-click adventur funguje dokonce líp než myš.\n\n## Kam se to dostalo dnes\n\nDnešní mobil je zvláštní směs. Na jedné straně **top-grossing žebříčky**, kterým vévodí *Monopoly GO!*, *Royal Match* nebo *Whiteout Survival* — hry navržené primárně jako mašina na peníze. Na druhé straně telefony s čipy, které utáhnou *Resident Evil 4*, *Death Stranding* i *Assassin's Creed Mirage* v plné verzi, a předplatné jako **Apple Arcade** a **Netflix Games**, kde je *Hades*, *Into the Breach* nebo *Sonic Mania Plus* bez jediné reklamy.\n\nPro retrohráče je tu ještě třetí, důležitá vrstva: telefon je zároveň **plnohodnotný emulátor**. Od roku 2024 povoluje App Store retro emulátory přímo, na Androidu fungují už dávno — takže vedle *Balatra* a *Vampire Survivors* si na tom samém displeji pustíte SNES, PlayStation nebo Amigu. Jak na to, najdete v sekcích [Hardware](/hardware/ios) a [Android](/hardware/android).\n\n## Jak jsme to tady pojali\n\nMobilní hry vedeme jako **jednu platformu**, ne zvlášť iOS a Android. Drtivá většina titulů vyšla na obojím, často ve stejný den, a rozdělení by znamenalo stovky duplicit. Kde je hra exkluzivní — *Infinity Blade*, *Device 6* a další jen na iOS — je to zmíněné přímo v textu hry.\n\nVýběr je záměrně široký. Jsou tu zakladatelé i dnešní hity, autorské skvosty i komerční fenomény, které za skvělé hry nikdo neoznačí. *Coin Master* nebo *Gacha Life* tu nejsou proto, že by je někdo doporučoval, ale proto, že bez nich by byl obrázek mobilního hraní nepravdivý — a tenhle web se snaží o obrázek, ne o žebříček.",
-      "gameCount": 363,
+      "gameCount": 364,
       "games": [
         {
           "slug": "mobil__angry-birds",
@@ -341775,6 +341943,55 @@
           ],
           "rating": null,
           "dlc": null
+        },
+        {
+          "slug": "mobil__exaverse-dinosaur-roguelite",
+          "name": "Exaverse: Dinosaur Roguelite",
+          "genre": "Roguelike",
+          "length": "M",
+          "flags": [],
+          "year": "2026",
+          "studio": "EXA Labs",
+          "est": null,
+          "teaser": "Tahový roguelite na výšku a na jednu ruku; dinosaurus Pax proti armádě robotů.",
+          "detail": null,
+          "article": "**Exaverse: Dinosaur Roguelite** je tahový roguelite pro mobily od studia EXA Labs. Na oficiálním webu vystupuje pod delším názvem Extinction of the Exaverse, na Google Play pod tím kratším — je to táž hra. Hráč vede dinosaura Paxe proti strojům a celé je to postavené na hraní na výšku a jednou rukou, s pixelovou grafikou a krátkými běhy, které se vejdou do jedné cesty tramvají.\n\nKaždá úroveň začíná výběrem vylepšení, které určí styl boje na její zbytek. Pak se těží drahokamy, protože teprve jejich dostatečný počet otevře portál do další úrovně, a přitom se hráč vypořádává se stroji, co mu stojí v cestě — zničit je není povinné, dá se je i obejít. Když se portál otevře, přijde rozhodnutí, na kterém celá hra stojí: projít dál, nebo zůstat ještě jedno kolo a vytěžit další drahokam. Protože je všechno tahové, není to otázka reflexů, ale odhadu, kolik se toho ještě dá stihnout. Mezi běhy zůstává vybavení a postupně se skládají silnější kombinace.\n\nPříběh za tím stojí za zmínku: Exadoni pocházejí z paralelní Země, kde dinosauři nikdy nevyhynuli a za miliony let se z nich stala civilizace postavená na drahokamech hluboko pod povrchem. Pak přišly stroje, které se k té energii chtěly dostat, a začaly planetu těžit. Hra je zatím v předběžném přístupu — na Androidu přes Google Play, na iPhonu přes TestFlight, tedy ne přes běžný App Store. Plné vydání je podle studia plánované na leden 2027, takže se odkazy na předběžné verze můžou změnit.\n\n**Proč hrát:** Na krátké tahy jednou rukou. Každé kolo je jedno rozhodnutí: ještě jednou kopnout do drahokamu, nebo vzít nohy na ramena.",
+          "image": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite.webp",
+          "gallery": [
+            {
+              "src": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite.webp",
+              "label": "Obal",
+              "kind": "box"
+            },
+            {
+              "src": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite-snap.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite-snap@big.webp"
+            },
+            {
+              "src": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite-snap2.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite-snap2@big.webp"
+            },
+            {
+              "src": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite-snap3.webp",
+              "label": "Ze hry",
+              "kind": "snap",
+              "full": "/images/games/mobil/mobil__exaverse-dinosaur-roguelite-snap3@big.webp"
+            }
+          ],
+          "link": null,
+          "playUrl": "https://play.google.com/store/apps/details?id=com.exaverse.app",
+          "czUrl": null,
+          "players": null,
+          "os": [
+            "iOS",
+            "Android"
+          ],
+          "rating": null,
+          "dlc": null
         }
       ]
     },
@@ -342851,11 +343068,11 @@
   ],
   "stats": {
     "platforms": 77,
-    "games": 7690,
+    "games": 7695,
     "withDetail": 481,
-    "withTeaser": 7648,
-    "withArticle": 7550,
+    "withTeaser": 7653,
+    "withArticle": 7555,
     "platformImages": 77,
-    "gameImages": 7420
+    "gameImages": 7425
   }
 }

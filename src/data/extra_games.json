@@ -12967,6 +12967,12 @@
    "genre": "meditativní adventura",
    "length": "S",
    "flags": []
+  },
+  {
+   "name": "Exaverse: Dinosaur Roguelite",
+   "genre": "Roguelike",
+   "length": "M",
+   "flags": []
   }
  ],
  "msx": [
@@ -37431,6 +37437,32 @@
    "genre": "Simulátor",
    "length": null,
    "name": "The Chien"
+  },
+  {
+   "flags": [],
+   "genre": "Strategie",
+   "length": "XL",
+   "name": "Wardrome"
+  },
+  {
+   "flags": [],
+   "genre": "Plošinovka",
+   "length": "S",
+   "name": "Foxík: Vánoční osmibitovka"
+  },
+  {
+   "flags": [
+    "mature"
+   ],
+   "genre": "Strategie",
+   "length": "XL",
+   "name": "Crownwatch"
+  },
+  {
+   "flags": [],
+   "genre": "FPS",
+   "length": "M",
+   "name": "xFPS"
   }
  ],
  "wii": [
