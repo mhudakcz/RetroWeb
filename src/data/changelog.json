@@ -1,5 +1,53 @@
 [
  {
+  "version": "2027.01.02",
+  "date": "2027-01-02",
+  "title": {
+   "cs": "Kdo web dělá a méně češtiny v překladech",
+   "en": "Who makes the site, and less Czech in the translations",
+   "de": "Wer die Seite macht und weniger Tschechisch in den Übersetzungen",
+   "fr": "Qui fait le site, et moins de tchèque dans les traductions"
+  },
+  "entries": [
+   {
+    "tag": "content",
+    "text": {
+     "cs": "Stránka „O projektu“ nově říká, kdo web dělá, odkud se vzal vztah k retru a jak vznikají texty: píše je umělá inteligence na zadání autora a ten je koriguje.",
+     "en": "The About page now says who makes the site, where the love of retro comes from and how the texts are made: AI writes them to the author's brief and the author edits them.",
+     "de": "Die Seite „Über“ verrät jetzt, wer hinter RetroWeb steht, woher die Liebe zu Retro kommt und wie die Texte entstehen: Eine KI schreibt sie nach den Vorgaben des Autors, und er korrigiert sie.",
+     "fr": "La page « À propos » dit désormais qui fait le site, d’où vient le goût du rétro et comment naissent les textes : une IA les écrit selon les consignes de l’auteur, qui les corrige."
+    }
+   },
+   {
+    "tag": "i18n",
+    "text": {
+     "cs": "V angličtině, němčině a francouzštině zůstávaly některé názvy platforem česky, třeba „PC / DOS (XT až 486)“ nebo „Webové hry (prohlížeč)“. Na stránkách her, platforem i na úvodní stránce jsou teď přeložené, stejně jako popisky doporučených her na úvodní stránce.",
+     "en": "Some platform names stayed in Czech in the English, German and French versions, such as “PC / DOS (XT až 486)” or “Webové hry (prohlížeč)”. They are now translated on the game pages, the platform pages and the home page, and so are the descriptions of the recommended games on the home page.",
+     "de": "In der englischen, deutschen und französischen Version standen manche Plattformnamen noch auf Tschechisch, etwa „PC / DOS (XT až 486)“ oder „Webové hry (prohlížeč)“. Auf den Spiel- und Plattformseiten und auf der Startseite sind sie jetzt übersetzt, ebenso die Beschreibungen der empfohlenen Spiele auf der Startseite.",
+     "fr": "Dans les versions anglaise, allemande et française, certains noms de plateformes restaient en tchèque, comme « PC / DOS (XT až 486) » ou « Webové hry (prohlížeč) ». Ils sont maintenant traduits sur les pages des jeux, des plateformes et sur la page d’accueil, tout comme les descriptions des jeux recommandés sur la page d’accueil."
+    }
+   },
+   {
+    "tag": "fix",
+    "text": {
+     "cs": "Dvacet devět her se dřív přesunulo k jiné platformě a jejich staré adresy končily chybou. Staré odkazy a záložky teď vedou rovnou na správnou stránku.",
+     "en": "Twenty-nine games had moved to a different platform earlier, and their old addresses ended in an error. Old links and bookmarks now lead straight to the right page.",
+     "de": "Neunundzwanzig Spiele waren früher zu einer anderen Plattform umgezogen, und ihre alten Adressen endeten in einem Fehler. Alte Links und Lesezeichen führen jetzt direkt zur richtigen Seite.",
+     "fr": "Vingt-neuf jeux avaient changé de plateforme et leurs anciennes adresses menaient à une erreur. Les anciens liens et favoris mènent maintenant directement à la bonne page."
+    }
+   },
+   {
+    "tag": "content",
+    "text": {
+     "cs": "Ochrana údajů nově popisuje i reklamní cookies Googlu a odkazuje na místo, kde si reklamy nastavíte. Vlastní lišta souhlasu na webu skončila; bez souhlasu se měřicí ani reklamní cookies neukládají.",
+     "en": "The privacy page now also covers Google's advertising cookies and links to the place where you can adjust your ads. The site's own consent bar is gone; without consent, no analytics or advertising cookies are stored.",
+     "de": "Die Datenschutzseite beschreibt jetzt auch die Werbe-Cookies von Google und verlinkt die Stelle, an der sich die Werbung einstellen lässt. Die eigene Einwilligungsleiste der Seite ist weg; ohne Einwilligung werden weder Analyse- noch Werbe-Cookies gespeichert.",
+     "fr": "La page sur la protection des données décrit désormais aussi les cookies publicitaires de Google et renvoie à l’endroit où régler les annonces. Le bandeau de consentement propre au site a disparu ; sans consentement, aucun cookie de mesure ni de publicité n’est enregistré."
+    }
+   }
+  ]
+ },
+ {
   "version": "2027.01.01",
   "date": "2027-01-01",
   "title": {
