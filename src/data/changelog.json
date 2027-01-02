@@ -1,5 +1,26 @@
 [
  {
+  "version": "2027.01.02",
+  "date": "2027-01-02",
+  "title": {
+   "cs": "Opravy textů u sci-fi her",
+   "en": "Corrected texts for sci-fi games",
+   "de": "Korrigierte Texte zu Sci-Fi-Spielen",
+   "fr": "Textes corrigés pour les jeux de SF"
+  },
+  "entries": [
+   {
+    "tag": "content",
+    "text": {
+     "cs": "Ověřili jsme texty u sci-fi her a u 173 záznamů opravili chyby: popletené zápletky, chybná studia a roky vydání, nedoložená tvrzení i pár vyzrazených zvratů. Nejvíc se změnily Captive, Starglider, Fahrenheit, Star Wars: X-Wing Alliance a Chaser. Opravy jsou ve všech čtyřech jazycích.",
+     "en": "We fact-checked our sci-fi game texts and fixed errors in 173 entries: muddled plots, wrong studios and release years, unsupported claims and a few spoiled twists. Captive, Starglider, Fahrenheit, Star Wars: X-Wing Alliance and Chaser changed the most. The corrections are in all four languages.",
+     "de": "Wir haben die Texte zu Sci-Fi-Spielen überprüft und in 173 Einträgen Fehler behoben: verwechselte Handlungen, falsche Studios und Erscheinungsjahre, unbelegte Behauptungen und einige verratene Wendungen. Am stärksten geändert haben sich Captive, Starglider, Fahrenheit, Star Wars: X-Wing Alliance und Chaser. Die Korrekturen gibt es in allen vier Sprachen.",
+     "fr": "Nous avons vérifié les textes des jeux de science-fiction et corrigé des erreurs dans 173 fiches : intrigues confondues, studios et années de sortie erronés, affirmations non étayées et quelques révélations. Captive, Starglider, Fahrenheit, Star Wars: X-Wing Alliance et Chaser ont le plus changé. Les corrections sont dans les quatre langues."
+    }
+   }
+  ]
+ },
+ {
   "version": "2027.01.01",
   "date": "2027-01-01",
   "title": {
