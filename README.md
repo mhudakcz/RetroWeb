@@ -158,12 +158,16 @@ obaly her z komunitní databáze libretro-thumbnails, z obchodů Steam, Nintendo
 a GOG, z databáze ZXDB, z itch.io a u zbylých titulů z Wikipedie — práva náleží příslušným
 vydavatelům a slouží zde jen k identifikaci her ve fanouškovském katalogu.
 Oficiální vizuály hry The Chien jsou použity s dovolením autora k redakční prezentaci; kredit: The Chien.
+Oficiální a tiskové vizuály her Wardrome, Foxík: Vánoční osmibitovka, Crownwatch, xFPS a Exaverse: Dinosaur Roguelite slouží k redakční prezentaci; kredit: příslušní autoři a vydavatelé.
 
 *This site hosts no ROM files. Console photos are from Wikimedia Commons; box art from the
 libretro-thumbnails community database, the Steam / Nintendo eShop / App Store / GOG stores,
 the ZXDB database, itch.io and Wikipedia, used for identification only — rights belong to the
 respective publishers. Official visuals for The Chien are used with the creator's permission
-for an editorial presentation; credit: The Chien.*
+for an editorial presentation; credit: The Chien. Official and press visuals
+for Wardrome, Foxík: Vánoční osmibitovka, Crownwatch, xFPS and Exaverse: Dinosaur
+Roguelite are used for an editorial presentation; credit: the respective authors
+and publishers.*
 
 ---
 
