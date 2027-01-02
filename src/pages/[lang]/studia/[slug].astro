@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import StudioDetail from '../../../components/StudioDetail.astro';
 import { studios, localeData } from '../../../lib/data';
+import { studioMaObsah } from '../../../lib/indexace';
 import type { Locale } from '../../../lib/i18n';
 import { BUILD_LOCALES } from '../../../lib/i18n';
 
@@ -15,6 +16,6 @@ const studio = localeData(lang).getStudio(slug)!;
 const w = { en: 'games', de: 'Spiele', fr: 'jeux' }[lang];
 ---
 
-<Base title={studio.name} description={`${studio.name} — ${studio.gameCount} ${w}.`} locale={lang} localized>
+<Base title={studio.name} description={`${studio.name} — ${studio.gameCount} ${w}.`} locale={lang} localized noindexFollow={!studioMaObsah(studio)}>
   <StudioDetail slug={slug} locale={lang} />
 </Base>

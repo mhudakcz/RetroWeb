@@ -5,6 +5,7 @@ import { allGames, localeData } from '../../../lib/data';
 import type { Locale } from '../../../lib/i18n';
 import { BUILD_LOCALES } from '../../../lib/i18n';
 import { titulekHry } from '../../../lib/titulky';
+import { hraMaObsah } from '../../../lib/indexace';
 
 export function getStaticPaths() {
   const langs = BUILD_LOCALES;
@@ -22,6 +23,7 @@ const platform = game.platform;
   accent={platform.color}
   locale={lang}
   localized
+  noindexFollow={!hraMaObsah(game)}
 >
   <GameDetail slug={slug} locale={lang} />
 </Base>

@@ -14,8 +14,14 @@ interface Props {
   locale?: Locale;
   /** Má tato stránka i /en/ a /de/ variantu? (kvůli přepínači jazyků) */
   localized?: boolean;
-  /** Osobní stránky (účet, seznam) — ať je vyhledávače neindexují. */
+  /** Osobní stránky (účet, seznam) — ať je vyhledávače neindexují.
+   *  Posílá `noindex, nofollow`: na takové stránce není co procházet. */
   noindex?: boolean;
+  /** Stránky, které zatím nemají vlastní obsah (hra bez článku, studio bez
+   *  medailonku). Posílá `noindex, follow` — stránka z indexu ven, ale odkazy
+   *  z ní dál předávají hodnotu na hotové hry. Rozhoduje se z dat, viz
+   *  src/lib/indexace.ts. */
+  noindexFollow?: boolean;
 }
 const {
   title,
@@ -24,7 +30,9 @@ const {
   locale = DEFAULT_LOCALE,
   localized = false,
   noindex = false,
+  noindexFollow = false,
 } = Astro.props;
+const robots = noindex ? 'noindex, nofollow' : noindexFollow ? 'noindex, follow' : null;
 // Značka se nepřipojuje, když už ji titulek obsahuje — úvodní stránka má
 // nově celou větu začínající „RetroWeb — …", takže by vyšlo „… · RetroWeb"
 // navíc a titulek by se ve výsledcích usekl.
@@ -65,7 +73,7 @@ const jsonLd = {
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {robots && <meta name="robots" content={robots} />}
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     {localized && <link rel="alternate" hreflang="x-default" href={abs(localizePath('cs', basePath))} />}
@@ -95,9 +103,11 @@ const jsonLd = {
         <>
           {/* Výchozí stav souhlasu. MUSÍ být před gtag.js — jinak měřicí kód
               stihne zapsat cookie dřív, než se návštěvník vyjádří. Vše je
-              odmítnuté; na „granted" to přepne až lišta (Souhlas.astro).
-              wait_for_update dá jejímu skriptu čas se ozvat, než se odešle
-              první zásah. */}
+              odmítnuté; na „granted" to přepne jedině certifikovaná CMP od
+              Googlu, která se načítá skriptem AdSense níž (zprávu pro
+              evropské předpisy publikuje Michal v AdSense). wait_for_update
+              jí dá čas se ozvat, než se odešle první zásah.
+              Pořadí těchhle tří bloků je dané a nesmí se přeházet. */}
           <script is:inline>
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -142,7 +152,7 @@ const jsonLd = {
       <slot />
     </main>
     <Footer locale={locale} localized={localized} />
-    <Souhlas locale={locale} />
+    <Souhlas />
 
     <script is:inline>
       /*

@@ -167,21 +167,9 @@ const UI: Dict = {
   'nav.genres': { cs: 'Žánry', en: 'Genres', de: 'Genres', fr: 'Genres' },
 
   // --- souhlas a ochrana údajů ---
-  'souhlas.nadpis': {
-    cs: 'Měření návštěvnosti',
-    en: 'Analytics',
-    de: 'Besuchsmessung',
-    fr: 'Mesure d’audience',
-  },
-  'souhlas.text': {
-    cs: 'Rád bych věděl, které stránky lidi čtou — pomáhá mi to rozhodnout, co psát dál. Bez souhlasu web funguje úplně stejně a nic se neměří.',
-    en: 'I would like to know which pages people read — it helps me decide what to write next. Without consent the site works exactly the same and nothing is measured.',
-    de: 'Ich wüsste gern, welche Seiten gelesen werden — das hilft mir zu entscheiden, was ich als Nächstes schreibe. Ohne Zustimmung funktioniert die Seite genauso und es wird nichts gemessen.',
-    fr: 'J’aimerais savoir quelles pages sont lues — cela m’aide à décider quoi écrire ensuite. Sans consentement, le site fonctionne exactement pareil et rien n’est mesuré.',
-  },
-  'souhlas.prijmout': { cs: 'Souhlasím', en: 'Accept', de: 'Zustimmen', fr: 'Accepter' },
-  'souhlas.odmitnout': { cs: 'Odmítnout', en: 'Decline', de: 'Ablehnen', fr: 'Refuser' },
-  'souhlas.vice': { cs: 'Co se měří a proč', en: 'What is measured and why', de: 'Was gemessen wird und warum', fr: 'Ce qui est mesuré et pourquoi' },
+  // Texty vlastní lišty souhlasu tu byly do 1. 1. 2027. Souhlas teď řídí
+  // certifikovaná CMP od Googlu, která si vlastní texty nese sama —
+  // zbyl jen popisek odkazu, kterým se dá znovu otevřít.
   'souhlas.zmenit': { cs: 'Nastavení soukromí', en: 'Privacy settings', de: 'Datenschutz-Einstellungen', fr: 'Paramètres de confidentialité' },
   'nav.privacy': { cs: 'Ochrana údajů', en: 'Privacy', de: 'Datenschutz', fr: 'Confidentialité' },
 
